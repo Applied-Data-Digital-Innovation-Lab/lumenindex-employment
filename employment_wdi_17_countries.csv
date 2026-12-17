@@ -1,0 +1,3427 @@
+country,country_code,year,indicator,value
+Argentina,ARG,1990,lfp_female,43.117
+Argentina,ARG,1990,lfp_total,59.093
+Argentina,ARG,1990,unemployment_total,7.058
+Argentina,ARG,1991,employment_agriculture,14.3162465183989
+Argentina,ARG,1991,lfp_female,44.64
+Argentina,ARG,1991,lfp_total,59.969
+Argentina,ARG,1991,unemployment_total,5.436
+Argentina,ARG,1991,vulnerable_employment,23.8046050298942
+Argentina,ARG,1991,wage_salaried_workers,70.6563255629224
+Argentina,ARG,1992,employment_agriculture,13.8320886226171
+Argentina,ARG,1992,lfp_female,46.08
+Argentina,ARG,1992,lfp_total,60.717
+Argentina,ARG,1992,unemployment_total,6.36
+Argentina,ARG,1992,vulnerable_employment,23.757160962942
+Argentina,ARG,1992,wage_salaried_workers,70.7333912443187
+Argentina,ARG,1993,employment_agriculture,13.3524493799144
+Argentina,ARG,1993,lfp_female,47.546
+Argentina,ARG,1993,lfp_total,61.495
+Argentina,ARG,1993,unemployment_total,10.1
+Argentina,ARG,1993,vulnerable_employment,23.6393208888374
+Argentina,ARG,1993,wage_salaried_workers,70.8727958344501
+Argentina,ARG,1994,employment_agriculture,12.9070258587793
+Argentina,ARG,1994,lfp_female,48.662
+Argentina,ARG,1994,lfp_total,62.009
+Argentina,ARG,1994,unemployment_total,11.759
+Argentina,ARG,1994,vulnerable_employment,23.4159306658022
+Argentina,ARG,1994,wage_salaried_workers,71.1047907392466
+Argentina,ARG,1995,employment_agriculture,12.746232878317
+Argentina,ARG,1995,lfp_female,48.503
+Argentina,ARG,1995,lfp_total,61.511
+Argentina,ARG,1995,unemployment_total,18.8
+Argentina,ARG,1995,vulnerable_employment,23.2865571278501
+Argentina,ARG,1995,wage_salaried_workers,71.2542000871384
+Argentina,ARG,1996,employment_agriculture,12.3705229477794
+Argentina,ARG,1996,lfp_female,49.453
+Argentina,ARG,1996,lfp_total,62
+Argentina,ARG,1996,unemployment_total,17.112
+Argentina,ARG,1996,vulnerable_employment,23.6846464936502
+Argentina,ARG,1996,wage_salaried_workers,71.3905367645275
+Argentina,ARG,1997,employment_agriculture,11.9772229771056
+Argentina,ARG,1997,lfp_female,50.698
+Argentina,ARG,1997,lfp_total,62.778
+Argentina,ARG,1997,unemployment_total,14.82
+Argentina,ARG,1997,vulnerable_employment,22.8020681153944
+Argentina,ARG,1997,wage_salaried_workers,72.3384119440748
+Argentina,ARG,1998,employment_agriculture,11.6764564167733
+Argentina,ARG,1998,lfp_female,51.287
+Argentina,ARG,1998,lfp_total,63.084
+Argentina,ARG,1998,unemployment_total,12.649
+Argentina,ARG,1998,vulnerable_employment,22.433819684413
+Argentina,ARG,1998,wage_salaried_workers,72.7455275609777
+Argentina,ARG,1999,employment_agriculture,11.579041293433
+Argentina,ARG,1999,lfp_female,50.751
+Argentina,ARG,1999,lfp_total,62.542
+Argentina,ARG,1999,unemployment_total,14.051
+Argentina,ARG,1999,vulnerable_employment,22.2161669656372
+Argentina,ARG,1999,wage_salaried_workers,73.0410211553331
+Argentina,ARG,2000,employment_agriculture,11.447522243412
+Argentina,ARG,2000,lfp_female,50.537
+Argentina,ARG,2000,lfp_total,62.315
+Argentina,ARG,2000,unemployment_total,15
+Argentina,ARG,2000,vulnerable_employment,21.9748899685516
+Argentina,ARG,2000,wage_salaried_workers,72.9861396993833
+Argentina,ARG,2001,employment_agriculture,11.4069780795884
+Argentina,ARG,2001,lfp_female,49.755
+Argentina,ARG,2001,lfp_total,61.651
+Argentina,ARG,2001,unemployment_total,17.322
+Argentina,ARG,2001,vulnerable_employment,22.9126921231873
+Argentina,ARG,2001,wage_salaried_workers,72.4187481677872
+Argentina,ARG,2002,employment_agriculture,11.6131248822935
+Argentina,ARG,2002,lfp_female,47.938
+Argentina,ARG,2002,lfp_total,60.149
+Argentina,ARG,2002,unemployment_total,19.59
+Argentina,ARG,2002,vulnerable_employment,23.70466457638
+Argentina,ARG,2002,wage_salaried_workers,72.2706385723475
+Argentina,ARG,2003,employment_agriculture,11.2514443498271
+Argentina,ARG,2003,lfp_female,48.936
+Argentina,ARG,2003,lfp_total,61.036
+Argentina,ARG,2003,unemployment_total,15.4
+Argentina,ARG,2003,vulnerable_employment,21.7001661163026
+Argentina,ARG,2003,wage_salaried_workers,74.2767120612326
+Argentina,ARG,2004,employment_agriculture,10.737349351103
+Argentina,ARG,2004,lfp_female,49.963
+Argentina,ARG,2004,lfp_total,61.943
+Argentina,ARG,2004,unemployment_total,13.522
+Argentina,ARG,2004,unemployment_youth,29.323
+Argentina,ARG,2004,vulnerable_employment,21.6028718502752
+Argentina,ARG,2004,wage_salaried_workers,74.3830640962689
+Argentina,ARG,2005,employment_agriculture,10.2704748548924
+Argentina,ARG,2005,lfp_female,49.098
+Argentina,ARG,2005,lfp_total,61.511
+Argentina,ARG,2005,unemployment_total,11.506
+Argentina,ARG,2005,unemployment_youth,26.03
+Argentina,ARG,2005,vulnerable_employment,21.2797063654732
+Argentina,ARG,2005,wage_salaried_workers,74.7486989254213
+Argentina,ARG,2006,employment_agriculture,9.82702638961128
+Argentina,ARG,2006,lfp_female,49.738
+Argentina,ARG,2006,lfp_total,61.795
+Argentina,ARG,2006,unemployment_total,10.078
+Argentina,ARG,2006,unemployment_youth,23.659
+Argentina,ARG,2006,vulnerable_employment,20.2573051041667
+Argentina,ARG,2006,wage_salaried_workers,75.6477142504474
+Argentina,ARG,2007,employment_agriculture,9.44548870469177
+Argentina,ARG,2007,lfp_female,48.901
+Argentina,ARG,2007,lfp_total,61.114
+Argentina,ARG,2007,unemployment_total,8.469
+Argentina,ARG,2007,vulnerable_employment,19.178244400597
+Argentina,ARG,2007,wage_salaried_workers,76.3567692037841
+Argentina,ARG,2008,employment_agriculture,9.16991179618588
+Argentina,ARG,2008,lfp_female,48.064
+Argentina,ARG,2008,lfp_total,60.428
+Argentina,ARG,2008,unemployment_total,7.837
+Argentina,ARG,2008,unemployment_youth,18.837
+Argentina,ARG,2008,vulnerable_employment,19.1016841857864
+Argentina,ARG,2008,wage_salaried_workers,76.3171755532833
+Argentina,ARG,2009,employment_agriculture,9.0443412609605
+Argentina,ARG,2009,lfp_female,48.789
+Argentina,ARG,2009,lfp_total,60.78
+Argentina,ARG,2009,unemployment_total,8.645
+Argentina,ARG,2009,unemployment_youth,21.165
+Argentina,ARG,2009,vulnerable_employment,19.5906993047639
+Argentina,ARG,2009,wage_salaried_workers,75.9565126265765
+Argentina,ARG,2010,employment_agriculture,8.71079172416965
+Argentina,ARG,2010,lfp_female,47.689
+Argentina,ARG,2010,lfp_total,60.187
+Argentina,ARG,2010,unemployment_total,7.714
+Argentina,ARG,2010,unemployment_youth,19.358
+Argentina,ARG,2010,vulnerable_employment,19.0490238114851
+Argentina,ARG,2010,wage_salaried_workers,76.4427737924169
+Argentina,ARG,2011,employment_agriculture,8.53394251407143
+Argentina,ARG,2011,lfp_female,47.947
+Argentina,ARG,2011,lfp_total,60.651
+Argentina,ARG,2011,unemployment_total,7.18
+Argentina,ARG,2011,unemployment_youth,18.727
+Argentina,ARG,2011,vulnerable_employment,18.6211188839315
+Argentina,ARG,2011,wage_salaried_workers,76.9003037524349
+Argentina,ARG,2012,employment_agriculture,8.38820617782708
+Argentina,ARG,2012,lfp_female,48.055
+Argentina,ARG,2012,lfp_total,60.362
+Argentina,ARG,2012,unemployment_total,7.217
+Argentina,ARG,2012,unemployment_youth,18.282
+Argentina,ARG,2012,vulnerable_employment,19.0299608764648
+Argentina,ARG,2012,wage_salaried_workers,77.0048366431502
+Argentina,ARG,2013,employment_agriculture,8.22769610090529
+Argentina,ARG,2013,lfp_female,47.642
+Argentina,ARG,2013,lfp_total,59.962
+Argentina,ARG,2013,unemployment_total,7.1
+Argentina,ARG,2013,unemployment_youth,19.43
+Argentina,ARG,2013,vulnerable_employment,19.6857850931616
+Argentina,ARG,2013,wage_salaried_workers,76.4525699007102
+Argentina,ARG,2014,employment_agriculture,8.17466957589193
+Argentina,ARG,2014,lfp_female,47.417
+Argentina,ARG,2014,lfp_total,59.444
+Argentina,ARG,2014,unemployment_total,7.268
+Argentina,ARG,2014,unemployment_youth,18.843
+Argentina,ARG,2014,vulnerable_employment,20.1779734655309
+Argentina,ARG,2014,wage_salaried_workers,76.3465264933364
+Argentina,ARG,2015,employment_agriculture,7.97810861263688
+Argentina,ARG,2015,lfp_female,47.498
+Argentina,ARG,2015,lfp_total,59.232
+Argentina,ARG,2015,vulnerable_employment,20.604372046677
+Argentina,ARG,2015,wage_salaried_workers,75.7970270055748
+Argentina,ARG,2016,employment_agriculture,7.93976871110963
+Argentina,ARG,2016,lfp_female,47.582
+Argentina,ARG,2016,lfp_total,59.02
+Argentina,ARG,2016,vulnerable_employment,21.0846506714366
+Argentina,ARG,2016,wage_salaried_workers,75.2063257897095
+Argentina,ARG,2017,employment_agriculture,7.76779997823827
+Argentina,ARG,2017,lfp_female,47.666
+Argentina,ARG,2017,lfp_total,58.808
+Argentina,ARG,2017,unemployment_total,8.347
+Argentina,ARG,2017,unemployment_youth,22.64
+Argentina,ARG,2017,vulnerable_employment,21.505941986483
+Argentina,ARG,2017,wage_salaried_workers,74.6599937347534
+Argentina,ARG,2018,employment_agriculture,7.72421488276846
+Argentina,ARG,2018,lfp_female,49.146
+Argentina,ARG,2018,lfp_total,59.595
+Argentina,ARG,2018,unemployment_total,9.22
+Argentina,ARG,2018,unemployment_youth,23.727
+Argentina,ARG,2018,vulnerable_employment,21.6175577222417
+Argentina,ARG,2018,wage_salaried_workers,74.4711648639319
+Argentina,ARG,2019,employment_agriculture,7.61304714991947
+Argentina,ARG,2019,lfp_female,50
+Argentina,ARG,2019,lfp_total,60.289
+Argentina,ARG,2019,unemployment_total,9.843
+Argentina,ARG,2019,unemployment_youth,25.86
+Argentina,ARG,2019,vulnerable_employment,22.7149996003683
+Argentina,ARG,2019,wage_salaried_workers,73.4928209912151
+Argentina,ARG,2020,employment_agriculture,7.76680961200243
+Argentina,ARG,2020,lfp_female,46.486
+Argentina,ARG,2020,lfp_total,56.023
+Argentina,ARG,2020,unemployment_total,11.461
+Argentina,ARG,2020,unemployment_youth,30.173
+Argentina,ARG,2020,vulnerable_employment,24.0669497937937
+Argentina,ARG,2020,wage_salaried_workers,73.0000136812167
+Bolivia,BOL,1990,lfp_female,55.844
+Bolivia,BOL,1990,lfp_total,69.002
+Bolivia,BOL,1990,unemployment_total,7.3
+Bolivia,BOL,1991,employment_agriculture,35.1513079042135
+Bolivia,BOL,1991,lfp_female,56.347
+Bolivia,BOL,1991,lfp_total,69.329
+Bolivia,BOL,1991,unemployment_total,5.9
+Bolivia,BOL,1991,vulnerable_employment,74.1666052370772
+Bolivia,BOL,1991,wage_salaried_workers,21.3535054453918
+Bolivia,BOL,1992,employment_agriculture,37.6212983982363
+Bolivia,BOL,1992,lfp_female,56.414
+Bolivia,BOL,1992,lfp_total,69.285
+Bolivia,BOL,1992,unemployment_total,5.518
+Bolivia,BOL,1992,vulnerable_employment,73.8623294504926
+Bolivia,BOL,1992,wage_salaried_workers,21.6694188034988
+Bolivia,BOL,1993,employment_agriculture,35.8378235546412
+Bolivia,BOL,1993,lfp_female,56.939
+Bolivia,BOL,1993,lfp_total,69.52
+Bolivia,BOL,1993,unemployment_total,5.987
+Bolivia,BOL,1993,vulnerable_employment,73.6633307017892
+Bolivia,BOL,1993,wage_salaried_workers,21.9165863427416
+Bolivia,BOL,1994,employment_agriculture,33.7101197117241
+Bolivia,BOL,1994,lfp_female,57.599
+Bolivia,BOL,1994,lfp_total,69.8
+Bolivia,BOL,1994,unemployment_total,3.078
+Bolivia,BOL,1994,vulnerable_employment,73.4107026417272
+Bolivia,BOL,1994,wage_salaried_workers,22.1788604188723
+Bolivia,BOL,1995,employment_agriculture,38.3101447967662
+Bolivia,BOL,1995,lfp_female,58.237
+Bolivia,BOL,1995,lfp_total,70.085
+Bolivia,BOL,1995,unemployment_total,3.693
+Bolivia,BOL,1995,unemployment_youth,6.064
+Bolivia,BOL,1995,vulnerable_employment,73.0801208363526
+Bolivia,BOL,1995,wage_salaried_workers,22.4726091070441
+Bolivia,BOL,1996,employment_agriculture,37.6427318673746
+Bolivia,BOL,1996,lfp_female,58.814
+Bolivia,BOL,1996,lfp_total,70.341
+Bolivia,BOL,1996,unemployment_total,3.8
+Bolivia,BOL,1996,unemployment_youth,8.636
+Bolivia,BOL,1996,vulnerable_employment,72.7443089077086
+Bolivia,BOL,1996,wage_salaried_workers,22.8368901293991
+Bolivia,BOL,1997,employment_agriculture,38.9019906702972
+Bolivia,BOL,1997,lfp_female,59.45
+Bolivia,BOL,1997,lfp_total,70.66
+Bolivia,BOL,1997,unemployment_total,3.7
+Bolivia,BOL,1997,unemployment_youth,3.51
+Bolivia,BOL,1997,vulnerable_employment,72.4625340648728
+Bolivia,BOL,1997,wage_salaried_workers,23.1746739913196
+Bolivia,BOL,1998,employment_agriculture,37.9035414715811
+Bolivia,BOL,1998,lfp_female,59.291
+Bolivia,BOL,1998,lfp_total,70.491
+Bolivia,BOL,1998,vulnerable_employment,72.287787664475
+Bolivia,BOL,1998,wage_salaried_workers,23.352780619399
+Bolivia,BOL,1999,employment_agriculture,37.330180256941
+Bolivia,BOL,1999,lfp_female,59.135
+Bolivia,BOL,1999,lfp_total,70.322
+Bolivia,BOL,1999,unemployment_total,3.927
+Bolivia,BOL,1999,vulnerable_employment,72.0436771177632
+Bolivia,BOL,1999,wage_salaried_workers,23.6569977963979
+Bolivia,BOL,2000,employment_agriculture,36.6099584812135
+Bolivia,BOL,2000,lfp_female,58.98
+Bolivia,BOL,2000,lfp_total,70.152
+Bolivia,BOL,2000,unemployment_total,4.79
+Bolivia,BOL,2000,unemployment_youth,8.544
+Bolivia,BOL,2000,vulnerable_employment,71.9102148708161
+Bolivia,BOL,2000,wage_salaried_workers,24.9832187826891
+Bolivia,BOL,2001,employment_agriculture,41.7594305497931
+Bolivia,BOL,2001,lfp_female,58.83
+Bolivia,BOL,2001,lfp_total,69.981
+Bolivia,BOL,2001,unemployment_total,5.242
+Bolivia,BOL,2001,vulnerable_employment,71.717652811025
+Bolivia,BOL,2001,wage_salaried_workers,25.191031450019
+Bolivia,BOL,2002,employment_agriculture,39.689843392934
+Bolivia,BOL,2002,lfp_female,58.69
+Bolivia,BOL,2002,lfp_total,69.81
+Bolivia,BOL,2002,unemployment_total,5.476
+Bolivia,BOL,2002,vulnerable_employment,71.3428845346001
+Bolivia,BOL,2002,wage_salaried_workers,23.1835383696949
+Bolivia,BOL,2003,employment_agriculture,32.7285535078715
+Bolivia,BOL,2003,lfp_female,58.561
+Bolivia,BOL,2003,lfp_total,69.639
+Bolivia,BOL,2003,vulnerable_employment,68.6845799150333
+Bolivia,BOL,2003,wage_salaried_workers,25.8532040782805
+Bolivia,BOL,2004,employment_agriculture,32.7286960150389
+Bolivia,BOL,2004,lfp_female,58.433
+Bolivia,BOL,2004,lfp_total,69.467
+Bolivia,BOL,2004,unemployment_total,4.167
+Bolivia,BOL,2004,vulnerable_employment,68.398786494882
+Bolivia,BOL,2004,wage_salaried_workers,26.0939136403072
+Bolivia,BOL,2005,employment_agriculture,36.1513053363708
+Bolivia,BOL,2005,lfp_female,58.305
+Bolivia,BOL,2005,lfp_total,69.294
+Bolivia,BOL,2005,unemployment_total,5.446
+Bolivia,BOL,2005,vulnerable_employment,68.1334015628131
+Bolivia,BOL,2005,wage_salaried_workers,26.3404332770888
+Bolivia,BOL,2006,employment_agriculture,37.0084911917765
+Bolivia,BOL,2006,lfp_female,58.177
+Bolivia,BOL,2006,lfp_total,69.121
+Bolivia,BOL,2006,unemployment_total,5.08
+Bolivia,BOL,2006,vulnerable_employment,69.0915700718119
+Bolivia,BOL,2006,wage_salaried_workers,26.2777938485124
+Bolivia,BOL,2007,employment_agriculture,33.7435071194995
+Bolivia,BOL,2007,lfp_female,58.05
+Bolivia,BOL,2007,lfp_total,68.947
+Bolivia,BOL,2007,unemployment_total,5.175
+Bolivia,BOL,2007,vulnerable_employment,65.4201974637439
+Bolivia,BOL,2007,wage_salaried_workers,28.9365802349177
+Bolivia,BOL,2008,employment_agriculture,28.9645642457905
+Bolivia,BOL,2008,lfp_female,57.924
+Bolivia,BOL,2008,lfp_total,68.773
+Bolivia,BOL,2008,unemployment_total,2.603
+Bolivia,BOL,2008,unemployment_youth,5.698
+Bolivia,BOL,2008,vulnerable_employment,65.4125948848405
+Bolivia,BOL,2008,wage_salaried_workers,28.5895959568799
+Bolivia,BOL,2009,employment_agriculture,27.9142437529609
+Bolivia,BOL,2009,lfp_female,57.798
+Bolivia,BOL,2009,lfp_total,68.598
+Bolivia,BOL,2009,unemployment_total,2.973
+Bolivia,BOL,2009,unemployment_youth,5.303
+Bolivia,BOL,2009,vulnerable_employment,63.8124807589565
+Bolivia,BOL,2009,wage_salaried_workers,31.2261715926039
+Bolivia,BOL,2010,employment_agriculture,29.8040198576427
+Bolivia,BOL,2010,lfp_female,57.671
+Bolivia,BOL,2010,lfp_total,68.422
+Bolivia,BOL,2010,vulnerable_employment,64.6038081087248
+Bolivia,BOL,2010,wage_salaried_workers,30.1379627371357
+Bolivia,BOL,2011,employment_agriculture,31.5087515949538
+Bolivia,BOL,2011,lfp_female,57.545
+Bolivia,BOL,2011,lfp_total,68.247
+Bolivia,BOL,2011,unemployment_total,2.255
+Bolivia,BOL,2011,unemployment_youth,5.262
+Bolivia,BOL,2011,vulnerable_employment,65.3774636104482
+Bolivia,BOL,2011,wage_salaried_workers,29.0592452836821
+Bolivia,BOL,2012,employment_agriculture,29.2461174583291
+Bolivia,BOL,2012,lfp_female,57.42
+Bolivia,BOL,2012,lfp_total,68.07
+Bolivia,BOL,2012,unemployment_total,2.066
+Bolivia,BOL,2012,unemployment_youth,3.402
+Bolivia,BOL,2012,vulnerable_employment,63.1116316927195
+Bolivia,BOL,2012,wage_salaried_workers,30.3016076662622
+Bolivia,BOL,2013,employment_agriculture,31.1048260743279
+Bolivia,BOL,2013,lfp_female,57.294
+Bolivia,BOL,2013,lfp_total,67.893
+Bolivia,BOL,2013,unemployment_total,2.437
+Bolivia,BOL,2013,unemployment_youth,5.586
+Bolivia,BOL,2013,vulnerable_employment,65.3711622818641
+Bolivia,BOL,2013,wage_salaried_workers,29.22962598613
+Bolivia,BOL,2014,employment_agriculture,29.1229457953441
+Bolivia,BOL,2014,lfp_female,57.169
+Bolivia,BOL,2014,lfp_total,67.716
+Bolivia,BOL,2014,unemployment_total,2.021
+Bolivia,BOL,2014,unemployment_youth,4.757
+Bolivia,BOL,2014,vulnerable_employment,65.435299536553
+Bolivia,BOL,2014,wage_salaried_workers,26.7074745406834
+Bolivia,BOL,2015,employment_agriculture,27.9913929784824
+Bolivia,BOL,2015,lfp_female,57.044
+Bolivia,BOL,2015,lfp_total,67.538
+Bolivia,BOL,2015,unemployment_total,3.111
+Bolivia,BOL,2015,unemployment_youth,6.975
+Bolivia,BOL,2015,vulnerable_employment,67.3596828992072
+Bolivia,BOL,2015,wage_salaried_workers,28.3000926593226
+Bolivia,BOL,2016,employment_agriculture,27.5245435383413
+Bolivia,BOL,2016,lfp_female,56.919
+Bolivia,BOL,2016,lfp_total,67.359
+Bolivia,BOL,2016,unemployment_total,3.498
+Bolivia,BOL,2016,unemployment_youth,6.814
+Bolivia,BOL,2016,vulnerable_employment,67.1344421590832
+Bolivia,BOL,2016,wage_salaried_workers,28.5718262302803
+Bolivia,BOL,2017,employment_agriculture,28.2661150516845
+Bolivia,BOL,2017,lfp_female,59.112
+Bolivia,BOL,2017,lfp_total,68.634
+Bolivia,BOL,2017,unemployment_total,3.655
+Bolivia,BOL,2017,unemployment_youth,6.698
+Bolivia,BOL,2017,vulnerable_employment,65.6688233715507
+Bolivia,BOL,2017,wage_salaried_workers,29.3127731385443
+Bolivia,BOL,2018,employment_agriculture,28.7570263173778
+Bolivia,BOL,2018,lfp_female,63.56
+Bolivia,BOL,2018,lfp_total,71.798
+Bolivia,BOL,2018,unemployment_total,3.519
+Bolivia,BOL,2018,unemployment_youth,6.884
+Bolivia,BOL,2018,vulnerable_employment,65.7380978893668
+Bolivia,BOL,2018,wage_salaried_workers,29.6426803113419
+Bolivia,BOL,2019,employment_agriculture,25.1991880579003
+Bolivia,BOL,2019,lfp_female,66.243
+Bolivia,BOL,2019,lfp_total,74.158
+Bolivia,BOL,2019,unemployment_total,3.682
+Bolivia,BOL,2019,unemployment_youth,7.067
+Bolivia,BOL,2019,vulnerable_employment,64.1768785065462
+Bolivia,BOL,2019,wage_salaried_workers,31.8639958571817
+Bolivia,BOL,2020,employment_agriculture,27.8784641014283
+Bolivia,BOL,2020,lfp_female,65.02
+Bolivia,BOL,2020,lfp_total,72.264
+Bolivia,BOL,2020,unemployment_total,7.903
+Bolivia,BOL,2020,unemployment_youth,16.07
+Bolivia,BOL,2020,vulnerable_employment,66.6040077034208
+Bolivia,BOL,2020,wage_salaried_workers,30.2019889750457
+Brazil,BRA,1990,lfp_female,44.405
+Brazil,BRA,1990,lfp_total,64.676
+Brazil,BRA,1990,unemployment_total,4.703
+Brazil,BRA,1990,unemployment_youth,8.55
+Brazil,BRA,1991,employment_agriculture,16.1012149923694
+Brazil,BRA,1991,lfp_female,44.487
+Brazil,BRA,1991,lfp_total,64.72
+Brazil,BRA,1991,vulnerable_employment,30.6005417135126
+Brazil,BRA,1991,wage_salaried_workers,64.8069605712321
+Brazil,BRA,1992,employment_agriculture,16.4236355246455
+Brazil,BRA,1992,lfp_female,45.604
+Brazil,BRA,1992,lfp_total,64.982
+Brazil,BRA,1992,unemployment_total,7.086
+Brazil,BRA,1992,unemployment_youth,13.201
+Brazil,BRA,1992,vulnerable_employment,30.8126143182468
+Brazil,BRA,1992,wage_salaried_workers,64.5594787987919
+Brazil,BRA,1993,employment_agriculture,16.2170470565781
+Brazil,BRA,1993,lfp_female,46.718
+Brazil,BRA,1993,lfp_total,65.227
+Brazil,BRA,1993,unemployment_total,6.03
+Brazil,BRA,1993,unemployment_youth,11.534
+Brazil,BRA,1993,vulnerable_employment,30.8154167069379
+Brazil,BRA,1993,wage_salaried_workers,64.5203102193824
+Brazil,BRA,1994,employment_agriculture,15.9111613415484
+Brazil,BRA,1994,lfp_female,47.821
+Brazil,BRA,1994,lfp_total,65.452
+Brazil,BRA,1994,vulnerable_employment,30.6087472333568
+Brazil,BRA,1994,wage_salaried_workers,64.6911923844562
+Brazil,BRA,1995,employment_agriculture,15.7064322851078
+Brazil,BRA,1995,lfp_female,48.916
+Brazil,BRA,1995,lfp_total,65.663
+Brazil,BRA,1995,unemployment_total,7.092
+Brazil,BRA,1995,unemployment_youth,13.334
+Brazil,BRA,1995,vulnerable_employment,30.4797732205289
+Brazil,BRA,1995,wage_salaried_workers,64.7879646462215
+Brazil,BRA,1996,employment_agriculture,14.7062823288017
+Brazil,BRA,1996,lfp_female,47.676
+Brazil,BRA,1996,lfp_total,63.949
+Brazil,BRA,1996,unemployment_total,8.035
+Brazil,BRA,1996,unemployment_youth,14.628
+Brazil,BRA,1996,vulnerable_employment,29.4280666436194
+Brazil,BRA,1996,wage_salaried_workers,66.18787419231
+Brazil,BRA,1997,employment_agriculture,14.5539304301415
+Brazil,BRA,1997,lfp_female,48.677
+Brazil,BRA,1997,lfp_total,64.787
+Brazil,BRA,1997,unemployment_total,9.003
+Brazil,BRA,1997,unemployment_youth,16.67
+Brazil,BRA,1997,vulnerable_employment,29.8052780965293
+Brazil,BRA,1997,wage_salaried_workers,65.4116679142875
+Brazil,BRA,1998,employment_agriculture,13.8935523130269
+Brazil,BRA,1998,lfp_female,49.48
+Brazil,BRA,1998,lfp_total,64.922
+Brazil,BRA,1998,unemployment_total,10.15
+Brazil,BRA,1998,unemployment_youth,19.259
+Brazil,BRA,1998,vulnerable_employment,29.9026533951689
+Brazil,BRA,1998,wage_salaried_workers,65.2853773064255
+Brazil,BRA,1999,employment_agriculture,14.3766741005344
+Brazil,BRA,1999,lfp_female,50.801
+Brazil,BRA,1999,lfp_total,65.595
+Brazil,BRA,1999,unemployment_total,11.125
+Brazil,BRA,1999,unemployment_youth,20.639
+Brazil,BRA,1999,vulnerable_employment,30.4651119441301
+Brazil,BRA,1999,wage_salaried_workers,64.6983636125143
+Brazil,BRA,2000,employment_agriculture,14.2078357408572
+Brazil,BRA,2000,lfp_female,51.851
+Brazil,BRA,2000,lfp_total,65.807
+Brazil,BRA,2000,vulnerable_employment,30.2047258950805
+Brazil,BRA,2000,wage_salaried_workers,64.9556805393037
+Brazil,BRA,2001,employment_agriculture,14.1381346536881
+Brazil,BRA,2001,lfp_female,52.957
+Brazil,BRA,2001,lfp_total,66.034
+Brazil,BRA,2001,unemployment_total,10.649
+Brazil,BRA,2001,unemployment_youth,20.002
+Brazil,BRA,2001,vulnerable_employment,29.9897609694399
+Brazil,BRA,2001,wage_salaried_workers,65.1793288093543
+Brazil,BRA,2002,employment_agriculture,14.2200104185234
+Brazil,BRA,2002,lfp_female,54.57
+Brazil,BRA,2002,lfp_total,66.975
+Brazil,BRA,2002,unemployment_total,10.641
+Brazil,BRA,2002,unemployment_youth,20.602
+Brazil,BRA,2002,vulnerable_employment,30.0866840763169
+Brazil,BRA,2002,wage_salaried_workers,65.0572048128055
+Brazil,BRA,2003,employment_agriculture,14.3769496030055
+Brazil,BRA,2003,lfp_female,54.776
+Brazil,BRA,2003,lfp_total,66.898
+Brazil,BRA,2003,unemployment_total,11.168
+Brazil,BRA,2003,unemployment_youth,21.352
+Brazil,BRA,2003,vulnerable_employment,30.1785257482827
+Brazil,BRA,2003,wage_salaried_workers,65.0312961788855
+Brazil,BRA,2004,employment_agriculture,14.8280199077045
+Brazil,BRA,2004,lfp_female,55.642
+Brazil,BRA,2004,lfp_total,67.364
+Brazil,BRA,2004,unemployment_total,10.072
+Brazil,BRA,2004,unemployment_youth,20.02
+Brazil,BRA,2004,vulnerable_employment,29.6901297706027
+Brazil,BRA,2004,wage_salaried_workers,65.6184531213899
+Brazil,BRA,2005,employment_agriculture,14.3285033979698
+Brazil,BRA,2005,lfp_female,56.859
+Brazil,BRA,2005,lfp_total,68.05
+Brazil,BRA,2005,unemployment_total,10.551
+Brazil,BRA,2005,unemployment_youth,21.346
+Brazil,BRA,2005,vulnerable_employment,29.6544876944097
+Brazil,BRA,2005,wage_salaried_workers,65.5094758001007
+Brazil,BRA,2006,employment_agriculture,13.3626279719814
+Brazil,BRA,2006,lfp_female,56.546
+Brazil,BRA,2006,lfp_total,67.705
+Brazil,BRA,2006,unemployment_total,9.692
+Brazil,BRA,2006,unemployment_youth,19.916
+Brazil,BRA,2006,vulnerable_employment,28.6572677191098
+Brazil,BRA,2006,wage_salaried_workers,66.2841565801506
+Brazil,BRA,2007,employment_agriculture,12.4684533242586
+Brazil,BRA,2007,lfp_female,56.286
+Brazil,BRA,2007,lfp_total,67.295
+Brazil,BRA,2007,unemployment_total,9.28
+Brazil,BRA,2007,unemployment_youth,18.899
+Brazil,BRA,2007,vulnerable_employment,28.2495822888988
+Brazil,BRA,2007,wage_salaried_workers,67.4270713492718
+Brazil,BRA,2008,employment_agriculture,11.6716010643413
+Brazil,BRA,2008,lfp_female,56.039
+Brazil,BRA,2008,lfp_total,67.173
+Brazil,BRA,2008,unemployment_total,8.268
+Brazil,BRA,2008,unemployment_youth,17.671
+Brazil,BRA,2008,vulnerable_employment,26.4611469990898
+Brazil,BRA,2008,wage_salaried_workers,68.459006756181
+Brazil,BRA,2009,employment_agriculture,11.2787023091694
+Brazil,BRA,2009,lfp_female,56.567
+Brazil,BRA,2009,lfp_total,67.401
+Brazil,BRA,2009,unemployment_total,9.419
+Brazil,BRA,2009,unemployment_youth,19.881
+Brazil,BRA,2009,vulnerable_employment,26.162873506076
+Brazil,BRA,2009,wage_salaried_workers,68.9621354300214
+Brazil,BRA,2010,employment_agriculture,10.5153618588412
+Brazil,BRA,2010,lfp_female,55.049
+Brazil,BRA,2010,lfp_total,66.145
+Brazil,BRA,2010,vulnerable_employment,25.8550019135957
+Brazil,BRA,2010,wage_salaried_workers,69.7450784493857
+Brazil,BRA,2011,employment_agriculture,9.91359783747564
+Brazil,BRA,2011,lfp_female,53.517
+Brazil,BRA,2011,lfp_total,64.87
+Brazil,BRA,2011,unemployment_total,7.578
+Brazil,BRA,2011,unemployment_youth,16.986
+Brazil,BRA,2011,vulnerable_employment,25.5304982941098
+Brazil,BRA,2011,wage_salaried_workers,70.5444793309221
+Brazil,BRA,2012,employment_agriculture,9.84814738146128
+Brazil,BRA,2012,lfp_female,52.873
+Brazil,BRA,2012,lfp_total,64.409
+Brazil,BRA,2012,unemployment_total,7.251
+Brazil,BRA,2012,unemployment_youth,15.744
+Brazil,BRA,2012,vulnerable_employment,25.3469708350551
+Brazil,BRA,2012,wage_salaried_workers,70.7208329782234
+Brazil,BRA,2013,employment_agriculture,10.026069695524
+Brazil,BRA,2013,lfp_female,52.826
+Brazil,BRA,2013,lfp_total,64.314
+Brazil,BRA,2013,unemployment_total,7.071
+Brazil,BRA,2013,unemployment_youth,15.588
+Brazil,BRA,2013,vulnerable_employment,25.4302488749907
+Brazil,BRA,2013,wage_salaried_workers,70.5306933721907
+Brazil,BRA,2014,employment_agriculture,9.30650434255853
+Brazil,BRA,2014,lfp_female,52.714
+Brazil,BRA,2014,lfp_total,64.039
+Brazil,BRA,2014,unemployment_total,6.755
+Brazil,BRA,2014,unemployment_youth,15.405
+Brazil,BRA,2014,vulnerable_employment,25.3338754286233
+Brazil,BRA,2014,wage_salaried_workers,70.6380774511164
+Brazil,BRA,2015,employment_agriculture,9.33239155729419
+Brazil,BRA,2015,lfp_female,53.323
+Brazil,BRA,2015,lfp_total,64.275
+Brazil,BRA,2015,unemployment_total,8.538
+Brazil,BRA,2015,unemployment_youth,19.369
+Brazil,BRA,2015,vulnerable_employment,26.2570850324328
+Brazil,BRA,2015,wage_salaried_workers,69.471260551692
+Brazil,BRA,2016,employment_agriculture,9.79792938880965
+Brazil,BRA,2016,lfp_female,53.522
+Brazil,BRA,2016,lfp_total,64.29
+Brazil,BRA,2016,unemployment_total,11.58
+Brazil,BRA,2016,unemployment_youth,26.429
+Brazil,BRA,2016,vulnerable_employment,26.6500334165773
+Brazil,BRA,2016,wage_salaried_workers,69.1017376708992
+Brazil,BRA,2017,employment_agriculture,9.19143068916888
+Brazil,BRA,2017,lfp_female,54.353
+Brazil,BRA,2017,lfp_total,64.525
+Brazil,BRA,2017,unemployment_total,12.792
+Brazil,BRA,2017,unemployment_youth,28.446
+Brazil,BRA,2017,vulnerable_employment,26.9085129573391
+Brazil,BRA,2017,wage_salaried_workers,68.4883037113466
+Brazil,BRA,2018,employment_agriculture,9.05694322318805
+Brazil,BRA,2018,lfp_female,54.581
+Brazil,BRA,2018,lfp_total,64.501
+Brazil,BRA,2018,unemployment_total,12.329
+Brazil,BRA,2018,unemployment_youth,27.836
+Brazil,BRA,2018,vulnerable_employment,27.1841141875625
+Brazil,BRA,2018,wage_salaried_workers,68.1019662970011
+Brazil,BRA,2019,employment_agriculture,8.87727798547265
+Brazil,BRA,2019,lfp_female,55.306
+Brazil,BRA,2019,lfp_total,64.887
+Brazil,BRA,2019,unemployment_total,11.936
+Brazil,BRA,2019,unemployment_youth,27.007
+Brazil,BRA,2019,vulnerable_employment,27.6011508281783
+Brazil,BRA,2019,wage_salaried_workers,67.7840573288815
+Brazil,BRA,2020,employment_agriculture,9.31407456340287
+Brazil,BRA,2020,lfp_female,50.338
+Brazil,BRA,2020,lfp_total,60.479
+Brazil,BRA,2020,unemployment_total,13.697
+Brazil,BRA,2020,unemployment_youth,30.211
+Brazil,BRA,2020,vulnerable_employment,27.9396077371374
+Brazil,BRA,2020,wage_salaried_workers,67.4937055183708
+Chile,CHL,1990,lfp_female,30.983
+Chile,CHL,1990,lfp_total,52.514
+Chile,CHL,1990,unemployment_total,5.662
+Chile,CHL,1990,unemployment_youth,13.063
+Chile,CHL,1991,employment_agriculture,16.7225908828621
+Chile,CHL,1991,lfp_female,31.873
+Chile,CHL,1991,lfp_total,53.199
+Chile,CHL,1991,unemployment_total,5.27
+Chile,CHL,1991,unemployment_youth,12.702
+Chile,CHL,1991,vulnerable_employment,23.5905992067017
+Chile,CHL,1991,wage_salaried_workers,72.5671157709826
+Chile,CHL,1992,employment_agriculture,15.8316631298229
+Chile,CHL,1992,lfp_female,33.205
+Chile,CHL,1992,lfp_total,54.247
+Chile,CHL,1992,unemployment_total,4.406
+Chile,CHL,1992,unemployment_youth,10.904
+Chile,CHL,1992,vulnerable_employment,23.1897518159105
+Chile,CHL,1992,wage_salaried_workers,72.4957702255703
+Chile,CHL,1993,employment_agriculture,14.4872204176795
+Chile,CHL,1993,lfp_female,34.088
+Chile,CHL,1993,lfp_total,54.81
+Chile,CHL,1993,unemployment_total,4.486
+Chile,CHL,1993,unemployment_youth,10.953
+Chile,CHL,1993,vulnerable_employment,22.9092667519167
+Chile,CHL,1993,wage_salaried_workers,72.9002201561211
+Chile,CHL,1994,employment_agriculture,14.1575535625321
+Chile,CHL,1994,lfp_female,34.784
+Chile,CHL,1994,lfp_total,55.206
+Chile,CHL,1994,unemployment_total,5.874
+Chile,CHL,1994,unemployment_youth,13.183
+Chile,CHL,1994,vulnerable_employment,22.6362119614534
+Chile,CHL,1994,wage_salaried_workers,73.3047056887572
+Chile,CHL,1995,employment_agriculture,13.704046525374
+Chile,CHL,1995,lfp_female,35.896
+Chile,CHL,1995,lfp_total,56.03
+Chile,CHL,1995,unemployment_total,4.702
+Chile,CHL,1995,unemployment_youth,11.499
+Chile,CHL,1995,vulnerable_employment,22.3883412869365
+Chile,CHL,1995,wage_salaried_workers,73.3108635693922
+Chile,CHL,1996,employment_agriculture,13.4255127415624
+Chile,CHL,1996,lfp_female,36.756
+Chile,CHL,1996,lfp_total,56.63
+Chile,CHL,1996,unemployment_total,6.326
+Chile,CHL,1996,unemployment_youth,18.208
+Chile,CHL,1996,vulnerable_employment,22.2255430807655
+Chile,CHL,1996,wage_salaried_workers,73.2306375386238
+Chile,CHL,1997,employment_agriculture,12.5861355168131
+Chile,CHL,1997,lfp_female,37.492
+Chile,CHL,1997,lfp_total,56.619
+Chile,CHL,1997,unemployment_total,6.118
+Chile,CHL,1997,unemployment_youth,17.836
+Chile,CHL,1997,vulnerable_employment,22.0295144847792
+Chile,CHL,1997,wage_salaried_workers,73.2656834402545
+Chile,CHL,1998,employment_agriculture,12.5767355482361
+Chile,CHL,1998,lfp_female,37.854
+Chile,CHL,1998,lfp_total,56.752
+Chile,CHL,1998,unemployment_total,6.412
+Chile,CHL,1998,unemployment_youth,18.097
+Chile,CHL,1998,vulnerable_employment,21.9031822878644
+Chile,CHL,1998,wage_salaried_workers,73.2346025627063
+Chile,CHL,1999,employment_agriculture,12.6009631988572
+Chile,CHL,1999,lfp_female,38.096
+Chile,CHL,1999,lfp_total,56.647
+Chile,CHL,1999,unemployment_total,10.141
+Chile,CHL,1999,unemployment_youth,25.66
+Chile,CHL,1999,vulnerable_employment,21.8456182404067
+Chile,CHL,1999,wage_salaried_workers,73.207945008766
+Chile,CHL,2000,employment_agriculture,12.6078068236973
+Chile,CHL,2000,lfp_female,37.7
+Chile,CHL,2000,lfp_total,55.909
+Chile,CHL,2000,unemployment_total,9.668
+Chile,CHL,2000,unemployment_youth,25.054
+Chile,CHL,2000,vulnerable_employment,21.7595433210313
+Chile,CHL,2000,wage_salaried_workers,73.2072173423606
+Chile,CHL,2001,employment_agriculture,11.8519540898375
+Chile,CHL,2001,lfp_female,36.726
+Chile,CHL,2001,lfp_total,55.014
+Chile,CHL,2001,unemployment_total,9.854
+Chile,CHL,2001,unemployment_youth,24.781
+Chile,CHL,2001,vulnerable_employment,21.6490768553765
+Chile,CHL,2001,wage_salaried_workers,73.4053186307305
+Chile,CHL,2002,employment_agriculture,11.7672644382758
+Chile,CHL,2002,lfp_female,36.448
+Chile,CHL,2002,lfp_total,54.512
+Chile,CHL,2002,unemployment_total,9.801
+Chile,CHL,2002,unemployment_youth,25.225
+Chile,CHL,2002,vulnerable_employment,21.5686560496095
+Chile,CHL,2002,wage_salaried_workers,73.5783976414874
+Chile,CHL,2003,employment_agriculture,11.8496125473016
+Chile,CHL,2003,lfp_female,37.8
+Chile,CHL,2003,lfp_total,55.031
+Chile,CHL,2003,unemployment_total,9.538
+Chile,CHL,2003,unemployment_youth,24.97
+Chile,CHL,2003,vulnerable_employment,21.4646255257433
+Chile,CHL,2003,wage_salaried_workers,73.7732710870456
+Chile,CHL,2004,employment_agriculture,11.3887226278515
+Chile,CHL,2004,lfp_female,39.211
+Chile,CHL,2004,lfp_total,55.397
+Chile,CHL,2004,unemployment_total,10.007
+Chile,CHL,2004,unemployment_youth,24.558
+Chile,CHL,2004,vulnerable_employment,21.2191814264433
+Chile,CHL,2004,wage_salaried_workers,74.3131670004983
+Chile,CHL,2005,employment_agriculture,10.9538898157057
+Chile,CHL,2005,lfp_female,40.131
+Chile,CHL,2005,lfp_total,55.735
+Chile,CHL,2005,unemployment_total,9.238
+Chile,CHL,2005,unemployment_youth,19.731
+Chile,CHL,2005,vulnerable_employment,20.9831423537935
+Chile,CHL,2005,wage_salaried_workers,74.8416211803494
+Chile,CHL,2006,employment_agriculture,10.5564482345306
+Chile,CHL,2006,lfp_female,41.288
+Chile,CHL,2006,lfp_total,56.875
+Chile,CHL,2006,unemployment_total,7.804
+Chile,CHL,2006,unemployment_youth,18.314
+Chile,CHL,2006,vulnerable_employment,20.6557737731495
+Chile,CHL,2006,wage_salaried_workers,75.4562123367588
+Chile,CHL,2007,employment_agriculture,10.1455417538985
+Chile,CHL,2007,lfp_female,42.235
+Chile,CHL,2007,lfp_total,57.348
+Chile,CHL,2007,unemployment_total,7.136
+Chile,CHL,2007,unemployment_youth,17.842
+Chile,CHL,2007,vulnerable_employment,20.4238694012793
+Chile,CHL,2007,wage_salaried_workers,75.6644964920821
+Chile,CHL,2008,employment_agriculture,9.73416251195751
+Chile,CHL,2008,lfp_female,44.182
+Chile,CHL,2008,lfp_total,58.546
+Chile,CHL,2008,unemployment_total,7.796
+Chile,CHL,2008,unemployment_youth,19.707
+Chile,CHL,2008,vulnerable_employment,20.2827253700611
+Chile,CHL,2008,wage_salaried_workers,75.7834661336493
+Chile,CHL,2009,employment_agriculture,9.5318972357913
+Chile,CHL,2009,lfp_female,44.615
+Chile,CHL,2009,lfp_total,58.345
+Chile,CHL,2009,unemployment_total,9.689
+Chile,CHL,2009,unemployment_youth,22.575
+Chile,CHL,2009,vulnerable_employment,20.1151139848596
+Chile,CHL,2009,wage_salaried_workers,75.9459499204225
+Chile,CHL,2010,employment_agriculture,9.19077771292268
+Chile,CHL,2010,lfp_female,46.856
+Chile,CHL,2010,lfp_total,60.369
+Chile,CHL,2010,unemployment_total,8.547
+Chile,CHL,2010,unemployment_youth,18.976
+Chile,CHL,2010,vulnerable_employment,19.9468654027448
+Chile,CHL,2010,wage_salaried_workers,76.1116154400992
+Chile,CHL,2011,employment_agriculture,8.85227622590013
+Chile,CHL,2011,lfp_female,48.913
+Chile,CHL,2011,lfp_total,61.715
+Chile,CHL,2011,unemployment_total,7.492
+Chile,CHL,2011,unemployment_youth,17.907
+Chile,CHL,2011,vulnerable_employment,19.9359022365088
+Chile,CHL,2011,wage_salaried_workers,76.1288893753508
+Chile,CHL,2012,employment_agriculture,8.49483056373808
+Chile,CHL,2012,lfp_female,49.179
+Chile,CHL,2012,lfp_total,61.688
+Chile,CHL,2012,unemployment_total,6.79
+Chile,CHL,2012,unemployment_youth,16.828
+Chile,CHL,2012,vulnerable_employment,19.1568100362915
+Chile,CHL,2012,wage_salaried_workers,77.2899150290197
+Chile,CHL,2013,employment_agriculture,7.7117287101238
+Chile,CHL,2013,lfp_female,49.656
+Chile,CHL,2013,lfp_total,61.811
+Chile,CHL,2013,unemployment_total,6.361
+Chile,CHL,2013,unemployment_youth,16.582
+Chile,CHL,2013,vulnerable_employment,19.1954319216634
+Chile,CHL,2013,wage_salaried_workers,77.1722731285131
+Chile,CHL,2014,employment_agriculture,7.51091993941879
+Chile,CHL,2014,lfp_female,50.288
+Chile,CHL,2014,lfp_total,62.118
+Chile,CHL,2014,unemployment_total,6.761
+Chile,CHL,2014,unemployment_youth,16.897
+Chile,CHL,2014,vulnerable_employment,19.9398426850485
+Chile,CHL,2014,wage_salaried_workers,76.5271413406228
+Chile,CHL,2015,employment_agriculture,7.45055621763203
+Chile,CHL,2015,lfp_female,50.352
+Chile,CHL,2015,lfp_total,62.262
+Chile,CHL,2015,unemployment_total,6.605
+Chile,CHL,2015,unemployment_youth,15.758
+Chile,CHL,2015,vulnerable_employment,19.8407454018785
+Chile,CHL,2015,wage_salaried_workers,76.5925400302642
+Chile,CHL,2016,employment_agriculture,7.51260626996306
+Chile,CHL,2016,lfp_female,50.756
+Chile,CHL,2016,lfp_total,62.324
+Chile,CHL,2016,unemployment_total,6.926
+Chile,CHL,2016,unemployment_youth,15.768
+Chile,CHL,2016,vulnerable_employment,20.6669999520745
+Chile,CHL,2016,wage_salaried_workers,75.9098198285397
+Chile,CHL,2017,employment_agriculture,7.41522665150279
+Chile,CHL,2017,lfp_female,51.739
+Chile,CHL,2017,lfp_total,62.951
+Chile,CHL,2017,unemployment_total,7.3
+Chile,CHL,2017,unemployment_youth,17.852
+Chile,CHL,2017,vulnerable_employment,21.1846815872184
+Chile,CHL,2017,wage_salaried_workers,75.0394790888402
+Chile,CHL,2018,employment_agriculture,7.25607207765418
+Chile,CHL,2018,lfp_female,52.416
+Chile,CHL,2018,lfp_total,63.207
+Chile,CHL,2018,unemployment_total,7.673
+Chile,CHL,2018,unemployment_youth,18.207
+Chile,CHL,2018,vulnerable_employment,20.9748274850116
+Chile,CHL,2018,wage_salaried_workers,75.434239482389
+Chile,CHL,2019,employment_agriculture,7.03079649547351
+Chile,CHL,2019,lfp_female,52.651
+Chile,CHL,2019,lfp_total,63.072
+Chile,CHL,2019,unemployment_total,7.559
+Chile,CHL,2019,unemployment_youth,19.129
+Chile,CHL,2019,vulnerable_employment,20.8479397366575
+Chile,CHL,2019,wage_salaried_workers,75.616225313705
+Chile,CHL,2020,employment_agriculture,7.18474393125985
+Chile,CHL,2020,lfp_female,45.442
+Chile,CHL,2020,lfp_total,56.358
+Chile,CHL,2020,unemployment_total,11.18
+Chile,CHL,2020,unemployment_youth,24.853
+Chile,CHL,2020,vulnerable_employment,21.745295695875
+Chile,CHL,2020,wage_salaried_workers,74.9000623727774
+Colombia,COL,1990,lfp_female,53.361
+Colombia,COL,1990,lfp_total,66.743
+Colombia,COL,1990,unemployment_total,10.152
+Colombia,COL,1991,employment_agriculture,19.9402464715792
+Colombia,COL,1991,lfp_female,53.067
+Colombia,COL,1991,lfp_total,66.74
+Colombia,COL,1991,unemployment_total,10.124
+Colombia,COL,1991,unemployment_youth,16.125
+Colombia,COL,1991,vulnerable_employment,40.6762497956819
+Colombia,COL,1991,wage_salaried_workers,56.5437573788058
+Colombia,COL,1992,employment_agriculture,19.8514055906666
+Colombia,COL,1992,lfp_female,53.091
+Colombia,COL,1992,lfp_total,66.964
+Colombia,COL,1992,unemployment_total,9.435
+Colombia,COL,1992,unemployment_youth,15.404
+Colombia,COL,1992,vulnerable_employment,40.6174780683632
+Colombia,COL,1992,wage_salaried_workers,56.6449057738626
+Colombia,COL,1993,employment_agriculture,19.5778880515422
+Colombia,COL,1993,lfp_female,53.321
+Colombia,COL,1993,lfp_total,67.33
+Colombia,COL,1993,unemployment_total,7.8
+Colombia,COL,1993,vulnerable_employment,40.578127257562
+Colombia,COL,1993,wage_salaried_workers,56.8297383113336
+Colombia,COL,1994,employment_agriculture,19.2673602223689
+Colombia,COL,1994,lfp_female,53.647
+Colombia,COL,1994,lfp_total,67.743
+Colombia,COL,1994,unemployment_total,7.6
+Colombia,COL,1994,unemployment_youth,13.357
+Colombia,COL,1994,vulnerable_employment,39.982306078323
+Colombia,COL,1994,wage_salaried_workers,56.3927343360591
+Colombia,COL,1995,employment_agriculture,19.0416208701347
+Colombia,COL,1995,lfp_female,53.957
+Colombia,COL,1995,lfp_total,68.095
+Colombia,COL,1995,unemployment_total,8.72
+Colombia,COL,1995,vulnerable_employment,40.0553565758796
+Colombia,COL,1995,wage_salaried_workers,56.9169243774098
+Colombia,COL,1996,employment_agriculture,19.0474855571189
+Colombia,COL,1996,lfp_female,53.923
+Colombia,COL,1996,lfp_total,68.119
+Colombia,COL,1996,unemployment_total,11.806
+Colombia,COL,1996,unemployment_youth,18.698
+Colombia,COL,1996,vulnerable_employment,39.8469757961667
+Colombia,COL,1996,wage_salaried_workers,56.8708925161365
+Colombia,COL,1997,employment_agriculture,18.8786587833129
+Colombia,COL,1997,lfp_female,54.144
+Colombia,COL,1997,lfp_total,68.295
+Colombia,COL,1997,unemployment_total,12.14
+Colombia,COL,1997,vulnerable_employment,39.631529420585
+Colombia,COL,1997,wage_salaried_workers,56.9112389833044
+Colombia,COL,1998,employment_agriculture,19.0676846396622
+Colombia,COL,1998,lfp_female,54.012
+Colombia,COL,1998,lfp_total,68.159
+Colombia,COL,1998,unemployment_total,15
+Colombia,COL,1998,vulnerable_employment,39.7751750351097
+Colombia,COL,1998,wage_salaried_workers,57.4160592681796
+Colombia,COL,1999,employment_agriculture,19.6297752137424
+Colombia,COL,1999,lfp_female,53.21
+Colombia,COL,1999,lfp_total,67.485
+Colombia,COL,1999,unemployment_total,20.06
+Colombia,COL,1999,vulnerable_employment,39.6825257793984
+Colombia,COL,1999,wage_salaried_workers,57.1404345774625
+Colombia,COL,2000,employment_agriculture,19.8551338444509
+Colombia,COL,2000,lfp_female,53.39
+Colombia,COL,2000,lfp_total,67.625
+Colombia,COL,2000,unemployment_total,20.523
+Colombia,COL,2000,vulnerable_employment,39.6947238074318
+Colombia,COL,2000,wage_salaried_workers,57.1204934903916
+Colombia,COL,2001,employment_agriculture,19.9166008162037
+Colombia,COL,2001,lfp_female,53.393
+Colombia,COL,2001,lfp_total,67.635
+Colombia,COL,2001,unemployment_total,15.04
+Colombia,COL,2001,unemployment_youth,27.589
+Colombia,COL,2001,vulnerable_employment,39.5025261341302
+Colombia,COL,2001,wage_salaried_workers,56.9299568585072
+Colombia,COL,2002,employment_agriculture,19.1861958968501
+Colombia,COL,2002,lfp_female,52.356
+Colombia,COL,2002,lfp_total,66.596
+Colombia,COL,2002,unemployment_total,14.481
+Colombia,COL,2002,unemployment_youth,26.951
+Colombia,COL,2002,vulnerable_employment,39.2319596807969
+Colombia,COL,2002,wage_salaried_workers,56.8054052561785
+Colombia,COL,2003,employment_agriculture,19.7551217413225
+Colombia,COL,2003,lfp_female,53.712
+Colombia,COL,2003,lfp_total,67.436
+Colombia,COL,2003,unemployment_total,13.221
+Colombia,COL,2003,unemployment_youth,25.294
+Colombia,COL,2003,vulnerable_employment,39.1509163416715
+Colombia,COL,2003,wage_salaried_workers,57.0336565907847
+Colombia,COL,2004,employment_agriculture,18.9835261001383
+Colombia,COL,2004,lfp_female,52.953
+Colombia,COL,2004,lfp_total,66.686
+Colombia,COL,2004,unemployment_total,13.717
+Colombia,COL,2004,unemployment_youth,26.304
+Colombia,COL,2004,vulnerable_employment,39.5036500590418
+Colombia,COL,2004,wage_salaried_workers,56.2698087822275
+Colombia,COL,2005,employment_agriculture,19.396178134368
+Colombia,COL,2005,lfp_female,51.148
+Colombia,COL,2005,lfp_total,65.339
+Colombia,COL,2005,unemployment_total,11.062
+Colombia,COL,2005,unemployment_youth,22.598
+Colombia,COL,2005,vulnerable_employment,37.8189943745979
+Colombia,COL,2005,wage_salaried_workers,57.7837854456774
+Colombia,COL,2006,employment_agriculture,18.5860674461379
+Colombia,COL,2006,lfp_female,50.562
+Colombia,COL,2006,lfp_total,64.616
+Colombia,COL,2006,vulnerable_employment,39.5765975647162
+Colombia,COL,2006,wage_salaried_workers,56.1982013641445
+Colombia,COL,2007,employment_agriculture,17.5276723303217
+Colombia,COL,2007,lfp_female,49.981
+Colombia,COL,2007,lfp_total,63.887
+Colombia,COL,2007,unemployment_total,10.252
+Colombia,COL,2007,unemployment_youth,20.8
+Colombia,COL,2007,vulnerable_employment,39.1535655916994
+Colombia,COL,2007,wage_salaried_workers,56.5763733500233
+Colombia,COL,2008,employment_agriculture,17.1974866480924
+Colombia,COL,2008,lfp_female,50.37
+Colombia,COL,2008,lfp_total,64.158
+Colombia,COL,2008,unemployment_total,10.52
+Colombia,COL,2008,unemployment_youth,21.684
+Colombia,COL,2008,vulnerable_employment,43.5757789928962
+Colombia,COL,2008,wage_salaried_workers,51.8533683211188
+Colombia,COL,2009,employment_agriculture,17.8499761934109
+Colombia,COL,2009,lfp_female,53.922
+Colombia,COL,2009,lfp_total,66.954
+Colombia,COL,2009,unemployment_total,11.319
+Colombia,COL,2009,unemployment_youth,22.555
+Colombia,COL,2009,vulnerable_employment,45.3076775787095
+Colombia,COL,2009,wage_salaried_workers,49.8743880343549
+Colombia,COL,2010,employment_agriculture,17.5076310660453
+Colombia,COL,2010,lfp_female,54.415
+Colombia,COL,2010,lfp_total,67.079
+Colombia,COL,2010,unemployment_total,11.153
+Colombia,COL,2010,unemployment_youth,22.681
+Colombia,COL,2010,vulnerable_employment,45.0367623889033
+Colombia,COL,2010,wage_salaried_workers,50.1308271170737
+Colombia,COL,2011,employment_agriculture,17.0134199316647
+Colombia,COL,2011,lfp_female,54.946
+Colombia,COL,2011,lfp_total,67.514
+Colombia,COL,2011,unemployment_total,10.288
+Colombia,COL,2011,unemployment_youth,21.255
+Colombia,COL,2011,vulnerable_employment,45.3860305633174
+Colombia,COL,2011,wage_salaried_workers,49.8860928087744
+Colombia,COL,2012,employment_agriculture,16.6076637300636
+Colombia,COL,2012,lfp_female,56.011
+Colombia,COL,2012,lfp_total,68.072
+Colombia,COL,2012,unemployment_total,9.959
+Colombia,COL,2012,unemployment_youth,20.146
+Colombia,COL,2012,vulnerable_employment,44.8925726233459
+Colombia,COL,2012,wage_salaried_workers,50.4141200499482
+Colombia,COL,2013,employment_agriculture,16.0476525581668
+Colombia,COL,2013,lfp_female,55.303
+Colombia,COL,2013,lfp_total,67.273
+Colombia,COL,2013,unemployment_total,9.246
+Colombia,COL,2013,unemployment_youth,18.77
+Colombia,COL,2013,vulnerable_employment,44.3647499163015
+Colombia,COL,2013,wage_salaried_workers,51.3388109450582
+Colombia,COL,2014,employment_agriculture,15.4842412833454
+Colombia,COL,2014,lfp_female,55.002
+Colombia,COL,2014,lfp_total,66.991
+Colombia,COL,2014,unemployment_total,8.799
+Colombia,COL,2014,unemployment_youth,18.266
+Colombia,COL,2014,vulnerable_employment,43.9321252809496
+Colombia,COL,2014,wage_salaried_workers,52.1766205413059
+Colombia,COL,2015,employment_agriculture,15.3875001230881
+Colombia,COL,2015,lfp_female,55.255
+Colombia,COL,2015,lfp_total,67.019
+Colombia,COL,2015,unemployment_total,8.572
+Colombia,COL,2015,unemployment_youth,17.323
+Colombia,COL,2015,vulnerable_employment,43.7094749790026
+Colombia,COL,2015,wage_salaried_workers,52.4853827742136
+Colombia,COL,2016,employment_agriculture,15.3821230426391
+Colombia,COL,2016,lfp_female,54.719
+Colombia,COL,2016,lfp_total,66.418
+Colombia,COL,2016,unemployment_total,8.922
+Colombia,COL,2016,unemployment_youth,18.272
+Colombia,COL,2016,vulnerable_employment,43.9457077672816
+Colombia,COL,2016,wage_salaried_workers,52.5322297211047
+Colombia,COL,2017,employment_agriculture,15.9879816403274
+Colombia,COL,2017,lfp_female,54.343
+Colombia,COL,2017,lfp_total,66.013
+Colombia,COL,2017,unemployment_total,9.086
+Colombia,COL,2017,unemployment_youth,18.468
+Colombia,COL,2017,vulnerable_employment,43.9907710532752
+Colombia,COL,2017,wage_salaried_workers,52.2883053695501
+Colombia,COL,2018,employment_agriculture,16.0283372646524
+Colombia,COL,2018,lfp_female,53.244
+Colombia,COL,2018,lfp_total,65.237
+Colombia,COL,2018,unemployment_total,9.36
+Colombia,COL,2018,unemployment_youth,19.454
+Colombia,COL,2018,vulnerable_employment,44.2544216354014
+Colombia,COL,2018,wage_salaried_workers,51.9791192048383
+Colombia,COL,2019,employment_agriculture,15.1829622104953
+Colombia,COL,2019,lfp_female,52.398
+Colombia,COL,2019,lfp_total,64.322
+Colombia,COL,2019,unemployment_total,10.28
+Colombia,COL,2019,unemployment_youth,20.658
+Colombia,COL,2019,vulnerable_employment,42.7650120334878
+Colombia,COL,2019,wage_salaried_workers,53.9275242615818
+Colombia,COL,2020,employment_agriculture,15.8122822919019
+Colombia,COL,2020,lfp_female,51.108
+Colombia,COL,2020,lfp_total,63.415
+Colombia,COL,2020,unemployment_total,15.568
+Colombia,COL,2020,unemployment_youth,26.971
+Colombia,COL,2020,vulnerable_employment,44.3625992423816
+Colombia,COL,2020,wage_salaried_workers,52.6923695220801
+Costa Rica,CRI,1990,lfp_female,32.866
+Costa Rica,CRI,1990,lfp_total,57.35
+Costa Rica,CRI,1990,unemployment_total,4.511
+Costa Rica,CRI,1990,unemployment_youth,8.314
+Costa Rica,CRI,1991,employment_agriculture,21.3071799192385
+Costa Rica,CRI,1991,lfp_female,33.325
+Costa Rica,CRI,1991,lfp_total,56.5
+Costa Rica,CRI,1991,unemployment_total,5.373
+Costa Rica,CRI,1991,unemployment_youth,10.881
+Costa Rica,CRI,1991,vulnerable_employment,33.0395891216485
+Costa Rica,CRI,1991,wage_salaried_workers,66.6543061429076
+Costa Rica,CRI,1992,employment_agriculture,20.0572962315692
+Costa Rica,CRI,1992,lfp_female,32.6
+Costa Rica,CRI,1992,lfp_total,55.66
+Costa Rica,CRI,1992,unemployment_total,3.927
+Costa Rica,CRI,1992,unemployment_youth,7.555
+Costa Rica,CRI,1992,vulnerable_employment,30.8291288468627
+Costa Rica,CRI,1992,wage_salaried_workers,68.9379123291826
+Costa Rica,CRI,1993,employment_agriculture,18.7677366834391
+Costa Rica,CRI,1993,lfp_female,33.52
+Costa Rica,CRI,1993,lfp_total,56.54
+Costa Rica,CRI,1993,unemployment_total,3.954
+Costa Rica,CRI,1993,unemployment_youth,8.201
+Costa Rica,CRI,1993,vulnerable_employment,30.7539674188016
+Costa Rica,CRI,1993,wage_salaried_workers,68.9108929228371
+Costa Rica,CRI,1994,employment_agriculture,17.6079551252667
+Costa Rica,CRI,1994,lfp_female,34.664
+Costa Rica,CRI,1994,lfp_total,57.02
+Costa Rica,CRI,1994,unemployment_total,4.045
+Costa Rica,CRI,1994,unemployment_youth,8.172
+Costa Rica,CRI,1994,vulnerable_employment,28.9972836078612
+Costa Rica,CRI,1994,wage_salaried_workers,68.8760097381929
+Costa Rica,CRI,1995,employment_agriculture,17.7560744177626
+Costa Rica,CRI,1995,lfp_female,35.575
+Costa Rica,CRI,1995,lfp_total,58.03
+Costa Rica,CRI,1995,unemployment_total,5.176
+Costa Rica,CRI,1995,unemployment_youth,11.373
+Costa Rica,CRI,1995,vulnerable_employment,30.0655002411195
+Costa Rica,CRI,1995,wage_salaried_workers,68.3893058410234
+Costa Rica,CRI,1996,employment_agriculture,17.4648177414436
+Costa Rica,CRI,1996,lfp_female,34.067
+Costa Rica,CRI,1996,lfp_total,55.97
+Costa Rica,CRI,1996,unemployment_total,6.162
+Costa Rica,CRI,1996,unemployment_youth,12.172
+Costa Rica,CRI,1996,vulnerable_employment,29.3006325478966
+Costa Rica,CRI,1996,wage_salaried_workers,68.2242316939371
+Costa Rica,CRI,1997,employment_agriculture,17.1297719580307
+Costa Rica,CRI,1997,lfp_female,37.121
+Costa Rica,CRI,1997,lfp_total,58.13
+Costa Rica,CRI,1997,unemployment_total,5.681
+Costa Rica,CRI,1997,unemployment_youth,11.718
+Costa Rica,CRI,1997,vulnerable_employment,30.2947350150258
+Costa Rica,CRI,1997,wage_salaried_workers,66.9040540957973
+Costa Rica,CRI,1998,employment_agriculture,16.7117133948626
+Costa Rica,CRI,1998,lfp_female,39.443
+Costa Rica,CRI,1998,lfp_total,59.69
+Costa Rica,CRI,1998,unemployment_total,5.327
+Costa Rica,CRI,1998,unemployment_youth,11.794
+Costa Rica,CRI,1998,vulnerable_employment,28.7193305128961
+Costa Rica,CRI,1998,wage_salaried_workers,67.9413299233445
+Costa Rica,CRI,1999,employment_agriculture,16.29341840016
+Costa Rica,CRI,1999,lfp_female,39.936
+Costa Rica,CRI,1999,lfp_total,59.69
+Costa Rica,CRI,1999,unemployment_total,5.895
+Costa Rica,CRI,1999,unemployment_youth,13.434
+Costa Rica,CRI,1999,vulnerable_employment,28.4905637433727
+Costa Rica,CRI,1999,wage_salaried_workers,67.9642195091633
+Costa Rica,CRI,2000,employment_agriculture,16.9473800197017
+Costa Rica,CRI,2000,lfp_female,38.642
+Costa Rica,CRI,2000,lfp_total,58.87
+Costa Rica,CRI,2000,unemployment_total,5.082
+Costa Rica,CRI,2000,unemployment_youth,10.971
+Costa Rica,CRI,2000,vulnerable_employment,28.22203439819
+Costa Rica,CRI,2000,wage_salaried_workers,68.1867877010009
+Costa Rica,CRI,2001,employment_agriculture,16.5681219836737
+Costa Rica,CRI,2001,lfp_female,41.564
+Costa Rica,CRI,2001,lfp_total,60.231
+Costa Rica,CRI,2001,unemployment_total,5.915
+Costa Rica,CRI,2001,unemployment_youth,13.245
+Costa Rica,CRI,2001,vulnerable_employment,28.0625082014914
+Costa Rica,CRI,2001,wage_salaried_workers,68.3092470983361
+Costa Rica,CRI,2002,employment_agriculture,16.8431368385023
+Costa Rica,CRI,2002,lfp_female,41.143
+Costa Rica,CRI,2002,lfp_total,59.76
+Costa Rica,CRI,2002,unemployment_total,6.334
+Costa Rica,CRI,2002,unemployment_youth,14.095
+Costa Rica,CRI,2002,vulnerable_employment,28.7288276392763
+Costa Rica,CRI,2002,wage_salaried_workers,67.7652955042579
+Costa Rica,CRI,2003,employment_agriculture,16.1131985106867
+Costa Rica,CRI,2003,lfp_female,41.454
+Costa Rica,CRI,2003,lfp_total,60.04
+Costa Rica,CRI,2003,unemployment_total,6.558
+Costa Rica,CRI,2003,unemployment_youth,14.491
+Costa Rica,CRI,2003,vulnerable_employment,26.8838561691876
+Costa Rica,CRI,2003,wage_salaried_workers,68.8675529774719
+Costa Rica,CRI,2004,employment_agriculture,15.76909311585
+Costa Rica,CRI,2004,lfp_female,39.832
+Costa Rica,CRI,2004,lfp_total,58.867
+Costa Rica,CRI,2004,unemployment_total,6.391
+Costa Rica,CRI,2004,unemployment_youth,14.213
+Costa Rica,CRI,2004,vulnerable_employment,28.1598751397948
+Costa Rica,CRI,2004,wage_salaried_workers,68.1015008211152
+Costa Rica,CRI,2005,employment_agriculture,16.1346387185679
+Costa Rica,CRI,2005,lfp_female,43.679
+Costa Rica,CRI,2005,lfp_total,61.309
+Costa Rica,CRI,2005,unemployment_total,6.571
+Costa Rica,CRI,2005,unemployment_youth,14.962
+Costa Rica,CRI,2005,vulnerable_employment,26.0154200192253
+Costa Rica,CRI,2005,wage_salaried_workers,70.8965448323517
+Costa Rica,CRI,2006,employment_agriculture,14.877073636804
+Costa Rica,CRI,2006,lfp_female,43.309
+Costa Rica,CRI,2006,lfp_total,60.647
+Costa Rica,CRI,2006,unemployment_total,5.74
+Costa Rica,CRI,2006,unemployment_youth,13.773
+Costa Rica,CRI,2006,vulnerable_employment,26.5230861977778
+Costa Rica,CRI,2006,wage_salaried_workers,70.1311210833159
+Costa Rica,CRI,2007,employment_agriculture,14.0879955694065
+Costa Rica,CRI,2007,lfp_female,44.3
+Costa Rica,CRI,2007,lfp_total,61.428
+Costa Rica,CRI,2007,unemployment_total,4.49
+Costa Rica,CRI,2007,unemployment_youth,10.75
+Costa Rica,CRI,2007,vulnerable_employment,24.652112632804
+Costa Rica,CRI,2007,wage_salaried_workers,72.5228015668036
+Costa Rica,CRI,2008,employment_agriculture,13.1788536589847
+Costa Rica,CRI,2008,lfp_female,44.444
+Costa Rica,CRI,2008,lfp_total,60.909
+Costa Rica,CRI,2008,unemployment_total,4.781
+Costa Rica,CRI,2008,unemployment_youth,10.787
+Costa Rica,CRI,2008,vulnerable_employment,24.5906131158125
+Costa Rica,CRI,2008,wage_salaried_workers,72.3117623438078
+Costa Rica,CRI,2009,employment_agriculture,12.943871890326
+Costa Rica,CRI,2009,lfp_female,44.827
+Costa Rica,CRI,2009,lfp_total,60.485
+Costa Rica,CRI,2009,unemployment_total,7.713
+Costa Rica,CRI,2009,unemployment_youth,17.636
+Costa Rica,CRI,2009,vulnerable_employment,24.5211458632142
+Costa Rica,CRI,2009,wage_salaried_workers,72.3393594409465
+Costa Rica,CRI,2010,employment_agriculture,14.6028596675712
+Costa Rica,CRI,2010,lfp_female,44.113
+Costa Rica,CRI,2010,lfp_total,59.214
+Costa Rica,CRI,2010,unemployment_total,7.171
+Costa Rica,CRI,2010,unemployment_youth,16.977
+Costa Rica,CRI,2010,vulnerable_employment,23.8317143711872
+Costa Rica,CRI,2010,wage_salaried_workers,73.0697722117338
+Costa Rica,CRI,2011,employment_agriculture,14.2323506995738
+Costa Rica,CRI,2011,lfp_female,46.479
+Costa Rica,CRI,2011,lfp_total,60.62
+Costa Rica,CRI,2011,unemployment_total,9.518
+Costa Rica,CRI,2011,unemployment_youth,21.9
+Costa Rica,CRI,2011,vulnerable_employment,23.6826340732098
+Costa Rica,CRI,2011,wage_salaried_workers,73.1826920965885
+Costa Rica,CRI,2012,employment_agriculture,13.6210308666479
+Costa Rica,CRI,2012,lfp_female,51.437
+Costa Rica,CRI,2012,lfp_total,64.332
+Costa Rica,CRI,2012,unemployment_total,9.11
+Costa Rica,CRI,2012,unemployment_youth,22.354
+Costa Rica,CRI,2012,vulnerable_employment,24.9781285769893
+Costa Rica,CRI,2012,wage_salaried_workers,72.44957047223
+Costa Rica,CRI,2013,employment_agriculture,13.1349606903709
+Costa Rica,CRI,2013,lfp_female,51.249
+Costa Rica,CRI,2013,lfp_total,63.662
+Costa Rica,CRI,2013,unemployment_total,8.218
+Costa Rica,CRI,2013,unemployment_youth,21.268
+Costa Rica,CRI,2013,vulnerable_employment,27.2362890193681
+Costa Rica,CRI,2013,wage_salaried_workers,69.8358899993839
+Costa Rica,CRI,2014,employment_agriculture,14.7115098864733
+Costa Rica,CRI,2014,lfp_female,51.34
+Costa Rica,CRI,2014,lfp_total,64.189
+Costa Rica,CRI,2014,unemployment_total,8.499
+Costa Rica,CRI,2014,unemployment_youth,23.896
+Costa Rica,CRI,2014,vulnerable_employment,26.6272496600503
+Costa Rica,CRI,2014,wage_salaried_workers,70.3149883376288
+Costa Rica,CRI,2015,employment_agriculture,15.7903242934085
+Costa Rica,CRI,2015,lfp_female,50.06
+Costa Rica,CRI,2015,lfp_total,62.808
+Costa Rica,CRI,2015,unemployment_total,8.415
+Costa Rica,CRI,2015,unemployment_youth,22.024
+Costa Rica,CRI,2015,vulnerable_employment,26.5333002960316
+Costa Rica,CRI,2015,wage_salaried_workers,70.5707038621972
+Costa Rica,CRI,2016,employment_agriculture,15.7151904851901
+Costa Rica,CRI,2016,lfp_female,46.018
+Costa Rica,CRI,2016,lfp_total,59.687
+Costa Rica,CRI,2016,unemployment_total,8.085
+Costa Rica,CRI,2016,unemployment_youth,21.249
+Costa Rica,CRI,2016,vulnerable_employment,24.8440335030415
+Costa Rica,CRI,2016,wage_salaried_workers,71.6896703123369
+Costa Rica,CRI,2017,employment_agriculture,15.3615402805872
+Costa Rica,CRI,2017,lfp_female,45.905
+Costa Rica,CRI,2017,lfp_total,59.848
+Costa Rica,CRI,2017,unemployment_total,7.729
+Costa Rica,CRI,2017,unemployment_youth,20.441
+Costa Rica,CRI,2017,vulnerable_employment,24.492541574141
+Costa Rica,CRI,2017,wage_salaried_workers,71.7643018719316
+Costa Rica,CRI,2018,employment_agriculture,15.7834333419824
+Costa Rica,CRI,2018,lfp_female,48.659
+Costa Rica,CRI,2018,lfp_total,62.21
+Costa Rica,CRI,2018,unemployment_total,9.01
+Costa Rica,CRI,2018,unemployment_youth,24.891
+Costa Rica,CRI,2018,vulnerable_employment,24.6291977643677
+Costa Rica,CRI,2018,wage_salaried_workers,71.5994768827255
+Costa Rica,CRI,2019,employment_agriculture,15.3081432648276
+Costa Rica,CRI,2019,lfp_female,52.726
+Costa Rica,CRI,2019,lfp_total,64.263
+Costa Rica,CRI,2019,unemployment_total,10.807
+Costa Rica,CRI,2019,unemployment_youth,31.052
+Costa Rica,CRI,2019,vulnerable_employment,25.2783664801008
+Costa Rica,CRI,2019,wage_salaried_workers,71.5967524279362
+Costa Rica,CRI,2020,employment_agriculture,16.5444966099046
+Costa Rica,CRI,2020,lfp_female,48.644
+Costa Rica,CRI,2020,lfp_total,60.629
+Costa Rica,CRI,2020,unemployment_total,16.432
+Costa Rica,CRI,2020,unemployment_youth,40.097
+Costa Rica,CRI,2020,vulnerable_employment,25.7975182166931
+Costa Rica,CRI,2020,wage_salaried_workers,71.2091670079514
+Dominican Republic,DOM,1990,lfp_female,35.382
+Dominican Republic,DOM,1990,lfp_total,56.993
+Dominican Republic,DOM,1991,employment_agriculture,18.2030421984403
+Dominican Republic,DOM,1991,lfp_female,35.41
+Dominican Republic,DOM,1991,lfp_total,56.95
+Dominican Republic,DOM,1991,unemployment_total,18.136
+Dominican Republic,DOM,1991,vulnerable_employment,42.3225893453521
+Dominican Republic,DOM,1991,wage_salaried_workers,54.8298218887421
+Dominican Republic,DOM,1992,employment_agriculture,17.8257977856314
+Dominican Republic,DOM,1992,lfp_female,36.188
+Dominican Republic,DOM,1992,lfp_total,57.282
+Dominican Republic,DOM,1992,unemployment_total,18.711
+Dominican Republic,DOM,1992,vulnerable_employment,44.4851478853954
+Dominican Republic,DOM,1992,wage_salaried_workers,53.1413013001917
+Dominican Republic,DOM,1993,employment_agriculture,17.4720095214192
+Dominican Republic,DOM,1993,lfp_female,36.7
+Dominican Republic,DOM,1993,lfp_total,57.48
+Dominican Republic,DOM,1993,vulnerable_employment,42.2232403448041
+Dominican Republic,DOM,1993,wage_salaried_workers,55.1264445107408
+Dominican Republic,DOM,1994,employment_agriculture,17.1745243990582
+Dominican Republic,DOM,1994,lfp_female,36.863
+Dominican Republic,DOM,1994,lfp_total,57.505
+Dominican Republic,DOM,1994,unemployment_total,14.719
+Dominican Republic,DOM,1994,vulnerable_employment,40.2316412215208
+Dominican Republic,DOM,1994,wage_salaried_workers,57.6197345088491
+Dominican Republic,DOM,1995,employment_agriculture,16.8538289188745
+Dominican Republic,DOM,1995,lfp_female,37.267
+Dominican Republic,DOM,1995,lfp_total,57.645
+Dominican Republic,DOM,1995,vulnerable_employment,41.7751622652095
+Dominican Republic,DOM,1995,wage_salaried_workers,55.7112928184753
+Dominican Republic,DOM,1996,employment_agriculture,16.5094880771527
+Dominican Republic,DOM,1996,lfp_female,37.7
+Dominican Republic,DOM,1996,lfp_total,57.799
+Dominican Republic,DOM,1996,unemployment_total,15.371
+Dominican Republic,DOM,1996,vulnerable_employment,41.5202266120037
+Dominican Republic,DOM,1996,wage_salaried_workers,55.9408011580508
+Dominican Republic,DOM,1997,employment_agriculture,16.6108188281459
+Dominican Republic,DOM,1997,lfp_female,38.364
+Dominican Republic,DOM,1997,lfp_total,58.058
+Dominican Republic,DOM,1997,vulnerable_employment,41.4181118654431
+Dominican Republic,DOM,1997,wage_salaried_workers,56.0216359539021
+Dominican Republic,DOM,1998,employment_agriculture,14.0378951963135
+Dominican Republic,DOM,1998,lfp_female,38.89
+Dominican Republic,DOM,1998,lfp_total,58.244
+Dominican Republic,DOM,1998,vulnerable_employment,41.1334302100715
+Dominican Republic,DOM,1998,wage_salaried_workers,56.2903346115169
+Dominican Republic,DOM,1999,employment_agriculture,14.4599582245361
+Dominican Republic,DOM,1999,lfp_female,39.364
+Dominican Republic,DOM,1999,lfp_total,58.402
+Dominican Republic,DOM,1999,vulnerable_employment,40.9301741665856
+Dominican Republic,DOM,1999,wage_salaried_workers,56.4775046186271
+Dominican Republic,DOM,2000,employment_agriculture,14.0955835283483
+Dominican Republic,DOM,2000,lfp_female,39.73
+Dominican Republic,DOM,2000,lfp_total,58.514
+Dominican Republic,DOM,2000,unemployment_total,6.432
+Dominican Republic,DOM,2000,unemployment_youth,12.541
+Dominican Republic,DOM,2000,vulnerable_employment,40.7529364085715
+Dominican Republic,DOM,2000,wage_salaried_workers,56.6377340590499
+Dominican Republic,DOM,2001,employment_agriculture,12.9623654843228
+Dominican Republic,DOM,2001,lfp_female,38.363
+Dominican Republic,DOM,2001,lfp_total,57.276
+Dominican Republic,DOM,2001,unemployment_total,7.262
+Dominican Republic,DOM,2001,unemployment_youth,13.689
+Dominican Republic,DOM,2001,vulnerable_employment,41.861278737063
+Dominican Republic,DOM,2001,wage_salaried_workers,55.0676810526246
+Dominican Republic,DOM,2002,employment_agriculture,13.7437392503351
+Dominican Republic,DOM,2002,lfp_female,40.04
+Dominican Republic,DOM,2002,lfp_total,57.568
+Dominican Republic,DOM,2002,unemployment_total,6.779
+Dominican Republic,DOM,2002,unemployment_youth,12.864
+Dominican Republic,DOM,2002,vulnerable_employment,42.9270623669616
+Dominican Republic,DOM,2002,wage_salaried_workers,54.2736565030545
+Dominican Republic,DOM,2003,employment_agriculture,12.8496421855487
+Dominican Republic,DOM,2003,lfp_female,39.184
+Dominican Republic,DOM,2003,lfp_total,56.633
+Dominican Republic,DOM,2003,unemployment_total,6.938
+Dominican Republic,DOM,2003,unemployment_youth,13.619
+Dominican Republic,DOM,2003,vulnerable_employment,42.6196055423448
+Dominican Republic,DOM,2003,wage_salaried_workers,54.5609507398127
+Dominican Republic,DOM,2004,employment_agriculture,12.8254190613101
+Dominican Republic,DOM,2004,lfp_female,39.168
+Dominican Republic,DOM,2004,lfp_total,56.853
+Dominican Republic,DOM,2004,unemployment_total,6.303
+Dominican Republic,DOM,2004,unemployment_youth,13.052
+Dominican Republic,DOM,2004,vulnerable_employment,39.9771457861221
+Dominican Republic,DOM,2004,wage_salaried_workers,55.4452310645622
+Dominican Republic,DOM,2005,employment_agriculture,12.318519495902
+Dominican Republic,DOM,2005,lfp_female,39.791
+Dominican Republic,DOM,2005,lfp_total,56.623
+Dominican Republic,DOM,2005,unemployment_total,6.587
+Dominican Republic,DOM,2005,unemployment_youth,13.659
+Dominican Republic,DOM,2005,vulnerable_employment,42.3268045254673
+Dominican Republic,DOM,2005,wage_salaried_workers,53.3585055034076
+Dominican Republic,DOM,2006,employment_agriculture,12.3306817857539
+Dominican Republic,DOM,2006,lfp_female,40.6
+Dominican Republic,DOM,2006,lfp_total,57.304
+Dominican Republic,DOM,2006,unemployment_total,5.654
+Dominican Republic,DOM,2006,unemployment_youth,10.872
+Dominican Republic,DOM,2006,vulnerable_employment,42.2103251198022
+Dominican Republic,DOM,2006,wage_salaried_workers,53.9728349494741
+Dominican Republic,DOM,2007,employment_agriculture,11.5439154546165
+Dominican Republic,DOM,2007,lfp_female,40.275
+Dominican Republic,DOM,2007,lfp_total,57.21
+Dominican Republic,DOM,2007,unemployment_total,5.158
+Dominican Republic,DOM,2007,unemployment_youth,12.49
+Dominican Republic,DOM,2007,vulnerable_employment,41.6235307168869
+Dominican Republic,DOM,2007,wage_salaried_workers,54.6949377540413
+Dominican Republic,DOM,2008,employment_agriculture,11.3837080138562
+Dominican Republic,DOM,2008,lfp_female,41.848
+Dominican Republic,DOM,2008,lfp_total,57.585
+Dominican Republic,DOM,2008,unemployment_total,4.764
+Dominican Republic,DOM,2008,unemployment_youth,10.595
+Dominican Republic,DOM,2008,vulnerable_employment,43.4449059410538
+Dominican Republic,DOM,2008,wage_salaried_workers,52.4734380704118
+Dominican Republic,DOM,2009,employment_agriculture,11.8097811000232
+Dominican Republic,DOM,2009,lfp_female,38.945
+Dominican Republic,DOM,2009,lfp_total,55.47
+Dominican Republic,DOM,2009,unemployment_total,5.467
+Dominican Republic,DOM,2009,unemployment_youth,12.548
+Dominican Republic,DOM,2009,vulnerable_employment,43.3235650160691
+Dominican Republic,DOM,2009,wage_salaried_workers,52.2417715759139
+Dominican Republic,DOM,2010,employment_agriculture,11.1336777988554
+Dominican Republic,DOM,2010,lfp_female,41.672
+Dominican Republic,DOM,2010,lfp_total,56.706
+Dominican Republic,DOM,2010,unemployment_total,5.212
+Dominican Republic,DOM,2010,unemployment_youth,10.826
+Dominican Republic,DOM,2010,vulnerable_employment,44.2745807136213
+Dominican Republic,DOM,2010,wage_salaried_workers,52.0937324777785
+Dominican Republic,DOM,2011,employment_agriculture,10.7872558670954
+Dominican Republic,DOM,2011,lfp_female,43.662
+Dominican Republic,DOM,2011,lfp_total,58.157
+Dominican Republic,DOM,2011,unemployment_total,6.087
+Dominican Republic,DOM,2011,unemployment_youth,13.908
+Dominican Republic,DOM,2011,vulnerable_employment,43.979319665625
+Dominican Republic,DOM,2011,wage_salaried_workers,52.6498366819298
+Dominican Republic,DOM,2012,employment_agriculture,10.1481568852694
+Dominican Republic,DOM,2012,lfp_female,45.206
+Dominican Republic,DOM,2012,lfp_total,59.431
+Dominican Republic,DOM,2012,unemployment_total,6.722
+Dominican Republic,DOM,2012,unemployment_youth,14.931
+Dominican Republic,DOM,2012,vulnerable_employment,43.1866294693224
+Dominican Republic,DOM,2012,wage_salaried_workers,53.7083068370633
+Dominican Republic,DOM,2013,employment_agriculture,9.91814573664254
+Dominican Republic,DOM,2013,lfp_female,45.088
+Dominican Republic,DOM,2013,lfp_total,59.269
+Dominican Republic,DOM,2013,unemployment_total,7.351
+Dominican Republic,DOM,2013,unemployment_youth,17.414
+Dominican Republic,DOM,2013,vulnerable_employment,41.57228015607
+Dominican Republic,DOM,2013,wage_salaried_workers,54.7792369027577
+Dominican Republic,DOM,2014,employment_agriculture,10.0882425803894
+Dominican Republic,DOM,2014,lfp_female,45.368
+Dominican Republic,DOM,2014,lfp_total,59.529
+Dominican Republic,DOM,2014,unemployment_total,6.719
+Dominican Republic,DOM,2014,unemployment_youth,13.425
+Dominican Republic,DOM,2014,vulnerable_employment,42.0145419412377
+Dominican Republic,DOM,2014,wage_salaried_workers,54.7653223009464
+Dominican Republic,DOM,2015,employment_agriculture,9.82435526376711
+Dominican Republic,DOM,2015,lfp_female,48.157
+Dominican Republic,DOM,2015,lfp_total,62.007
+Dominican Republic,DOM,2015,unemployment_total,7.605
+Dominican Republic,DOM,2015,unemployment_youth,16.52
+Dominican Republic,DOM,2015,vulnerable_employment,41.8023558515016
+Dominican Republic,DOM,2015,wage_salaried_workers,54.9497968914326
+Dominican Republic,DOM,2016,employment_agriculture,9.02419759583515
+Dominican Republic,DOM,2016,lfp_female,48.821
+Dominican Republic,DOM,2016,lfp_total,62.451
+Dominican Republic,DOM,2016,unemployment_total,7.284
+Dominican Republic,DOM,2016,unemployment_youth,16.749
+Dominican Republic,DOM,2016,vulnerable_employment,40.3159474305724
+Dominican Republic,DOM,2016,wage_salaried_workers,56.2721644153977
+Dominican Republic,DOM,2017,employment_agriculture,9.68324486511844
+Dominican Republic,DOM,2017,lfp_female,49.009
+Dominican Republic,DOM,2017,lfp_total,62.367
+Dominican Republic,DOM,2017,unemployment_total,5.832
+Dominican Republic,DOM,2017,unemployment_youth,13.491
+Dominican Republic,DOM,2017,vulnerable_employment,41.167137383215
+Dominican Republic,DOM,2017,wage_salaried_workers,55.3820551940737
+Dominican Republic,DOM,2018,employment_agriculture,9.43535056308272
+Dominican Republic,DOM,2018,lfp_female,50.285
+Dominican Republic,DOM,2018,lfp_total,63.771
+Dominican Republic,DOM,2018,unemployment_total,5.861
+Dominican Republic,DOM,2018,unemployment_youth,14.982
+Dominican Republic,DOM,2018,vulnerable_employment,40.7196750004788
+Dominican Republic,DOM,2018,wage_salaried_workers,55.980422897944
+Dominican Republic,DOM,2019,employment_agriculture,8.88331377266102
+Dominican Republic,DOM,2019,lfp_female,52.542
+Dominican Republic,DOM,2019,lfp_total,65.189
+Dominican Republic,DOM,2019,unemployment_total,6.356
+Dominican Republic,DOM,2019,unemployment_youth,16
+Dominican Republic,DOM,2019,vulnerable_employment,39.1934937252814
+Dominican Republic,DOM,2019,wage_salaried_workers,57.5759694219112
+Dominican Republic,DOM,2020,employment_agriculture,8.95287648239809
+Dominican Republic,DOM,2020,lfp_female,47.412
+Dominican Republic,DOM,2020,lfp_total,60.365
+Dominican Republic,DOM,2020,unemployment_total,6.126
+Dominican Republic,DOM,2020,unemployment_youth,14.916
+Dominican Republic,DOM,2020,vulnerable_employment,40.1302140656107
+Dominican Republic,DOM,2020,wage_salaried_workers,56.8862917897219
+Ecuador,ECU,1990,lfp_female,46.947
+Ecuador,ECU,1990,lfp_total,63.018
+Ecuador,ECU,1990,unemployment_total,5.881
+Ecuador,ECU,1991,employment_agriculture,29.1246153498905
+Ecuador,ECU,1991,lfp_female,47.264
+Ecuador,ECU,1991,lfp_total,63.235
+Ecuador,ECU,1991,unemployment_total,8.189
+Ecuador,ECU,1991,vulnerable_employment,46.569697614153
+Ecuador,ECU,1991,wage_salaried_workers,50.0430482202765
+Ecuador,ECU,1992,employment_agriculture,27.2017737059809
+Ecuador,ECU,1992,lfp_female,47.34
+Ecuador,ECU,1992,lfp_total,63.234
+Ecuador,ECU,1992,unemployment_total,8.56
+Ecuador,ECU,1992,vulnerable_employment,47.4702225434513
+Ecuador,ECU,1992,wage_salaried_workers,47.2753199947258
+Ecuador,ECU,1993,employment_agriculture,28.884666788962
+Ecuador,ECU,1993,lfp_female,47.419
+Ecuador,ECU,1993,lfp_total,63.226
+Ecuador,ECU,1993,unemployment_total,7.948
+Ecuador,ECU,1993,vulnerable_employment,46.8515469959428
+Ecuador,ECU,1993,wage_salaried_workers,47.8261770724886
+Ecuador,ECU,1994,employment_agriculture,28.1860284129008
+Ecuador,ECU,1994,lfp_female,47.813
+Ecuador,ECU,1994,lfp_total,63.463
+Ecuador,ECU,1994,unemployment_total,6.68
+Ecuador,ECU,1994,vulnerable_employment,45.9929981088177
+Ecuador,ECU,1994,wage_salaried_workers,48.8885568993412
+Ecuador,ECU,1995,employment_agriculture,26.0211010297892
+Ecuador,ECU,1995,lfp_female,47.974
+Ecuador,ECU,1995,lfp_total,63.498
+Ecuador,ECU,1995,unemployment_total,6.701
+Ecuador,ECU,1995,vulnerable_employment,46.072050445073
+Ecuador,ECU,1995,wage_salaried_workers,48.9458523497333
+Ecuador,ECU,1996,employment_agriculture,27.2444848092926
+Ecuador,ECU,1996,lfp_female,48.08
+Ecuador,ECU,1996,lfp_total,63.48
+Ecuador,ECU,1996,unemployment_total,10.376
+Ecuador,ECU,1996,unemployment_youth,20.049
+Ecuador,ECU,1996,vulnerable_employment,47.2489872309996
+Ecuador,ECU,1996,wage_salaried_workers,48.0647421756629
+Ecuador,ECU,1997,employment_agriculture,27.8955189263433
+Ecuador,ECU,1997,lfp_female,48.535
+Ecuador,ECU,1997,lfp_total,64.25
+Ecuador,ECU,1997,unemployment_total,9.169
+Ecuador,ECU,1997,unemployment_youth,18.916
+Ecuador,ECU,1997,vulnerable_employment,45.2823377344189
+Ecuador,ECU,1997,wage_salaried_workers,49.7461174315233
+Ecuador,ECU,1998,employment_agriculture,28.9641241794938
+Ecuador,ECU,1998,lfp_female,51.694
+Ecuador,ECU,1998,lfp_total,66.38
+Ecuador,ECU,1998,unemployment_total,11.492
+Ecuador,ECU,1998,unemployment_youth,23.509
+Ecuador,ECU,1998,vulnerable_employment,46.1529357061335
+Ecuador,ECU,1998,wage_salaried_workers,48.6577817498898
+Ecuador,ECU,1999,employment_agriculture,29.1637921753895
+Ecuador,ECU,1999,lfp_female,48.8
+Ecuador,ECU,1999,lfp_total,64.928
+Ecuador,ECU,1999,unemployment_total,13.961
+Ecuador,ECU,1999,vulnerable_employment,46.1625289448336
+Ecuador,ECU,1999,wage_salaried_workers,48.6042169240638
+Ecuador,ECU,2000,employment_agriculture,31.5869149469126
+Ecuador,ECU,2000,lfp_female,45.876
+Ecuador,ECU,2000,lfp_total,63.449
+Ecuador,ECU,2000,unemployment_total,4.8
+Ecuador,ECU,2000,unemployment_youth,9.743
+Ecuador,ECU,2000,vulnerable_employment,46.2071111504194
+Ecuador,ECU,2000,wage_salaried_workers,48.5154898514975
+Ecuador,ECU,2001,employment_agriculture,31.1320622739561
+Ecuador,ECU,2001,lfp_female,46.976
+Ecuador,ECU,2001,lfp_total,64.082
+Ecuador,ECU,2001,unemployment_total,4.252
+Ecuador,ECU,2001,unemployment_youth,8.394
+Ecuador,ECU,2001,vulnerable_employment,46.2254292963344
+Ecuador,ECU,2001,wage_salaried_workers,48.4579179035487
+Ecuador,ECU,2002,employment_agriculture,31.1967051211698
+Ecuador,ECU,2002,lfp_female,48.074
+Ecuador,ECU,2002,lfp_total,64.711
+Ecuador,ECU,2002,unemployment_total,7.168
+Ecuador,ECU,2002,vulnerable_employment,44.8914566839693
+Ecuador,ECU,2002,wage_salaried_workers,50.0916011271715
+Ecuador,ECU,2003,employment_agriculture,31.4087264291172
+Ecuador,ECU,2003,lfp_female,49.17
+Ecuador,ECU,2003,lfp_total,65.335
+Ecuador,ECU,2003,unemployment_total,5.662
+Ecuador,ECU,2003,unemployment_youth,10.907
+Ecuador,ECU,2003,vulnerable_employment,43.553466726099
+Ecuador,ECU,2003,wage_salaried_workers,51.7359389004459
+Ecuador,ECU,2004,employment_agriculture,32.0375756602457
+Ecuador,ECU,2004,lfp_female,52.726
+Ecuador,ECU,2004,lfp_total,67.468
+Ecuador,ECU,2004,unemployment_total,5.002
+Ecuador,ECU,2004,unemployment_youth,10.348
+Ecuador,ECU,2004,vulnerable_employment,45.8390658599015
+Ecuador,ECU,2004,wage_salaried_workers,47.9230491878962
+Ecuador,ECU,2005,employment_agriculture,31.9874394844677
+Ecuador,ECU,2005,lfp_female,51.916
+Ecuador,ECU,2005,lfp_total,66.977
+Ecuador,ECU,2005,unemployment_total,3.779
+Ecuador,ECU,2005,unemployment_youth,7.96
+Ecuador,ECU,2005,vulnerable_employment,43.821238031438
+Ecuador,ECU,2005,wage_salaried_workers,50.0544999839136
+Ecuador,ECU,2006,employment_agriculture,31.5755455065555
+Ecuador,ECU,2006,lfp_female,52.7
+Ecuador,ECU,2006,lfp_total,67.949
+Ecuador,ECU,2006,unemployment_total,3.55
+Ecuador,ECU,2006,unemployment_youth,8.008
+Ecuador,ECU,2006,vulnerable_employment,43.527849257882
+Ecuador,ECU,2006,wage_salaried_workers,50.3702542696793
+Ecuador,ECU,2007,employment_agriculture,30.4221323815062
+Ecuador,ECU,2007,lfp_female,51.955
+Ecuador,ECU,2007,lfp_total,66.767
+Ecuador,ECU,2007,unemployment_total,3.142
+Ecuador,ECU,2007,unemployment_youth,7.145
+Ecuador,ECU,2007,vulnerable_employment,43.3251010467954
+Ecuador,ECU,2007,wage_salaried_workers,51.354629712776
+Ecuador,ECU,2008,employment_agriculture,29.8897786306593
+Ecuador,ECU,2008,lfp_female,52.022
+Ecuador,ECU,2008,lfp_total,66.549
+Ecuador,ECU,2008,unemployment_total,3.917
+Ecuador,ECU,2008,unemployment_youth,9.275
+Ecuador,ECU,2008,vulnerable_employment,42.7212946625026
+Ecuador,ECU,2008,wage_salaried_workers,51.8919524915558
+Ecuador,ECU,2009,employment_agriculture,30.4777210072297
+Ecuador,ECU,2009,lfp_female,49.664
+Ecuador,ECU,2009,lfp_total,64.013
+Ecuador,ECU,2009,unemployment_total,4.608
+Ecuador,ECU,2009,unemployment_youth,9.921
+Ecuador,ECU,2009,vulnerable_employment,44.3727266255032
+Ecuador,ECU,2009,wage_salaried_workers,51.3233952079531
+Ecuador,ECU,2010,employment_agriculture,29.8008045322174
+Ecuador,ECU,2010,lfp_female,48.011
+Ecuador,ECU,2010,lfp_total,62.684
+Ecuador,ECU,2010,unemployment_total,4.088
+Ecuador,ECU,2010,unemployment_youth,9.422
+Ecuador,ECU,2010,vulnerable_employment,43.9038963484365
+Ecuador,ECU,2010,wage_salaried_workers,52.082680642996
+Ecuador,ECU,2011,employment_agriculture,29.8023535500988
+Ecuador,ECU,2011,lfp_female,47.065
+Ecuador,ECU,2011,lfp_total,61.78
+Ecuador,ECU,2011,unemployment_total,3.458
+Ecuador,ECU,2011,unemployment_youth,9.129
+Ecuador,ECU,2011,vulnerable_employment,45.8688301301088
+Ecuador,ECU,2011,wage_salaried_workers,50.4354643289858
+Ecuador,ECU,2012,employment_agriculture,29.0973423826153
+Ecuador,ECU,2012,lfp_female,48.081
+Ecuador,ECU,2012,lfp_total,62.452
+Ecuador,ECU,2012,unemployment_total,3.235
+Ecuador,ECU,2012,unemployment_youth,8.812
+Ecuador,ECU,2012,vulnerable_employment,45.6248513660559
+Ecuador,ECU,2012,wage_salaried_workers,50.710820092327
+Ecuador,ECU,2013,employment_agriculture,27.7670807043718
+Ecuador,ECU,2013,lfp_female,48.131
+Ecuador,ECU,2013,lfp_total,62.261
+Ecuador,ECU,2013,unemployment_total,2.913
+Ecuador,ECU,2013,unemployment_youth,8.083
+Ecuador,ECU,2013,vulnerable_employment,44.9686893230082
+Ecuador,ECU,2013,wage_salaried_workers,51.9368665456975
+Ecuador,ECU,2014,employment_agriculture,26.3895550546575
+Ecuador,ECU,2014,lfp_female,47.689
+Ecuador,ECU,2014,lfp_total,62.619
+Ecuador,ECU,2014,unemployment_total,3.279
+Ecuador,ECU,2014,unemployment_youth,8.598
+Ecuador,ECU,2014,vulnerable_employment,42.7447296073432
+Ecuador,ECU,2014,wage_salaried_workers,54.2383769496519
+Ecuador,ECU,2015,employment_agriculture,27.3171938571813
+Ecuador,ECU,2015,lfp_female,51.905
+Ecuador,ECU,2015,lfp_total,65.658
+Ecuador,ECU,2015,unemployment_total,3.419
+Ecuador,ECU,2015,unemployment_youth,8.406
+Ecuador,ECU,2015,vulnerable_employment,44.8841060781396
+Ecuador,ECU,2015,wage_salaried_workers,52.2151229752177
+Ecuador,ECU,2016,employment_agriculture,28.0593781990725
+Ecuador,ECU,2016,lfp_female,55.406
+Ecuador,ECU,2016,lfp_total,67.669
+Ecuador,ECU,2016,unemployment_total,4.39
+Ecuador,ECU,2016,unemployment_youth,9.945
+Ecuador,ECU,2016,vulnerable_employment,48.6177906465896
+Ecuador,ECU,2016,wage_salaried_workers,48.4288013037876
+Ecuador,ECU,2017,employment_agriculture,28.8156213481919
+Ecuador,ECU,2017,lfp_female,56.173
+Ecuador,ECU,2017,lfp_total,68.154
+Ecuador,ECU,2017,unemployment_total,3.708
+Ecuador,ECU,2017,unemployment_youth,8.194
+Ecuador,ECU,2017,vulnerable_employment,49.6750648985681
+Ecuador,ECU,2017,wage_salaried_workers,47.6909200635642
+Ecuador,ECU,2018,employment_agriculture,29.9612138057394
+Ecuador,ECU,2018,lfp_female,54.481
+Ecuador,ECU,2018,lfp_total,66.66
+Ecuador,ECU,2018,unemployment_total,3.396
+Ecuador,ECU,2018,unemployment_youth,7.653
+Ecuador,ECU,2018,vulnerable_employment,50.2721553528032
+Ecuador,ECU,2018,wage_salaried_workers,47.0717827802535
+Ecuador,ECU,2019,employment_agriculture,30.8610652741592
+Ecuador,ECU,2019,lfp_female,54.402
+Ecuador,ECU,2019,lfp_total,66.179
+Ecuador,ECU,2019,unemployment_total,3.703
+Ecuador,ECU,2019,unemployment_youth,8.515
+Ecuador,ECU,2019,vulnerable_employment,51.7228762159523
+Ecuador,ECU,2019,wage_salaried_workers,45.7895542616887
+Ecuador,ECU,2020,employment_agriculture,31.7946540279568
+Ecuador,ECU,2020,lfp_female,48.241
+Ecuador,ECU,2020,lfp_total,60.033
+Ecuador,ECU,2020,unemployment_total,6.084
+Ecuador,ECU,2020,unemployment_youth,11.038
+Ecuador,ECU,2020,vulnerable_employment,52.0343211366706
+Ecuador,ECU,2020,wage_salaried_workers,45.6215148949452
+El Salvador,SLV,1990,lfp_female,40.971
+El Salvador,SLV,1990,lfp_total,61.559
+El Salvador,SLV,1990,unemployment_total,9.961
+El Salvador,SLV,1991,employment_agriculture,35.6224480574428
+El Salvador,SLV,1991,lfp_female,41.018
+El Salvador,SLV,1991,lfp_total,61.584
+El Salvador,SLV,1991,unemployment_total,7.53
+El Salvador,SLV,1991,vulnerable_employment,37.2488998063879
+El Salvador,SLV,1991,wage_salaried_workers,58.3537762588214
+El Salvador,SLV,1992,employment_agriculture,34.7704458993998
+El Salvador,SLV,1992,lfp_female,41.557
+El Salvador,SLV,1992,lfp_total,61.714
+El Salvador,SLV,1992,unemployment_total,2.895
+El Salvador,SLV,1992,vulnerable_employment,37.0694884229058
+El Salvador,SLV,1992,wage_salaried_workers,58.4823992182458
+El Salvador,SLV,1993,employment_agriculture,31.0313914244075
+El Salvador,SLV,1993,lfp_female,43.444
+El Salvador,SLV,1993,lfp_total,62.565
+El Salvador,SLV,1993,unemployment_total,9.94
+El Salvador,SLV,1993,vulnerable_employment,36.6235948113489
+El Salvador,SLV,1993,wage_salaried_workers,58.8796417035276
+El Salvador,SLV,1994,employment_agriculture,27.1922758609607
+El Salvador,SLV,1994,lfp_female,44.902
+El Salvador,SLV,1994,lfp_total,63.397
+El Salvador,SLV,1994,unemployment_total,7.68
+El Salvador,SLV,1994,vulnerable_employment,39.1302208044739
+El Salvador,SLV,1994,wage_salaried_workers,56.4550958587109
+El Salvador,SLV,1995,employment_agriculture,26.2334634243971
+El Salvador,SLV,1995,lfp_female,43.131
+El Salvador,SLV,1995,lfp_total,62.371
+El Salvador,SLV,1995,unemployment_total,7.65
+El Salvador,SLV,1995,vulnerable_employment,38.6189332532773
+El Salvador,SLV,1995,wage_salaried_workers,56.978134694286
+El Salvador,SLV,1996,employment_agriculture,27.4556342454382
+El Salvador,SLV,1996,lfp_female,41.878
+El Salvador,SLV,1996,lfp_total,60.814
+El Salvador,SLV,1996,unemployment_total,7.229
+El Salvador,SLV,1996,unemployment_youth,13.115
+El Salvador,SLV,1996,vulnerable_employment,39.0882849408196
+El Salvador,SLV,1996,wage_salaried_workers,56.5813633841208
+El Salvador,SLV,1997,employment_agriculture,25.7798873087953
+El Salvador,SLV,1997,lfp_female,41.852
+El Salvador,SLV,1997,lfp_total,60.51
+El Salvador,SLV,1997,unemployment_total,7.687
+El Salvador,SLV,1997,unemployment_youth,13.331
+El Salvador,SLV,1997,vulnerable_employment,38.6973940283857
+El Salvador,SLV,1997,wage_salaried_workers,56.9892236661526
+El Salvador,SLV,1998,employment_agriculture,25.1520719956652
+El Salvador,SLV,1998,lfp_female,45.566
+El Salvador,SLV,1998,lfp_total,62.631
+El Salvador,SLV,1998,unemployment_total,7.138
+El Salvador,SLV,1998,unemployment_youth,12.498
+El Salvador,SLV,1998,vulnerable_employment,38.4564751336962
+El Salvador,SLV,1998,wage_salaried_workers,57.2188847268358
+El Salvador,SLV,1999,employment_agriculture,22.2129779394666
+El Salvador,SLV,1999,lfp_female,45.685
+El Salvador,SLV,1999,lfp_total,62.129
+El Salvador,SLV,1999,unemployment_total,7.3
+El Salvador,SLV,1999,unemployment_youth,12.016
+El Salvador,SLV,1999,vulnerable_employment,38.3640187668857
+El Salvador,SLV,1999,wage_salaried_workers,57.3107374040645
+El Salvador,SLV,2000,employment_agriculture,21.6989677391024
+El Salvador,SLV,2000,lfp_female,45.422
+El Salvador,SLV,2000,lfp_total,61.538
+El Salvador,SLV,2000,unemployment_total,6.96
+El Salvador,SLV,2000,vulnerable_employment,38.2865693033068
+El Salvador,SLV,2000,wage_salaried_workers,57.4020118272985
+El Salvador,SLV,2001,employment_agriculture,21.8798657445514
+El Salvador,SLV,2001,lfp_female,45.176
+El Salvador,SLV,2001,lfp_total,60.947
+El Salvador,SLV,2001,unemployment_total,6.96
+El Salvador,SLV,2001,vulnerable_employment,38.7887876437926
+El Salvador,SLV,2001,wage_salaried_workers,56.9429199579623
+El Salvador,SLV,2002,employment_agriculture,19.8123146287293
+El Salvador,SLV,2002,lfp_female,44.943
+El Salvador,SLV,2002,lfp_total,60.35
+El Salvador,SLV,2002,unemployment_total,6.2
+El Salvador,SLV,2002,unemployment_youth,10.535
+El Salvador,SLV,2002,vulnerable_employment,39.2920381041332
+El Salvador,SLV,2002,wage_salaried_workers,56.488284026081
+El Salvador,SLV,2003,employment_agriculture,18.3244747936197
+El Salvador,SLV,2003,lfp_female,46.281
+El Salvador,SLV,2003,lfp_total,61.766
+El Salvador,SLV,2003,unemployment_total,6.9
+El Salvador,SLV,2003,unemployment_youth,10.305
+El Salvador,SLV,2003,vulnerable_employment,37.5642014340618
+El Salvador,SLV,2003,wage_salaried_workers,58.1182436494713
+El Salvador,SLV,2004,employment_agriculture,19.2034763873014
+El Salvador,SLV,2004,lfp_female,44.499
+El Salvador,SLV,2004,lfp_total,60.242
+El Salvador,SLV,2004,unemployment_total,6.8
+El Salvador,SLV,2004,unemployment_youth,10.29
+El Salvador,SLV,2004,vulnerable_employment,36.8247979600149
+El Salvador,SLV,2004,wage_salaried_workers,58.8640666622889
+El Salvador,SLV,2005,employment_agriculture,20.0860674111278
+El Salvador,SLV,2005,lfp_female,45.218
+El Salvador,SLV,2005,lfp_total,60.6
+El Salvador,SLV,2005,unemployment_total,6.961
+El Salvador,SLV,2005,vulnerable_employment,38.7306991213477
+El Salvador,SLV,2005,wage_salaried_workers,57.1320572660057
+El Salvador,SLV,2006,employment_agriculture,18.9395397352221
+El Salvador,SLV,2006,lfp_female,45.915
+El Salvador,SLV,2006,lfp_total,60.921
+El Salvador,SLV,2006,unemployment_total,6.505
+El Salvador,SLV,2006,unemployment_youth,12.376
+El Salvador,SLV,2006,vulnerable_employment,36.5260765952962
+El Salvador,SLV,2006,wage_salaried_workers,59.2048267119498
+El Salvador,SLV,2007,employment_agriculture,18.090925231412
+El Salvador,SLV,2007,lfp_female,46.1
+El Salvador,SLV,2007,lfp_total,61.389
+El Salvador,SLV,2007,unemployment_total,6.406
+El Salvador,SLV,2007,unemployment_youth,11.44
+El Salvador,SLV,2007,vulnerable_employment,37.1484872463127
+El Salvador,SLV,2007,wage_salaried_workers,58.6409218339357
+El Salvador,SLV,2008,employment_agriculture,18.7550802268998
+El Salvador,SLV,2008,lfp_female,46.076
+El Salvador,SLV,2008,lfp_total,60.924
+El Salvador,SLV,2008,unemployment_total,5.884
+El Salvador,SLV,2008,vulnerable_employment,37.4422270229547
+El Salvador,SLV,2008,wage_salaried_workers,58.3563267973743
+El Salvador,SLV,2009,employment_agriculture,21.0202397462058
+El Salvador,SLV,2009,lfp_female,46.029
+El Salvador,SLV,2009,lfp_total,60.421
+El Salvador,SLV,2009,unemployment_total,7.332
+El Salvador,SLV,2009,unemployment_youth,13.969
+El Salvador,SLV,2009,vulnerable_employment,37.9118651741787
+El Salvador,SLV,2009,wage_salaried_workers,57.9722689953083
+El Salvador,SLV,2010,employment_agriculture,20.778253758346
+El Salvador,SLV,2010,lfp_female,45.966
+El Salvador,SLV,2010,lfp_total,59.889
+El Salvador,SLV,2010,unemployment_total,4.893
+El Salvador,SLV,2010,unemployment_youth,10.268
+El Salvador,SLV,2010,vulnerable_employment,37.6719454250784
+El Salvador,SLV,2010,wage_salaried_workers,58.2168947216813
+El Salvador,SLV,2011,employment_agriculture,21.593601783989
+El Salvador,SLV,2011,lfp_female,45.533
+El Salvador,SLV,2011,lfp_total,59.579
+El Salvador,SLV,2011,unemployment_total,4.297
+El Salvador,SLV,2011,unemployment_youth,8.625
+El Salvador,SLV,2011,vulnerable_employment,37.9353765092752
+El Salvador,SLV,2011,wage_salaried_workers,58.328264865352
+El Salvador,SLV,2012,employment_agriculture,20.9704524544248
+El Salvador,SLV,2012,lfp_female,46.449
+El Salvador,SLV,2012,lfp_total,60.197
+El Salvador,SLV,2012,unemployment_total,3.843
+El Salvador,SLV,2012,unemployment_youth,8.618
+El Salvador,SLV,2012,vulnerable_employment,37.5444353072407
+El Salvador,SLV,2012,wage_salaried_workers,58.2256816942004
+El Salvador,SLV,2013,employment_agriculture,19.585855819984
+El Salvador,SLV,2013,lfp_female,47.404
+El Salvador,SLV,2013,lfp_total,60.524
+El Salvador,SLV,2013,unemployment_total,3.693
+El Salvador,SLV,2013,unemployment_youth,8.703
+El Salvador,SLV,2013,vulnerable_employment,37.6423762611436
+El Salvador,SLV,2013,wage_salaried_workers,58.0657992859913
+El Salvador,SLV,2014,employment_agriculture,18.7644178625692
+El Salvador,SLV,2014,lfp_female,46.055
+El Salvador,SLV,2014,lfp_total,59.397
+El Salvador,SLV,2014,unemployment_total,4.154
+El Salvador,SLV,2014,unemployment_youth,9.893
+El Salvador,SLV,2014,vulnerable_employment,35.3900603003827
+El Salvador,SLV,2014,wage_salaried_workers,60.4302592135426
+El Salvador,SLV,2015,employment_agriculture,18.1105149998995
+El Salvador,SLV,2015,lfp_female,45.09
+El Salvador,SLV,2015,lfp_total,58.688
+El Salvador,SLV,2015,unemployment_total,3.998
+El Salvador,SLV,2015,unemployment_youth,8.924
+El Salvador,SLV,2015,vulnerable_employment,36.0008841199992
+El Salvador,SLV,2015,wage_salaried_workers,59.577551389475
+El Salvador,SLV,2016,employment_agriculture,18.6788457546191
+El Salvador,SLV,2016,lfp_female,45.811
+El Salvador,SLV,2016,lfp_total,59.261
+El Salvador,SLV,2016,unemployment_total,4.418
+El Salvador,SLV,2016,unemployment_youth,9.798
+El Salvador,SLV,2016,vulnerable_employment,35.9847365975662
+El Salvador,SLV,2016,wage_salaried_workers,59.9762745039888
+El Salvador,SLV,2017,employment_agriculture,18.5748074826954
+El Salvador,SLV,2017,lfp_female,45.154
+El Salvador,SLV,2017,lfp_total,59.006
+El Salvador,SLV,2017,unemployment_total,4.385
+El Salvador,SLV,2017,unemployment_youth,10.064
+El Salvador,SLV,2017,vulnerable_employment,36.3573999140128
+El Salvador,SLV,2017,wage_salaried_workers,59.7445008120794
+El Salvador,SLV,2018,employment_agriculture,16.7082519446313
+El Salvador,SLV,2018,lfp_female,44.928
+El Salvador,SLV,2018,lfp_total,58.728
+El Salvador,SLV,2018,unemployment_total,4.006
+El Salvador,SLV,2018,unemployment_youth,9.605
+El Salvador,SLV,2018,vulnerable_employment,34.309632917246
+El Salvador,SLV,2018,wage_salaried_workers,61.1447437394384
+El Salvador,SLV,2019,employment_agriculture,16.2939615585558
+El Salvador,SLV,2019,lfp_female,45.983
+El Salvador,SLV,2019,lfp_total,59.887
+El Salvador,SLV,2019,unemployment_total,4.17
+El Salvador,SLV,2019,unemployment_youth,9.952
+El Salvador,SLV,2019,vulnerable_employment,34.6109339052804
+El Salvador,SLV,2019,wage_salaried_workers,60.8629465663315
+El Salvador,SLV,2020,employment_agriculture,15.7957530745641
+El Salvador,SLV,2020,lfp_female,43.207
+El Salvador,SLV,2020,lfp_total,56.52
+El Salvador,SLV,2020,unemployment_total,5.008
+El Salvador,SLV,2020,unemployment_youth,11.243
+El Salvador,SLV,2020,vulnerable_employment,34.9186374995032
+El Salvador,SLV,2020,wage_salaried_workers,61.1773980707886
+Guatemala,GTM,1990,lfp_female,44.286
+Guatemala,GTM,1990,lfp_total,66.319
+Guatemala,GTM,1990,unemployment_total,3.616
+Guatemala,GTM,1991,employment_agriculture,36.0795377693157
+Guatemala,GTM,1991,lfp_female,44.425
+Guatemala,GTM,1991,lfp_total,66.354
+Guatemala,GTM,1991,vulnerable_employment,38.3861926546805
+Guatemala,GTM,1991,wage_salaried_workers,58.1195388757124
+Guatemala,GTM,1992,employment_agriculture,35.9363640062338
+Guatemala,GTM,1992,lfp_female,44.666
+Guatemala,GTM,1992,lfp_total,66.437
+Guatemala,GTM,1992,vulnerable_employment,38.2413865691153
+Guatemala,GTM,1992,wage_salaried_workers,58.25418782766
+Guatemala,GTM,1993,employment_agriculture,35.8115383900367
+Guatemala,GTM,1993,lfp_female,44.835
+Guatemala,GTM,1993,lfp_total,66.484
+Guatemala,GTM,1993,vulnerable_employment,38.1158129112248
+Guatemala,GTM,1993,wage_salaried_workers,58.3891500293873
+Guatemala,GTM,1994,employment_agriculture,35.6747671055565
+Guatemala,GTM,1994,lfp_female,44.993
+Guatemala,GTM,1994,lfp_total,66.536
+Guatemala,GTM,1994,vulnerable_employment,37.9914258084775
+Guatemala,GTM,1994,wage_salaried_workers,58.5255067066214
+Guatemala,GTM,1995,employment_agriculture,35.5040265357561
+Guatemala,GTM,1995,lfp_female,45.209
+Guatemala,GTM,1995,lfp_total,66.623
+Guatemala,GTM,1995,vulnerable_employment,37.9537047319523
+Guatemala,GTM,1995,wage_salaried_workers,58.5718590667631
+Guatemala,GTM,1996,employment_agriculture,35.4386549715418
+Guatemala,GTM,1996,lfp_female,45.279
+Guatemala,GTM,1996,lfp_total,66.636
+Guatemala,GTM,1996,vulnerable_employment,38.0255181674384
+Guatemala,GTM,1996,wage_salaried_workers,58.509156833374
+Guatemala,GTM,1997,employment_agriculture,35.2896740816856
+Guatemala,GTM,1997,lfp_female,45.476
+Guatemala,GTM,1997,lfp_total,66.705
+Guatemala,GTM,1997,vulnerable_employment,37.9919932038884
+Guatemala,GTM,1997,wage_salaried_workers,58.5412777300173
+Guatemala,GTM,1998,employment_agriculture,35.1145248985933
+Guatemala,GTM,1998,lfp_female,45.736
+Guatemala,GTM,1998,lfp_total,66.797
+Guatemala,GTM,1998,vulnerable_employment,37.9369737020552
+Guatemala,GTM,1998,wage_salaried_workers,58.6041992873787
+Guatemala,GTM,1999,employment_agriculture,36.1568571931463
+Guatemala,GTM,1999,lfp_female,45.913
+Guatemala,GTM,1999,lfp_total,66.847
+Guatemala,GTM,1999,vulnerable_employment,38.6045794188019
+Guatemala,GTM,1999,wage_salaried_workers,58.0521507054228
+Guatemala,GTM,2000,employment_agriculture,37.2622490113935
+Guatemala,GTM,2000,lfp_female,46.075
+Guatemala,GTM,2000,lfp_total,66.894
+Guatemala,GTM,2000,unemployment_total,1.912
+Guatemala,GTM,2000,vulnerable_employment,39.2918775558137
+Guatemala,GTM,2000,wage_salaried_workers,57.4890500424976
+Guatemala,GTM,2001,employment_agriculture,37.1559925134798
+Guatemala,GTM,2001,lfp_female,46.14
+Guatemala,GTM,2001,lfp_total,66.894
+Guatemala,GTM,2001,vulnerable_employment,39.1516274162191
+Guatemala,GTM,2001,wage_salaried_workers,57.6399286518938
+Guatemala,GTM,2002,employment_agriculture,37.0181305798043
+Guatemala,GTM,2002,lfp_female,46.346
+Guatemala,GTM,2002,lfp_total,66.953
+Guatemala,GTM,2002,unemployment_total,2.254
+Guatemala,GTM,2002,unemployment_youth,3.466
+Guatemala,GTM,2002,vulnerable_employment,38.9936482425336
+Guatemala,GTM,2002,wage_salaried_workers,57.8010149602052
+Guatemala,GTM,2003,employment_agriculture,36.8230888909382
+Guatemala,GTM,2003,lfp_female,47.982
+Guatemala,GTM,2003,lfp_total,67.776
+Guatemala,GTM,2003,unemployment_total,2.807
+Guatemala,GTM,2003,unemployment_youth,4.426
+Guatemala,GTM,2003,vulnerable_employment,38.850140899419
+Guatemala,GTM,2003,wage_salaried_workers,57.9402804049302
+Guatemala,GTM,2004,employment_agriculture,36.6349990769537
+Guatemala,GTM,2004,lfp_female,42.045
+Guatemala,GTM,2004,lfp_total,63.112
+Guatemala,GTM,2004,unemployment_total,2.971
+Guatemala,GTM,2004,unemployment_youth,5.487
+Guatemala,GTM,2004,vulnerable_employment,38.698606732558
+Guatemala,GTM,2004,wage_salaried_workers,58.0822691674122
+Guatemala,GTM,2005,employment_agriculture,35.2419965086409
+Guatemala,GTM,2005,lfp_female,41.947
+Guatemala,GTM,2005,lfp_total,62.674
+Guatemala,GTM,2005,vulnerable_employment,38.5712908868235
+Guatemala,GTM,2005,wage_salaried_workers,58.2224284872673
+Guatemala,GTM,2006,employment_agriculture,33.7476837455853
+Guatemala,GTM,2006,lfp_female,41.858
+Guatemala,GTM,2006,lfp_total,62.235
+Guatemala,GTM,2006,unemployment_total,1.902
+Guatemala,GTM,2006,unemployment_youth,3.707
+Guatemala,GTM,2006,vulnerable_employment,38.393398033722
+Guatemala,GTM,2006,wage_salaried_workers,58.3986293454544
+Guatemala,GTM,2007,employment_agriculture,33.4385823350506
+Guatemala,GTM,2007,lfp_female,41.778
+Guatemala,GTM,2007,lfp_total,61.794
+Guatemala,GTM,2007,vulnerable_employment,38.1479655415626
+Guatemala,GTM,2007,wage_salaried_workers,58.6509509753272
+Guatemala,GTM,2008,employment_agriculture,33.2154256583746
+Guatemala,GTM,2008,lfp_female,41.708
+Guatemala,GTM,2008,lfp_total,61.351
+Guatemala,GTM,2008,vulnerable_employment,37.8990612845959
+Guatemala,GTM,2008,wage_salaried_workers,58.8996468435862
+Guatemala,GTM,2009,employment_agriculture,33.2703274025577
+Guatemala,GTM,2009,lfp_female,41.648
+Guatemala,GTM,2009,lfp_total,60.905
+Guatemala,GTM,2009,vulnerable_employment,37.7863951627952
+Guatemala,GTM,2009,wage_salaried_workers,59.0411940559232
+Guatemala,GTM,2010,employment_agriculture,33.0930539138506
+Guatemala,GTM,2010,lfp_female,41.598
+Guatemala,GTM,2010,lfp_total,60.458
+Guatemala,GTM,2010,unemployment_total,3.497
+Guatemala,GTM,2010,unemployment_youth,5.382
+Guatemala,GTM,2010,vulnerable_employment,37.6480649165183
+Guatemala,GTM,2010,wage_salaried_workers,59.1906342613574
+Guatemala,GTM,2011,employment_agriculture,37.0706296625039
+Guatemala,GTM,2011,lfp_female,40.096
+Guatemala,GTM,2011,lfp_total,61.401
+Guatemala,GTM,2011,unemployment_total,4.126
+Guatemala,GTM,2011,unemployment_youth,7.535
+Guatemala,GTM,2011,vulnerable_employment,34.3121350585065
+Guatemala,GTM,2011,wage_salaried_workers,63.1532836320976
+Guatemala,GTM,2012,employment_agriculture,32.0521669307977
+Guatemala,GTM,2012,lfp_female,44.986
+Guatemala,GTM,2012,lfp_total,65.118
+Guatemala,GTM,2012,unemployment_total,2.765
+Guatemala,GTM,2012,unemployment_youth,4.73
+Guatemala,GTM,2012,vulnerable_employment,38.1209424194401
+Guatemala,GTM,2012,wage_salaried_workers,58.9118647649234
+Guatemala,GTM,2013,employment_agriculture,31.8398614600714
+Guatemala,GTM,2013,lfp_female,39.687
+Guatemala,GTM,2013,lfp_total,60.22
+Guatemala,GTM,2013,unemployment_total,3.017
+Guatemala,GTM,2013,unemployment_youth,5.62
+Guatemala,GTM,2013,vulnerable_employment,37.9642635784105
+Guatemala,GTM,2013,wage_salaried_workers,59.0799045704039
+Guatemala,GTM,2014,employment_agriculture,31.5335429790922
+Guatemala,GTM,2014,lfp_female,39.978
+Guatemala,GTM,2014,lfp_total,60.732
+Guatemala,GTM,2014,unemployment_total,2.717
+Guatemala,GTM,2014,unemployment_youth,5.852
+Guatemala,GTM,2014,vulnerable_employment,37.7668690948347
+Guatemala,GTM,2014,wage_salaried_workers,59.2724841529024
+Guatemala,GTM,2015,employment_agriculture,31.875723341049
+Guatemala,GTM,2015,lfp_female,38.437
+Guatemala,GTM,2015,lfp_total,60.596
+Guatemala,GTM,2015,unemployment_total,2.506
+Guatemala,GTM,2015,unemployment_youth,5.698
+Guatemala,GTM,2015,vulnerable_employment,36.9315606033131
+Guatemala,GTM,2015,wage_salaried_workers,60.3218434329966
+Guatemala,GTM,2016,employment_agriculture,29.3773865696787
+Guatemala,GTM,2016,lfp_female,39.525
+Guatemala,GTM,2016,lfp_total,60.689
+Guatemala,GTM,2016,unemployment_total,2.583
+Guatemala,GTM,2016,unemployment_youth,5.693
+Guatemala,GTM,2016,vulnerable_employment,34.5644509123271
+Guatemala,GTM,2016,wage_salaried_workers,62.3532847766445
+Guatemala,GTM,2017,employment_agriculture,31.779564221315
+Guatemala,GTM,2017,lfp_female,38.656
+Guatemala,GTM,2017,lfp_total,60.943
+Guatemala,GTM,2017,unemployment_total,2.462
+Guatemala,GTM,2017,unemployment_youth,5.03
+Guatemala,GTM,2017,vulnerable_employment,37.6556506995395
+Guatemala,GTM,2017,wage_salaried_workers,59.5431433880395
+Guatemala,GTM,2018,employment_agriculture,32.9162721680963
+Guatemala,GTM,2018,lfp_female,38.408
+Guatemala,GTM,2018,lfp_total,60.503
+Guatemala,GTM,2018,unemployment_total,2.283
+Guatemala,GTM,2018,unemployment_youth,4.75
+Guatemala,GTM,2018,vulnerable_employment,37.9002669743935
+Guatemala,GTM,2018,wage_salaried_workers,59.4191830944273
+Guatemala,GTM,2019,employment_agriculture,31.0846578149197
+Guatemala,GTM,2019,lfp_female,37.107
+Guatemala,GTM,2019,lfp_total,59.169
+Guatemala,GTM,2019,unemployment_total,2.193
+Guatemala,GTM,2019,unemployment_youth,4.572
+Guatemala,GTM,2019,vulnerable_employment,33.7638042762497
+Guatemala,GTM,2019,wage_salaried_workers,63.4392144014298
+Guatemala,GTM,2020,employment_agriculture,30.5953599922823
+Guatemala,GTM,2020,lfp_female,38.299
+Guatemala,GTM,2020,lfp_total,58.76
+Guatemala,GTM,2020,vulnerable_employment,38.2561749030253
+Guatemala,GTM,2020,wage_salaried_workers,58.2930658768262
+Honduras,HND,1990,lfp_female,44.543
+Honduras,HND,1990,lfp_total,65.916
+Honduras,HND,1990,unemployment_total,4.776
+Honduras,HND,1991,employment_agriculture,28.5330472750472
+Honduras,HND,1991,lfp_female,44.078
+Honduras,HND,1991,lfp_total,65.673
+Honduras,HND,1991,unemployment_total,4.581
+Honduras,HND,1991,vulnerable_employment,39.9144013188162
+Honduras,HND,1991,wage_salaried_workers,50.8692590410944
+Honduras,HND,1992,employment_agriculture,28.6332241965141
+Honduras,HND,1992,lfp_female,44.382
+Honduras,HND,1992,lfp_total,65.792
+Honduras,HND,1992,unemployment_total,3.06
+Honduras,HND,1992,vulnerable_employment,39.7943023682927
+Honduras,HND,1992,wage_salaried_workers,50.9467860839881
+Honduras,HND,1993,employment_agriculture,28.0157231989605
+Honduras,HND,1993,lfp_female,44.725
+Honduras,HND,1993,lfp_total,65.927
+Honduras,HND,1993,vulnerable_employment,39.6316170356504
+Honduras,HND,1993,wage_salaried_workers,51.0960619582001
+Honduras,HND,1994,employment_agriculture,27.6707579082684
+Honduras,HND,1994,lfp_female,44.575
+Honduras,HND,1994,lfp_total,65.825
+Honduras,HND,1994,vulnerable_employment,39.5462332494258
+Honduras,HND,1994,wage_salaried_workers,51.2203816045213
+Honduras,HND,1995,employment_agriculture,27.7410600239633
+Honduras,HND,1995,lfp_female,44.908
+Honduras,HND,1995,lfp_total,65.949
+Honduras,HND,1995,unemployment_total,3.239
+Honduras,HND,1995,vulnerable_employment,39.3566719731516
+Honduras,HND,1995,wage_salaried_workers,51.384517662284
+Honduras,HND,1996,employment_agriculture,28.6117080685352
+Honduras,HND,1996,lfp_female,44.905
+Honduras,HND,1996,lfp_total,65.911
+Honduras,HND,1996,unemployment_total,4.372
+Honduras,HND,1996,vulnerable_employment,39.222547610414
+Honduras,HND,1996,wage_salaried_workers,51.5271109579113
+Honduras,HND,1997,employment_agriculture,27.4441841343188
+Honduras,HND,1997,lfp_female,45.129
+Honduras,HND,1997,lfp_total,65.977
+Honduras,HND,1997,unemployment_total,3.322
+Honduras,HND,1997,vulnerable_employment,39.0730945283387
+Honduras,HND,1997,wage_salaried_workers,51.6954944972618
+Honduras,HND,1998,employment_agriculture,25.348913056209
+Honduras,HND,1998,lfp_female,45.292
+Honduras,HND,1998,lfp_total,66.011
+Honduras,HND,1998,unemployment_total,4.019
+Honduras,HND,1998,vulnerable_employment,38.9216331950986
+Honduras,HND,1998,wage_salaried_workers,51.8407635679902
+Honduras,HND,1999,employment_agriculture,25.7932132073209
+Honduras,HND,1999,lfp_female,45.107
+Honduras,HND,1999,lfp_total,65.88
+Honduras,HND,1999,unemployment_total,3.849
+Honduras,HND,1999,vulnerable_employment,38.8041030336724
+Honduras,HND,1999,wage_salaried_workers,51.9328515211965
+Honduras,HND,2000,employment_agriculture,26.6796786801139
+Honduras,HND,2000,lfp_female,43.406
+Honduras,HND,2000,lfp_total,64.38
+Honduras,HND,2000,vulnerable_employment,38.6422693573127
+Honduras,HND,2000,wage_salaried_workers,52.1192442670942
+Honduras,HND,2001,employment_agriculture,27.5938484890009
+Honduras,HND,2001,lfp_female,42.99
+Honduras,HND,2001,lfp_total,63.844
+Honduras,HND,2001,unemployment_total,4
+Honduras,HND,2001,vulnerable_employment,38.570243201924
+Honduras,HND,2001,wage_salaried_workers,52.2486965452864
+Honduras,HND,2002,employment_agriculture,29.3683903504207
+Honduras,HND,2002,lfp_female,42.581
+Honduras,HND,2002,lfp_total,63.305
+Honduras,HND,2002,unemployment_total,4.019
+Honduras,HND,2002,vulnerable_employment,38.4304315291007
+Honduras,HND,2002,wage_salaried_workers,52.4203550981335
+Honduras,HND,2003,employment_agriculture,27.9721918450242
+Honduras,HND,2003,lfp_female,42.178
+Honduras,HND,2003,lfp_total,62.762
+Honduras,HND,2003,unemployment_total,5.302
+Honduras,HND,2003,vulnerable_employment,38.1686373873874
+Honduras,HND,2003,wage_salaried_workers,52.6956237306671
+Honduras,HND,2004,employment_agriculture,25.7745511923928
+Honduras,HND,2004,lfp_female,41.782
+Honduras,HND,2004,lfp_total,62.216
+Honduras,HND,2004,unemployment_total,5.986
+Honduras,HND,2004,vulnerable_employment,37.9013183373395
+Honduras,HND,2004,wage_salaried_workers,52.9953446912837
+Honduras,HND,2005,employment_agriculture,25.4291514770876
+Honduras,HND,2005,lfp_female,41.394
+Honduras,HND,2005,lfp_total,61.667
+Honduras,HND,2005,unemployment_total,4.909
+Honduras,HND,2005,unemployment_youth,8.743
+Honduras,HND,2005,vulnerable_employment,37.7088205006979
+Honduras,HND,2005,wage_salaried_workers,53.1869726135655
+Honduras,HND,2006,employment_agriculture,27.7631558952695
+Honduras,HND,2006,lfp_female,38.459
+Honduras,HND,2006,lfp_total,59.856
+Honduras,HND,2006,unemployment_total,3.574
+Honduras,HND,2006,unemployment_youth,6.221
+Honduras,HND,2006,vulnerable_employment,37.1164161867279
+Honduras,HND,2006,wage_salaried_workers,53.4756940750984
+Honduras,HND,2007,employment_agriculture,26.2780182644189
+Honduras,HND,2007,lfp_female,37.827
+Honduras,HND,2007,lfp_total,58.958
+Honduras,HND,2007,unemployment_total,3.211
+Honduras,HND,2007,unemployment_youth,5.533
+Honduras,HND,2007,vulnerable_employment,34.0418471556523
+Honduras,HND,2007,wage_salaried_workers,54.7046800899382
+Honduras,HND,2008,employment_agriculture,25.988777464853
+Honduras,HND,2008,lfp_female,39.44
+Honduras,HND,2008,lfp_total,59.576
+Honduras,HND,2008,unemployment_total,3.156
+Honduras,HND,2008,unemployment_youth,5.539
+Honduras,HND,2008,vulnerable_employment,33.709151910425
+Honduras,HND,2008,wage_salaried_workers,55.0526706612089
+Honduras,HND,2009,employment_agriculture,27.1550242497906
+Honduras,HND,2009,lfp_female,40.918
+Honduras,HND,2009,lfp_total,60.807
+Honduras,HND,2009,unemployment_total,3.292
+Honduras,HND,2009,unemployment_youth,5.989
+Honduras,HND,2009,vulnerable_employment,35.978419193385
+Honduras,HND,2009,wage_salaried_workers,52.9335964500244
+Honduras,HND,2010,employment_agriculture,28.0306037749468
+Honduras,HND,2010,lfp_female,42.656
+Honduras,HND,2010,lfp_total,61.915
+Honduras,HND,2010,unemployment_total,4.119
+Honduras,HND,2010,unemployment_youth,7.482
+Honduras,HND,2010,vulnerable_employment,38.0795389925997
+Honduras,HND,2010,wage_salaried_workers,50.1652144764491
+Honduras,HND,2011,employment_agriculture,26.8998845960303
+Honduras,HND,2011,lfp_female,39.675
+Honduras,HND,2011,lfp_total,59.727
+Honduras,HND,2011,unemployment_total,4.474
+Honduras,HND,2011,unemployment_youth,8.019
+Honduras,HND,2011,vulnerable_employment,37.6645235913782
+Honduras,HND,2011,wage_salaried_workers,52.6643776142615
+Honduras,HND,2012,employment_agriculture,28.5136305189225
+Honduras,HND,2012,lfp_female,38.294
+Honduras,HND,2012,lfp_total,58.4
+Honduras,HND,2012,unemployment_total,3.755
+Honduras,HND,2012,unemployment_youth,6.956
+Honduras,HND,2012,vulnerable_employment,41.1936961676887
+Honduras,HND,2012,wage_salaried_workers,48.6783662761771
+Honduras,HND,2013,employment_agriculture,26.2311979717499
+Honduras,HND,2013,lfp_female,43.408
+Honduras,HND,2013,lfp_total,62.661
+Honduras,HND,2013,unemployment_total,5.646
+Honduras,HND,2013,unemployment_youth,9.902
+Honduras,HND,2013,vulnerable_employment,38.6576886643228
+Honduras,HND,2013,wage_salaried_workers,50.0662973969737
+Honduras,HND,2014,employment_agriculture,21.1163100874757
+Honduras,HND,2014,lfp_female,46.005
+Honduras,HND,2014,lfp_total,64.152
+Honduras,HND,2014,unemployment_total,7.078
+Honduras,HND,2014,unemployment_youth,11.87
+Honduras,HND,2014,vulnerable_employment,34.8560347536189
+Honduras,HND,2014,wage_salaried_workers,55.1848109729164
+Honduras,HND,2015,employment_agriculture,21.0491854409635
+Honduras,HND,2015,lfp_female,46.551
+Honduras,HND,2015,lfp_total,64.092
+Honduras,HND,2015,unemployment_total,6.147
+Honduras,HND,2015,unemployment_youth,11.021
+Honduras,HND,2015,vulnerable_employment,37.71901349294
+Honduras,HND,2015,wage_salaried_workers,54.107164878871
+Honduras,HND,2016,employment_agriculture,19.8831800387265
+Honduras,HND,2016,lfp_female,45.913
+Honduras,HND,2016,lfp_total,63.322
+Honduras,HND,2016,unemployment_total,6.727
+Honduras,HND,2016,unemployment_youth,12.601
+Honduras,HND,2016,vulnerable_employment,33.2358510656352
+Honduras,HND,2016,wage_salaried_workers,57.2534142972654
+Honduras,HND,2017,employment_agriculture,23.9436044061677
+Honduras,HND,2017,lfp_female,45.758
+Honduras,HND,2017,lfp_total,64.359
+Honduras,HND,2017,unemployment_total,5.528
+Honduras,HND,2017,unemployment_youth,10.785
+Honduras,HND,2017,vulnerable_employment,36.7326708854113
+Honduras,HND,2017,wage_salaried_workers,53.1837569970016
+Honduras,HND,2018,employment_agriculture,23.5398236570113
+Honduras,HND,2018,lfp_female,50.022
+Honduras,HND,2018,lfp_total,66.492
+Honduras,HND,2018,unemployment_total,5.648
+Honduras,HND,2018,unemployment_youth,10.658
+Honduras,HND,2018,vulnerable_employment,36.4508013315446
+Honduras,HND,2018,wage_salaried_workers,53.4627361605666
+Honduras,HND,2019,employment_agriculture,22.5219034960644
+Honduras,HND,2019,lfp_female,44.526
+Honduras,HND,2019,lfp_total,63.177
+Honduras,HND,2019,unemployment_total,5.698
+Honduras,HND,2019,unemployment_youth,10.93
+Honduras,HND,2019,vulnerable_employment,34.8929088629628
+Honduras,HND,2019,wage_salaried_workers,54.8097478733004
+Honduras,HND,2020,employment_agriculture,23.5720715664459
+Honduras,HND,2020,lfp_female,47.039
+Honduras,HND,2020,lfp_total,59.495
+Honduras,HND,2020,unemployment_total,10.982
+Honduras,HND,2020,unemployment_youth,17.845
+Honduras,HND,2020,vulnerable_employment,35.3839313938655
+Honduras,HND,2020,wage_salaried_workers,54.4091700811356
+Mexico,MEX,1990,lfp_female,33.981
+Mexico,MEX,1990,lfp_total,58.123
+Mexico,MEX,1990,unemployment_total,2.742
+Mexico,MEX,1991,employment_agriculture,25.9515160213897
+Mexico,MEX,1991,lfp_female,34.216
+Mexico,MEX,1991,lfp_total,58.206
+Mexico,MEX,1991,unemployment_total,3.047
+Mexico,MEX,1991,unemployment_youth,5.429
+Mexico,MEX,1991,vulnerable_employment,36.6643545533851
+Mexico,MEX,1991,wage_salaried_workers,58.6701587581387
+Mexico,MEX,1992,employment_agriculture,25.9388859344808
+Mexico,MEX,1992,lfp_female,34.988
+Mexico,MEX,1992,lfp_total,58.715
+Mexico,MEX,1992,unemployment_total,7.348
+Mexico,MEX,1992,unemployment_youth,5.392
+Mexico,MEX,1992,vulnerable_employment,36.518619894333
+Mexico,MEX,1992,wage_salaried_workers,58.8075994540447
+Mexico,MEX,1993,employment_agriculture,25.9027683555321
+Mexico,MEX,1993,lfp_female,35.836
+Mexico,MEX,1993,lfp_total,59.289
+Mexico,MEX,1993,unemployment_total,3.214
+Mexico,MEX,1993,unemployment_youth,5.366
+Mexico,MEX,1993,vulnerable_employment,37.4255466058785
+Mexico,MEX,1993,wage_salaried_workers,57.7796881767136
+Mexico,MEX,1994,employment_agriculture,24.6362556267214
+Mexico,MEX,1994,lfp_female,36.366
+Mexico,MEX,1994,lfp_total,59.325
+Mexico,MEX,1994,unemployment_total,10.358
+Mexico,MEX,1994,unemployment_youth,7.101
+Mexico,MEX,1994,vulnerable_employment,35.9627123924388
+Mexico,MEX,1994,wage_salaried_workers,59.071542015876
+Mexico,MEX,1995,employment_agriculture,23.5488307968758
+Mexico,MEX,1995,lfp_female,37.613
+Mexico,MEX,1995,lfp_total,59.401
+Mexico,MEX,1995,unemployment_total,6.888
+Mexico,MEX,1995,unemployment_youth,11.326
+Mexico,MEX,1995,vulnerable_employment,33.9691096067829
+Mexico,MEX,1995,wage_salaried_workers,60.9353888344669
+Mexico,MEX,1996,employment_agriculture,21.9752597449421
+Mexico,MEX,1996,lfp_female,37.684
+Mexico,MEX,1996,lfp_total,59.464
+Mexico,MEX,1996,unemployment_total,5.25
+Mexico,MEX,1996,unemployment_youth,9.239
+Mexico,MEX,1996,vulnerable_employment,32.3222158998867
+Mexico,MEX,1996,wage_salaried_workers,62.1175843102996
+Mexico,MEX,1997,employment_agriculture,23.4749631246904
+Mexico,MEX,1997,lfp_female,39.641
+Mexico,MEX,1997,lfp_total,60.784
+Mexico,MEX,1997,unemployment_total,4.055
+Mexico,MEX,1997,unemployment_youth,7.376
+Mexico,MEX,1997,vulnerable_employment,33.4392985862985
+Mexico,MEX,1997,wage_salaried_workers,61.2396930106262
+Mexico,MEX,1998,employment_agriculture,19.4228868793213
+Mexico,MEX,1998,lfp_female,39.316
+Mexico,MEX,1998,lfp_total,60.475
+Mexico,MEX,1998,unemployment_total,3.573
+Mexico,MEX,1998,unemployment_youth,6.436
+Mexico,MEX,1998,vulnerable_employment,31.276231726969
+Mexico,MEX,1998,wage_salaried_workers,63.6038813958416
+Mexico,MEX,1999,employment_agriculture,20.3343954576544
+Mexico,MEX,1999,lfp_female,38.527
+Mexico,MEX,1999,lfp_total,59.699
+Mexico,MEX,1999,unemployment_total,2.488
+Mexico,MEX,1999,unemployment_youth,4.086
+Mexico,MEX,1999,vulnerable_employment,30.9941521102718
+Mexico,MEX,1999,wage_salaried_workers,64.1766963676056
+Mexico,MEX,2000,employment_agriculture,17.5244317345134
+Mexico,MEX,2000,lfp_female,38.866
+Mexico,MEX,2000,lfp_total,59.571
+Mexico,MEX,2000,unemployment_total,2.563
+Mexico,MEX,2000,unemployment_youth,5.083
+Mexico,MEX,2000,vulnerable_employment,28.6556583715149
+Mexico,MEX,2000,wage_salaried_workers,66.3200976917984
+Mexico,MEX,2001,employment_agriculture,17.5756051610409
+Mexico,MEX,2001,lfp_female,38.229
+Mexico,MEX,2001,lfp_total,58.936
+Mexico,MEX,2001,unemployment_total,2.757
+Mexico,MEX,2001,vulnerable_employment,28.9205645916625
+Mexico,MEX,2001,wage_salaried_workers,65.8885942063574
+Mexico,MEX,2002,employment_agriculture,17.2925968069251
+Mexico,MEX,2002,lfp_female,38.314
+Mexico,MEX,2002,lfp_total,58.457
+Mexico,MEX,2002,unemployment_total,3.003
+Mexico,MEX,2002,unemployment_youth,6.127
+Mexico,MEX,2002,vulnerable_employment,28.9291909210766
+Mexico,MEX,2002,wage_salaried_workers,65.8656839759898
+Mexico,MEX,2003,employment_agriculture,16.4163545124158
+Mexico,MEX,2003,lfp_female,38.975
+Mexico,MEX,2003,lfp_total,58.815
+Mexico,MEX,2003,unemployment_total,3.455
+Mexico,MEX,2003,unemployment_youth,7.117
+Mexico,MEX,2003,vulnerable_employment,29.161819871507
+Mexico,MEX,2003,wage_salaried_workers,65.8326426963963
+Mexico,MEX,2004,employment_agriculture,15.5650116187944
+Mexico,MEX,2004,lfp_female,40.098
+Mexico,MEX,2004,lfp_total,59.375
+Mexico,MEX,2004,unemployment_total,3.937
+Mexico,MEX,2004,unemployment_youth,8.2
+Mexico,MEX,2004,vulnerable_employment,28.7294860397438
+Mexico,MEX,2004,wage_salaried_workers,66.2594386836806
+Mexico,MEX,2005,employment_agriculture,15.2627341858035
+Mexico,MEX,2005,lfp_female,41.15
+Mexico,MEX,2005,lfp_total,60.12
+Mexico,MEX,2005,unemployment_total,3.558
+Mexico,MEX,2005,unemployment_youth,6.924
+Mexico,MEX,2005,vulnerable_employment,28.6988275313931
+Mexico,MEX,2005,wage_salaried_workers,66.2792590467549
+Mexico,MEX,2006,employment_agriculture,14.5952023756566
+Mexico,MEX,2006,lfp_female,42.334
+Mexico,MEX,2006,lfp_total,60.875
+Mexico,MEX,2006,unemployment_total,3.566
+Mexico,MEX,2006,unemployment_youth,7.044
+Mexico,MEX,2006,vulnerable_employment,27.6392315403137
+Mexico,MEX,2006,wage_salaried_workers,67.1325604055018
+Mexico,MEX,2007,employment_agriculture,14.3217400049661
+Mexico,MEX,2007,lfp_female,42.718
+Mexico,MEX,2007,lfp_total,60.921
+Mexico,MEX,2007,unemployment_total,3.628
+Mexico,MEX,2007,unemployment_youth,7.172
+Mexico,MEX,2007,vulnerable_employment,27.6258854803049
+Mexico,MEX,2007,wage_salaried_workers,67.1425873298132
+Mexico,MEX,2008,employment_agriculture,14.2326332400185
+Mexico,MEX,2008,lfp_female,42.568
+Mexico,MEX,2008,lfp_total,60.638
+Mexico,MEX,2008,unemployment_total,3.874
+Mexico,MEX,2008,unemployment_youth,7.648
+Mexico,MEX,2008,vulnerable_employment,27.1293986726867
+Mexico,MEX,2008,wage_salaried_workers,67.968338976218
+Mexico,MEX,2009,employment_agriculture,14.3230206023244
+Mexico,MEX,2009,lfp_female,43.08
+Mexico,MEX,2009,lfp_total,60.556
+Mexico,MEX,2009,unemployment_total,5.356
+Mexico,MEX,2009,unemployment_youth,10.066
+Mexico,MEX,2009,vulnerable_employment,28.10971298329
+Mexico,MEX,2009,wage_salaried_workers,67.2637640622475
+Mexico,MEX,2010,employment_agriculture,14.4500872616488
+Mexico,MEX,2010,lfp_female,42.946
+Mexico,MEX,2010,lfp_total,60.391
+Mexico,MEX,2010,unemployment_total,5.303
+Mexico,MEX,2010,unemployment_youth,9.729
+Mexico,MEX,2010,vulnerable_employment,27.1323174816299
+Mexico,MEX,2010,wage_salaried_workers,68.1742326334016
+Mexico,MEX,2011,employment_agriculture,14.0455386652565
+Mexico,MEX,2011,lfp_female,43.413
+Mexico,MEX,2011,lfp_total,60.526
+Mexico,MEX,2011,unemployment_total,5.175
+Mexico,MEX,2011,unemployment_youth,9.801
+Mexico,MEX,2011,vulnerable_employment,27.0383943361546
+Mexico,MEX,2011,wage_salaried_workers,67.9666513533451
+Mexico,MEX,2012,employment_agriculture,14.0972990523337
+Mexico,MEX,2012,lfp_female,44.48
+Mexico,MEX,2012,lfp_total,61.221
+Mexico,MEX,2012,unemployment_total,4.892
+Mexico,MEX,2012,unemployment_youth,9.392
+Mexico,MEX,2012,vulnerable_employment,26.5915706565839
+Mexico,MEX,2012,wage_salaried_workers,68.6620488374267
+Mexico,MEX,2013,employment_agriculture,14.0156537837076
+Mexico,MEX,2013,lfp_female,44.48
+Mexico,MEX,2013,lfp_total,61.033
+Mexico,MEX,2013,unemployment_total,4.921
+Mexico,MEX,2013,unemployment_youth,9.448
+Mexico,MEX,2013,vulnerable_employment,26.6149635386733
+Mexico,MEX,2013,wage_salaried_workers,68.7303848908398
+Mexico,MEX,2014,employment_agriculture,14.1220607305036
+Mexico,MEX,2014,lfp_female,43.55
+Mexico,MEX,2014,lfp_total,60.476
+Mexico,MEX,2014,unemployment_total,4.819
+Mexico,MEX,2014,unemployment_youth,9.472
+Mexico,MEX,2014,vulnerable_employment,26.1286776395464
+Mexico,MEX,2014,wage_salaried_workers,69.4865329721446
+Mexico,MEX,2015,employment_agriculture,13.7787551676292
+Mexico,MEX,2015,lfp_female,43.928
+Mexico,MEX,2015,lfp_total,60.552
+Mexico,MEX,2015,unemployment_total,4.311
+Mexico,MEX,2015,unemployment_youth,8.563
+Mexico,MEX,2015,vulnerable_employment,25.8734166652499
+Mexico,MEX,2015,wage_salaried_workers,69.5990920300492
+Mexico,MEX,2016,employment_agriculture,13.441409136793
+Mexico,MEX,2016,lfp_female,43.988
+Mexico,MEX,2016,lfp_total,60.427
+Mexico,MEX,2016,unemployment_total,3.853
+Mexico,MEX,2016,unemployment_youth,7.664
+Mexico,MEX,2016,vulnerable_employment,25.368150093206
+Mexico,MEX,2016,wage_salaried_workers,70.0333484942436
+Mexico,MEX,2017,employment_agriculture,13.4862998492633
+Mexico,MEX,2017,lfp_female,43.627
+Mexico,MEX,2017,lfp_total,60.209
+Mexico,MEX,2017,unemployment_total,3.419
+Mexico,MEX,2017,unemployment_youth,6.881
+Mexico,MEX,2017,vulnerable_employment,25.01057468159
+Mexico,MEX,2017,wage_salaried_workers,70.2520368471712
+Mexico,MEX,2018,employment_agriculture,13.1977173116429
+Mexico,MEX,2018,lfp_female,44.134
+Mexico,MEX,2018,lfp_total,60.429
+Mexico,MEX,2018,unemployment_total,3.275
+Mexico,MEX,2018,unemployment_youth,6.85
+Mexico,MEX,2018,vulnerable_employment,24.9522096359473
+Mexico,MEX,2018,wage_salaried_workers,70.0652240038793
+Mexico,MEX,2019,employment_agriculture,12.8908860045255
+Mexico,MEX,2019,lfp_female,45.573
+Mexico,MEX,2019,lfp_total,61.12
+Mexico,MEX,2019,unemployment_total,3.477
+Mexico,MEX,2019,unemployment_youth,7.197
+Mexico,MEX,2019,vulnerable_employment,25.2923719558328
+Mexico,MEX,2019,wage_salaried_workers,69.7377933930709
+Mexico,MEX,2020,employment_agriculture,13.117613506291
+Mexico,MEX,2020,lfp_female,41.704
+Mexico,MEX,2020,lfp_total,56.426
+Mexico,MEX,2020,unemployment_total,4.378
+Mexico,MEX,2020,unemployment_youth,8.04
+Mexico,MEX,2020,vulnerable_employment,25.6061584665131
+Mexico,MEX,2020,wage_salaried_workers,69.6401978798531
+Nicaragua,NIC,1990,lfp_female,33.026
+Nicaragua,NIC,1990,lfp_total,57.984
+Nicaragua,NIC,1990,unemployment_total,10.001
+Nicaragua,NIC,1991,employment_agriculture,32.7567200400746
+Nicaragua,NIC,1991,lfp_female,32.942
+Nicaragua,NIC,1991,lfp_total,57.896
+Nicaragua,NIC,1991,vulnerable_employment,40.393029736613
+Nicaragua,NIC,1991,wage_salaried_workers,53.5161765683336
+Nicaragua,NIC,1992,employment_agriculture,33.4579312860899
+Nicaragua,NIC,1992,lfp_female,32.909
+Nicaragua,NIC,1992,lfp_total,57.83
+Nicaragua,NIC,1992,vulnerable_employment,40.5438960107688
+Nicaragua,NIC,1992,wage_salaried_workers,53.3921360188202
+Nicaragua,NIC,1993,employment_agriculture,33.3014982117576
+Nicaragua,NIC,1993,lfp_female,32.839
+Nicaragua,NIC,1993,lfp_total,57.739
+Nicaragua,NIC,1993,vulnerable_employment,40.5887103490377
+Nicaragua,NIC,1993,wage_salaried_workers,53.3368428371358
+Nicaragua,NIC,1994,employment_agriculture,34.2975637343506
+Nicaragua,NIC,1994,lfp_female,33.025
+Nicaragua,NIC,1994,lfp_total,57.779
+Nicaragua,NIC,1994,vulnerable_employment,40.5632501284483
+Nicaragua,NIC,1994,wage_salaried_workers,53.3516672396012
+Nicaragua,NIC,1995,employment_agriculture,34.5839203712506
+Nicaragua,NIC,1995,lfp_female,33.388
+Nicaragua,NIC,1995,lfp_total,57.91
+Nicaragua,NIC,1995,vulnerable_employment,40.457439929427
+Nicaragua,NIC,1995,wage_salaried_workers,53.4593484271666
+Nicaragua,NIC,1996,employment_agriculture,34.8422188658482
+Nicaragua,NIC,1996,lfp_female,33.694
+Nicaragua,NIC,1996,lfp_total,58.45
+Nicaragua,NIC,1996,unemployment_total,10.375
+Nicaragua,NIC,1996,vulnerable_employment,40.2668157644948
+Nicaragua,NIC,1996,wage_salaried_workers,53.6488020733175
+Nicaragua,NIC,1997,employment_agriculture,35.5698505788562
+Nicaragua,NIC,1997,lfp_female,33.963
+Nicaragua,NIC,1997,lfp_total,58.966
+Nicaragua,NIC,1997,vulnerable_employment,40.0886654641624
+Nicaragua,NIC,1997,wage_salaried_workers,53.8448611397605
+Nicaragua,NIC,1998,employment_agriculture,35.731976607294
+Nicaragua,NIC,1998,lfp_female,34.241
+Nicaragua,NIC,1998,lfp_total,59.48
+Nicaragua,NIC,1998,unemployment_total,7.511
+Nicaragua,NIC,1998,vulnerable_employment,39.9645545776777
+Nicaragua,NIC,1998,wage_salaried_workers,53.9822963797306
+Nicaragua,NIC,1999,employment_agriculture,35.8497900505653
+Nicaragua,NIC,1999,lfp_female,35.058
+Nicaragua,NIC,1999,lfp_total,59.832
+Nicaragua,NIC,1999,unemployment_total,4.751
+Nicaragua,NIC,1999,vulnerable_employment,39.7837545464402
+Nicaragua,NIC,1999,wage_salaried_workers,54.1484110869072
+Nicaragua,NIC,2000,employment_agriculture,36.8766580506251
+Nicaragua,NIC,2000,lfp_female,35.885
+Nicaragua,NIC,2000,lfp_total,60.183
+Nicaragua,NIC,2000,vulnerable_employment,39.6669896935901
+Nicaragua,NIC,2000,wage_salaried_workers,54.281241211548
+Nicaragua,NIC,2001,employment_agriculture,36.5519567486371
+Nicaragua,NIC,2001,lfp_female,36.72
+Nicaragua,NIC,2001,lfp_total,60.532
+Nicaragua,NIC,2001,unemployment_total,4.12
+Nicaragua,NIC,2001,unemployment_youth,5.966
+Nicaragua,NIC,2001,vulnerable_employment,39.5116082434436
+Nicaragua,NIC,2001,wage_salaried_workers,54.4065310531596
+Nicaragua,NIC,2002,employment_agriculture,35.6809477982824
+Nicaragua,NIC,2002,lfp_female,37.562
+Nicaragua,NIC,2002,lfp_total,60.881
+Nicaragua,NIC,2002,vulnerable_employment,40.2986986964387
+Nicaragua,NIC,2002,wage_salaried_workers,53.7948901751722
+Nicaragua,NIC,2003,employment_agriculture,34.636949371659
+Nicaragua,NIC,2003,lfp_female,38.409
+Nicaragua,NIC,2003,lfp_total,61.229
+Nicaragua,NIC,2003,unemployment_total,7.595
+Nicaragua,NIC,2003,vulnerable_employment,41.1731007924637
+Nicaragua,NIC,2003,wage_salaried_workers,53.1261214496345
+Nicaragua,NIC,2004,employment_agriculture,34.4609866584973
+Nicaragua,NIC,2004,lfp_female,39.261
+Nicaragua,NIC,2004,lfp_total,61.575
+Nicaragua,NIC,2004,unemployment_total,6.409
+Nicaragua,NIC,2004,vulnerable_employment,41.9068252950596
+Nicaragua,NIC,2004,wage_salaried_workers,52.5380227036098
+Nicaragua,NIC,2005,employment_agriculture,32.991570847141
+Nicaragua,NIC,2005,lfp_female,40.118
+Nicaragua,NIC,2005,lfp_total,61.921
+Nicaragua,NIC,2005,unemployment_total,5.372
+Nicaragua,NIC,2005,vulnerable_employment,42.6697810118623
+Nicaragua,NIC,2005,wage_salaried_workers,51.9493806018282
+Nicaragua,NIC,2006,employment_agriculture,33.2894601290196
+Nicaragua,NIC,2006,lfp_female,40.979
+Nicaragua,NIC,2006,lfp_total,62.265
+Nicaragua,NIC,2006,unemployment_total,5.313
+Nicaragua,NIC,2006,unemployment_youth,8.595
+Nicaragua,NIC,2006,vulnerable_employment,42.4252250484436
+Nicaragua,NIC,2006,wage_salaried_workers,52.1907331550933
+Nicaragua,NIC,2007,employment_agriculture,33.729760737921
+Nicaragua,NIC,2007,lfp_female,41.843
+Nicaragua,NIC,2007,lfp_total,62.607
+Nicaragua,NIC,2007,unemployment_total,4.891
+Nicaragua,NIC,2007,vulnerable_employment,42.1378397270787
+Nicaragua,NIC,2007,wage_salaried_workers,52.4785260574563
+Nicaragua,NIC,2008,employment_agriculture,32.2503682505931
+Nicaragua,NIC,2008,lfp_female,42.708
+Nicaragua,NIC,2008,lfp_total,62.949
+Nicaragua,NIC,2008,unemployment_total,6.2
+Nicaragua,NIC,2008,vulnerable_employment,41.8055402687
+Nicaragua,NIC,2008,wage_salaried_workers,52.7723122390339
+Nicaragua,NIC,2009,employment_agriculture,32.7463329742272
+Nicaragua,NIC,2009,lfp_female,43.576
+Nicaragua,NIC,2009,lfp_total,63.289
+Nicaragua,NIC,2009,unemployment_total,8.157
+Nicaragua,NIC,2009,vulnerable_employment,41.7871937860057
+Nicaragua,NIC,2009,wage_salaried_workers,52.836177782661
+Nicaragua,NIC,2010,employment_agriculture,32.6244710412745
+Nicaragua,NIC,2010,lfp_female,44.445
+Nicaragua,NIC,2010,lfp_total,63.628
+Nicaragua,NIC,2010,unemployment_total,7.828
+Nicaragua,NIC,2010,vulnerable_employment,41.6199881908991
+Nicaragua,NIC,2010,wage_salaried_workers,52.9765575341296
+Nicaragua,NIC,2011,employment_agriculture,32.4869171467803
+Nicaragua,NIC,2011,lfp_female,45.316
+Nicaragua,NIC,2011,lfp_total,63.966
+Nicaragua,NIC,2011,vulnerable_employment,41.342207128488
+Nicaragua,NIC,2011,wage_salaried_workers,53.2115814581642
+Nicaragua,NIC,2012,employment_agriculture,32.2203924866274
+Nicaragua,NIC,2012,lfp_female,46.189
+Nicaragua,NIC,2012,lfp_total,64.302
+Nicaragua,NIC,2012,unemployment_total,5.208
+Nicaragua,NIC,2012,unemployment_youth,7.939
+Nicaragua,NIC,2012,vulnerable_employment,41.0628956316593
+Nicaragua,NIC,2012,wage_salaried_workers,53.4746345256091
+Nicaragua,NIC,2013,employment_agriculture,31.7692077533233
+Nicaragua,NIC,2013,lfp_female,47.063
+Nicaragua,NIC,2013,lfp_total,64.637
+Nicaragua,NIC,2013,unemployment_total,5.276
+Nicaragua,NIC,2013,vulnerable_employment,40.8057415138236
+Nicaragua,NIC,2013,wage_salaried_workers,53.7150289335008
+Nicaragua,NIC,2014,employment_agriculture,31.3902792394901
+Nicaragua,NIC,2014,lfp_female,47.937
+Nicaragua,NIC,2014,lfp_total,64.971
+Nicaragua,NIC,2014,unemployment_total,4.52
+Nicaragua,NIC,2014,unemployment_youth,8.461
+Nicaragua,NIC,2014,vulnerable_employment,40.546603155565
+Nicaragua,NIC,2014,wage_salaried_workers,53.972077233051
+Nicaragua,NIC,2015,employment_agriculture,30.9904895531965
+Nicaragua,NIC,2015,lfp_female,48.342
+Nicaragua,NIC,2015,lfp_total,65.096
+Nicaragua,NIC,2015,unemployment_total,4.7
+Nicaragua,NIC,2015,vulnerable_employment,40.2399933517706
+Nicaragua,NIC,2015,wage_salaried_workers,54.258674103407
+Nicaragua,NIC,2016,employment_agriculture,30.5348424506459
+Nicaragua,NIC,2016,lfp_female,48.728
+Nicaragua,NIC,2016,lfp_total,65.213
+Nicaragua,NIC,2016,unemployment_total,3.9
+Nicaragua,NIC,2016,vulnerable_employment,39.9671135390233
+Nicaragua,NIC,2016,wage_salaried_workers,54.5300555517588
+Nicaragua,NIC,2017,employment_agriculture,30.2003027564442
+Nicaragua,NIC,2017,lfp_female,49.116
+Nicaragua,NIC,2017,lfp_total,65.333
+Nicaragua,NIC,2017,unemployment_total,3.3
+Nicaragua,NIC,2017,vulnerable_employment,39.6919257511583
+Nicaragua,NIC,2017,wage_salaried_workers,54.8318692302825
+Nicaragua,NIC,2018,employment_agriculture,30.4254306142227
+Nicaragua,NIC,2018,lfp_female,48.852
+Nicaragua,NIC,2018,lfp_total,65.155
+Nicaragua,NIC,2018,unemployment_total,5.2
+Nicaragua,NIC,2018,vulnerable_employment,39.5784855634116
+Nicaragua,NIC,2018,wage_salaried_workers,54.9590344307693
+Nicaragua,NIC,2019,employment_agriculture,30.6465182735337
+Nicaragua,NIC,2019,lfp_female,48.634
+Nicaragua,NIC,2019,lfp_total,64.995
+Nicaragua,NIC,2019,vulnerable_employment,39.5837231735532
+Nicaragua,NIC,2019,wage_salaried_workers,54.9765370583926
+Nicaragua,NIC,2020,employment_agriculture,31.6903507035605
+Nicaragua,NIC,2020,lfp_female,48.119
+Nicaragua,NIC,2020,lfp_total,64.363
+Nicaragua,NIC,2020,vulnerable_employment,40.2716359278103
+Nicaragua,NIC,2020,wage_salaried_workers,54.3652511348979
+Panama,PAN,1990,lfp_female,32.404
+Panama,PAN,1990,lfp_total,54.468
+Panama,PAN,1990,unemployment_total,11.595
+Panama,PAN,1990,unemployment_youth,21.629
+Panama,PAN,1991,employment_agriculture,29.3514044329043
+Panama,PAN,1991,lfp_female,37.691
+Panama,PAN,1991,lfp_total,57.822
+Panama,PAN,1991,unemployment_total,16.122
+Panama,PAN,1991,vulnerable_employment,34.2577813019579
+Panama,PAN,1991,wage_salaried_workers,62.765254079003
+Panama,PAN,1992,employment_agriculture,27.1427651209534
+Panama,PAN,1992,lfp_female,38.659
+Panama,PAN,1992,lfp_total,59.004
+Panama,PAN,1992,unemployment_total,14.669
+Panama,PAN,1992,vulnerable_employment,34.1119582151931
+Panama,PAN,1992,wage_salaried_workers,62.8928379976221
+Panama,PAN,1993,employment_agriculture,25.1947691321591
+Panama,PAN,1993,lfp_female,39.627
+Panama,PAN,1993,lfp_total,60.143
+Panama,PAN,1993,unemployment_total,13.264
+Panama,PAN,1993,vulnerable_employment,33.853970388202
+Panama,PAN,1993,wage_salaried_workers,63.1377690830949
+Panama,PAN,1994,employment_agriculture,21.8848678186562
+Panama,PAN,1994,lfp_female,40.446
+Panama,PAN,1994,lfp_total,60.496
+Panama,PAN,1994,unemployment_total,14.005
+Panama,PAN,1994,vulnerable_employment,33.6847174711674
+Panama,PAN,1994,wage_salaried_workers,63.2899187253447
+Panama,PAN,1995,employment_agriculture,22.8164298395367
+Panama,PAN,1995,lfp_female,41.434
+Panama,PAN,1995,lfp_total,61.307
+Panama,PAN,1995,unemployment_total,14.012
+Panama,PAN,1995,vulnerable_employment,33.5101218399379
+Panama,PAN,1995,wage_salaried_workers,63.4439284055241
+Panama,PAN,1996,employment_agriculture,22.1352679189857
+Panama,PAN,1996,lfp_female,41.898
+Panama,PAN,1996,lfp_total,61.475
+Panama,PAN,1996,unemployment_total,14.316
+Panama,PAN,1996,vulnerable_employment,33.4202770940985
+Panama,PAN,1996,wage_salaried_workers,63.4920649981308
+Panama,PAN,1997,employment_agriculture,20.5593840014665
+Panama,PAN,1997,lfp_female,42.378
+Panama,PAN,1997,lfp_total,61.626
+Panama,PAN,1997,unemployment_total,13.371
+Panama,PAN,1997,vulnerable_employment,33.2638471168133
+Panama,PAN,1997,wage_salaried_workers,63.6138789429129
+Panama,PAN,1998,employment_agriculture,19.6266510167469
+Panama,PAN,1998,lfp_female,44.198
+Panama,PAN,1998,lfp_total,62.849
+Panama,PAN,1998,unemployment_total,14.023
+Panama,PAN,1998,vulnerable_employment,33.6480595446647
+Panama,PAN,1998,wage_salaried_workers,63.179317506532
+Panama,PAN,1999,employment_agriculture,19.2854676572116
+Panama,PAN,1999,lfp_female,44.074
+Panama,PAN,1999,lfp_total,62.667
+Panama,PAN,1999,unemployment_total,11.751
+Panama,PAN,1999,vulnerable_employment,33.9781128525517
+Panama,PAN,1999,wage_salaried_workers,62.8022163028662
+Panama,PAN,2000,employment_agriculture,18.7904624721869
+Panama,PAN,2000,lfp_female,44.853
+Panama,PAN,2000,lfp_total,62.998
+Panama,PAN,2000,unemployment_total,13.525
+Panama,PAN,2000,vulnerable_employment,34.4057118159452
+Panama,PAN,2000,wage_salaried_workers,62.3271992818672
+Panama,PAN,2001,employment_agriculture,19.9400863983205
+Panama,PAN,2001,lfp_female,45.634
+Panama,PAN,2001,lfp_total,63.323
+Panama,PAN,2001,unemployment_total,14.708
+Panama,PAN,2001,vulnerable_employment,34.8894989704873
+Panama,PAN,2001,wage_salaried_workers,61.800557148048
+Panama,PAN,2002,employment_agriculture,19.1902260113355
+Panama,PAN,2002,lfp_female,46.414
+Panama,PAN,2002,lfp_total,63.642
+Panama,PAN,2002,unemployment_total,14.108
+Panama,PAN,2002,vulnerable_employment,35.3216508149564
+Panama,PAN,2002,wage_salaried_workers,61.3202850406949
+Panama,PAN,2003,employment_agriculture,19.3296031380668
+Panama,PAN,2003,lfp_female,46.927
+Panama,PAN,2003,lfp_total,63.798
+Panama,PAN,2003,unemployment_total,13.619
+Panama,PAN,2003,vulnerable_employment,35.7060459548453
+Panama,PAN,2003,wage_salaried_workers,60.8789091278321
+Panama,PAN,2004,employment_agriculture,17.77574204085
+Panama,PAN,2004,lfp_female,47.255
+Panama,PAN,2004,lfp_total,64.389
+Panama,PAN,2004,unemployment_total,12.441
+Panama,PAN,2004,vulnerable_employment,35.3777012615837
+Panama,PAN,2004,wage_salaried_workers,61.190198589986
+Panama,PAN,2005,employment_agriculture,17.413078042403
+Panama,PAN,2005,lfp_female,47.954
+Panama,PAN,2005,lfp_total,64.54
+Panama,PAN,2005,unemployment_total,10.327
+Panama,PAN,2005,vulnerable_employment,35.0705652607641
+Panama,PAN,2005,wage_salaried_workers,61.4806692278951
+Panama,PAN,2006,employment_agriculture,17.7097032015237
+Panama,PAN,2006,lfp_female,46.8
+Panama,PAN,2006,lfp_total,63.712
+Panama,PAN,2006,unemployment_total,9.111
+Panama,PAN,2006,vulnerable_employment,34.733102439688
+Panama,PAN,2006,wage_salaried_workers,61.8055476827499
+Panama,PAN,2007,employment_agriculture,16.4303531258102
+Panama,PAN,2007,lfp_female,47.576
+Panama,PAN,2007,lfp_total,64.085
+Panama,PAN,2007,unemployment_total,6.783
+Panama,PAN,2007,vulnerable_employment,32.3873455972921
+Panama,PAN,2007,wage_salaried_workers,64.1543638515588
+Panama,PAN,2008,employment_agriculture,19.8106013374722
+Panama,PAN,2008,lfp_female,48.586
+Panama,PAN,2008,lfp_total,65.656
+Panama,PAN,2008,vulnerable_employment,27.2710448427256
+Panama,PAN,2008,wage_salaried_workers,69.3571208253214
+Panama,PAN,2009,employment_agriculture,19.9525114398212
+Panama,PAN,2009,lfp_female,47.013
+Panama,PAN,2009,lfp_total,63.521
+Panama,PAN,2009,unemployment_total,5.105
+Panama,PAN,2009,unemployment_youth,15.226
+Panama,PAN,2009,vulnerable_employment,32.9903160583164
+Panama,PAN,2009,wage_salaried_workers,63.5022480578908
+Panama,PAN,2010,employment_agriculture,19.2978700358711
+Panama,PAN,2010,lfp_female,48.359
+Panama,PAN,2010,lfp_total,64.878
+Panama,PAN,2010,unemployment_total,5.832
+Panama,PAN,2010,unemployment_youth,13.518
+Panama,PAN,2010,vulnerable_employment,32.6841498302018
+Panama,PAN,2010,wage_salaried_workers,63.7905460940039
+Panama,PAN,2011,employment_agriculture,18.3698709192905
+Panama,PAN,2011,lfp_female,46.159
+Panama,PAN,2011,lfp_total,63.006
+Panama,PAN,2011,unemployment_total,3.922
+Panama,PAN,2011,unemployment_youth,11.145
+Panama,PAN,2011,vulnerable_employment,30.7539452528439
+Panama,PAN,2011,wage_salaried_workers,65.8842104202053
+Panama,PAN,2012,employment_agriculture,18.5421192833176
+Panama,PAN,2012,lfp_female,48.671
+Panama,PAN,2012,lfp_total,64.957
+Panama,PAN,2012,unemployment_total,3.714
+Panama,PAN,2012,unemployment_youth,9.63
+Panama,PAN,2012,vulnerable_employment,30.9959845822266
+Panama,PAN,2012,wage_salaried_workers,65.8973877426913
+Panama,PAN,2013,employment_agriculture,18.1736964346788
+Panama,PAN,2013,lfp_female,50.208
+Panama,PAN,2013,lfp_total,65.744
+Panama,PAN,2013,unemployment_total,3.732
+Panama,PAN,2013,unemployment_youth,9.911
+Panama,PAN,2013,vulnerable_employment,31.6396947586313
+Panama,PAN,2013,wage_salaried_workers,65.6146094134353
+Panama,PAN,2014,employment_agriculture,17.4797923944005
+Panama,PAN,2014,lfp_female,50.661
+Panama,PAN,2014,lfp_total,65.698
+Panama,PAN,2014,unemployment_total,4.444
+Panama,PAN,2014,unemployment_youth,11.583
+Panama,PAN,2014,vulnerable_employment,31.6596830791414
+Panama,PAN,2014,wage_salaried_workers,65.2159824876909
+Panama,PAN,2015,employment_agriculture,16.3560651652417
+Panama,PAN,2015,lfp_female,51.485
+Panama,PAN,2015,lfp_total,65.651
+Panama,PAN,2015,unemployment_total,4.402
+Panama,PAN,2015,unemployment_youth,11.693
+Panama,PAN,2015,vulnerable_employment,32.4542826530367
+Panama,PAN,2015,wage_salaried_workers,64.1645830068174
+Panama,PAN,2016,employment_agriculture,17.093671673745
+Panama,PAN,2016,lfp_female,52.16
+Panama,PAN,2016,lfp_total,66.186
+Panama,PAN,2016,unemployment_total,4.843
+Panama,PAN,2016,unemployment_youth,12.31
+Panama,PAN,2016,vulnerable_employment,34.0134481828309
+Panama,PAN,2016,wage_salaried_workers,62.079050772819
+Panama,PAN,2017,employment_agriculture,16.1624013812683
+Panama,PAN,2017,lfp_female,52.246
+Panama,PAN,2017,lfp_total,65.872
+Panama,PAN,2017,unemployment_total,5.461
+Panama,PAN,2017,unemployment_youth,14.842
+Panama,PAN,2017,vulnerable_employment,34.2482889027159
+Panama,PAN,2017,wage_salaried_workers,62.8091894206915
+Panama,PAN,2018,employment_agriculture,15.8577402635409
+Panama,PAN,2018,lfp_female,54.501
+Panama,PAN,2018,lfp_total,67.571
+Panama,PAN,2018,unemployment_total,5.313
+Panama,PAN,2018,unemployment_youth,14.109
+Panama,PAN,2018,vulnerable_employment,36.0547926919118
+Panama,PAN,2018,wage_salaried_workers,60.4927850983594
+Panama,PAN,2019,employment_agriculture,16.0576090584447
+Panama,PAN,2019,lfp_female,56.345
+Panama,PAN,2019,lfp_total,68.51
+Panama,PAN,2019,unemployment_total,6.409
+Panama,PAN,2019,unemployment_youth,17.072
+Panama,PAN,2019,vulnerable_employment,38.0828098845862
+Panama,PAN,2019,wage_salaried_workers,58.701010592779
+Panama,PAN,2020,employment_agriculture,16.1702605294577
+Panama,PAN,2020,lfp_female,55.932
+Panama,PAN,2020,lfp_total,66.4
+Panama,PAN,2020,unemployment_total,18.548
+Panama,PAN,2020,unemployment_youth,40.114
+Panama,PAN,2020,vulnerable_employment,38.2001163766001
+Panama,PAN,2020,wage_salaried_workers,58.7575066816028
+Paraguay,PRY,1990,lfp_female,51.305
+Paraguay,PRY,1990,lfp_total,69.119
+Paraguay,PRY,1990,unemployment_total,5.795
+Paraguay,PRY,1991,employment_agriculture,28.4746768111489
+Paraguay,PRY,1991,lfp_female,51.201
+Paraguay,PRY,1991,lfp_total,69.199
+Paraguay,PRY,1991,unemployment_total,5.1
+Paraguay,PRY,1991,vulnerable_employment,53.647432743478
+Paraguay,PRY,1991,wage_salaried_workers,42.8476184910585
+Paraguay,PRY,1992,employment_agriculture,28.7263891099169
+Paraguay,PRY,1992,lfp_female,50.964
+Paraguay,PRY,1992,lfp_total,69.105
+Paraguay,PRY,1992,unemployment_total,4.976
+Paraguay,PRY,1992,vulnerable_employment,53.6046468924825
+Paraguay,PRY,1992,wage_salaried_workers,42.8852109831189
+Paraguay,PRY,1993,employment_agriculture,28.6012306411819
+Paraguay,PRY,1993,lfp_female,51.198
+Paraguay,PRY,1993,lfp_total,69.339
+Paraguay,PRY,1993,unemployment_total,5.062
+Paraguay,PRY,1993,unemployment_youth,11.688
+Paraguay,PRY,1993,vulnerable_employment,53.5059599892988
+Paraguay,PRY,1993,wage_salaried_workers,42.9802324544455
+Paraguay,PRY,1994,employment_agriculture,28.4127247642873
+Paraguay,PRY,1994,lfp_female,51.534
+Paraguay,PRY,1994,lfp_total,69.617
+Paraguay,PRY,1994,unemployment_total,4.405
+Paraguay,PRY,1994,unemployment_youth,8.22
+Paraguay,PRY,1994,vulnerable_employment,53.407028732046
+Paraguay,PRY,1994,wage_salaried_workers,43.0719073979723
+Paraguay,PRY,1995,employment_agriculture,28.055119214279
+Paraguay,PRY,1995,lfp_female,52.094
+Paraguay,PRY,1995,lfp_total,70.044
+Paraguay,PRY,1995,unemployment_total,3.4
+Paraguay,PRY,1995,vulnerable_employment,53.2126402408166
+Paraguay,PRY,1995,wage_salaried_workers,43.2526120228636
+Paraguay,PRY,1996,employment_agriculture,28.3451783934443
+Paraguay,PRY,1996,lfp_female,52.069
+Paraguay,PRY,1996,lfp_total,69.966
+Paraguay,PRY,1996,unemployment_total,8.153
+Paraguay,PRY,1996,vulnerable_employment,53.1007934452476
+Paraguay,PRY,1996,wage_salaried_workers,43.342605330221
+Paraguay,PRY,1997,employment_agriculture,28.2691311152804
+Paraguay,PRY,1997,lfp_female,52.407
+Paraguay,PRY,1997,lfp_total,70.158
+Paraguay,PRY,1997,unemployment_total,5.356
+Paraguay,PRY,1997,vulnerable_employment,53.0031645552938
+Paraguay,PRY,1997,wage_salaried_workers,43.4104975937677
+Paraguay,PRY,1998,employment_agriculture,28.8299317582685
+Paraguay,PRY,1998,lfp_female,52.264
+Paraguay,PRY,1998,lfp_total,69.945
+Paraguay,PRY,1998,unemployment_total,4.417
+Paraguay,PRY,1998,unemployment_youth,9.61
+Paraguay,PRY,1998,vulnerable_employment,52.9199190885097
+Paraguay,PRY,1998,wage_salaried_workers,43.4524405942936
+Paraguay,PRY,1999,employment_agriculture,29.6112465599315
+Paraguay,PRY,1999,lfp_female,51.985
+Paraguay,PRY,1999,lfp_total,69.593
+Paraguay,PRY,1999,unemployment_total,5.343
+Paraguay,PRY,1999,unemployment_youth,10.451
+Paraguay,PRY,1999,vulnerable_employment,52.7543368561172
+Paraguay,PRY,1999,wage_salaried_workers,43.5639184404722
+Paraguay,PRY,2000,employment_agriculture,32.4691671548796
+Paraguay,PRY,2000,lfp_female,51.653
+Paraguay,PRY,2000,lfp_total,69.156
+Paraguay,PRY,2000,unemployment_total,7.607
+Paraguay,PRY,2000,vulnerable_employment,52.7977253709246
+Paraguay,PRY,2000,wage_salaried_workers,43.4545074184931
+Paraguay,PRY,2001,employment_agriculture,33.1602318164659
+Paraguay,PRY,2001,lfp_female,51.598
+Paraguay,PRY,2001,lfp_total,68.897
+Paraguay,PRY,2001,unemployment_total,6.206
+Paraguay,PRY,2001,unemployment_youth,11.43
+Paraguay,PRY,2001,vulnerable_employment,52.788742004595
+Paraguay,PRY,2001,wage_salaried_workers,43.4024430962686
+Paraguay,PRY,2002,employment_agriculture,33.8280868041992
+Paraguay,PRY,2002,lfp_female,51.724
+Paraguay,PRY,2002,lfp_total,68.749
+Paraguay,PRY,2002,unemployment_total,9.393
+Paraguay,PRY,2002,unemployment_youth,16.7
+Paraguay,PRY,2002,vulnerable_employment,52.7184907292074
+Paraguay,PRY,2002,wage_salaried_workers,43.4051460453872
+Paraguay,PRY,2003,employment_agriculture,31.3263018258512
+Paraguay,PRY,2003,lfp_female,51.514
+Paraguay,PRY,2003,lfp_total,67.598
+Paraguay,PRY,2003,unemployment_total,6.814
+Paraguay,PRY,2003,unemployment_youth,13.515
+Paraguay,PRY,2003,vulnerable_employment,50.4159941692873
+Paraguay,PRY,2003,wage_salaried_workers,45.1794706841822
+Paraguay,PRY,2004,employment_agriculture,32.7500726646375
+Paraguay,PRY,2004,lfp_female,56.882
+Paraguay,PRY,2004,lfp_total,71.373
+Paraguay,PRY,2004,unemployment_total,6.513
+Paraguay,PRY,2004,unemployment_youth,11.988
+Paraguay,PRY,2004,vulnerable_employment,51.7453760959427
+Paraguay,PRY,2004,wage_salaried_workers,43.8836980009443
+Paraguay,PRY,2005,employment_agriculture,32.0162699835144
+Paraguay,PRY,2005,lfp_female,55.653
+Paraguay,PRY,2005,lfp_total,70.279
+Paraguay,PRY,2005,unemployment_total,4.825
+Paraguay,PRY,2005,unemployment_youth,10.582
+Paraguay,PRY,2005,vulnerable_employment,48.0515886289771
+Paraguay,PRY,2005,wage_salaried_workers,47.0712233114695
+Paraguay,PRY,2006,employment_agriculture,30.3091538633538
+Paraguay,PRY,2006,lfp_female,50.993
+Paraguay,PRY,2006,lfp_total,67.047
+Paraguay,PRY,2006,unemployment_total,5.277
+Paraguay,PRY,2006,unemployment_youth,11.237
+Paraguay,PRY,2006,vulnerable_employment,47.9147693419074
+Paraguay,PRY,2006,wage_salaried_workers,47.3677664792165
+Paraguay,PRY,2007,employment_agriculture,28.66880372283
+Paraguay,PRY,2007,lfp_female,54.017
+Paraguay,PRY,2007,lfp_total,68.816
+Paraguay,PRY,2007,unemployment_total,4.713
+Paraguay,PRY,2007,unemployment_youth,10.566
+Paraguay,PRY,2007,vulnerable_employment,45.556373923451
+Paraguay,PRY,2007,wage_salaried_workers,49.0051389783979
+Paraguay,PRY,2008,employment_agriculture,25.2962672358896
+Paraguay,PRY,2008,lfp_female,53.755
+Paraguay,PRY,2008,lfp_total,69.302
+Paraguay,PRY,2008,unemployment_total,4.415
+Paraguay,PRY,2008,unemployment_youth,9.804
+Paraguay,PRY,2008,vulnerable_employment,42.7392799589328
+Paraguay,PRY,2008,wage_salaried_workers,51.9257167270979
+Paraguay,PRY,2009,employment_agriculture,27.9571840270083
+Paraguay,PRY,2009,lfp_female,55.126
+Paraguay,PRY,2009,lfp_total,69.623
+Paraguay,PRY,2009,unemployment_total,5.46
+Paraguay,PRY,2009,unemployment_youth,12.024
+Paraguay,PRY,2009,vulnerable_employment,44.904289614289
+Paraguay,PRY,2009,wage_salaried_workers,49.290728412062
+Paraguay,PRY,2010,employment_agriculture,25.6207368184605
+Paraguay,PRY,2010,lfp_female,53.036
+Paraguay,PRY,2010,lfp_total,67.738
+Paraguay,PRY,2010,unemployment_total,4.569
+Paraguay,PRY,2010,unemployment_youth,11.028
+Paraguay,PRY,2010,vulnerable_employment,42.0789657330733
+Paraguay,PRY,2010,wage_salaried_workers,52.6626074263793
+Paraguay,PRY,2011,employment_agriculture,25.5169931218549
+Paraguay,PRY,2011,lfp_female,54.453
+Paraguay,PRY,2011,lfp_total,67.916
+Paraguay,PRY,2011,unemployment_total,4.67
+Paraguay,PRY,2011,unemployment_youth,11.763
+Paraguay,PRY,2011,vulnerable_employment,41.4641621582157
+Paraguay,PRY,2011,wage_salaried_workers,53.3944272851961
+Paraguay,PRY,2012,employment_agriculture,26.1407384283935
+Paraguay,PRY,2012,lfp_female,59.861
+Paraguay,PRY,2012,lfp_total,71.277
+Paraguay,PRY,2012,unemployment_total,4.085
+Paraguay,PRY,2012,unemployment_youth,10.098
+Paraguay,PRY,2012,vulnerable_employment,42.1117817855873
+Paraguay,PRY,2012,wage_salaried_workers,52.2090599291674
+Paraguay,PRY,2013,employment_agriculture,22.8232971944413
+Paraguay,PRY,2013,lfp_female,57.676
+Paraguay,PRY,2013,lfp_total,69.867
+Paraguay,PRY,2013,unemployment_total,4.385
+Paraguay,PRY,2013,unemployment_youth,9.662
+Paraguay,PRY,2013,vulnerable_employment,38.2344501560093
+Paraguay,PRY,2013,wage_salaried_workers,55.4219931799375
+Paraguay,PRY,2014,employment_agriculture,22.083577472912
+Paraguay,PRY,2014,lfp_female,54.388
+Paraguay,PRY,2014,lfp_total,67.955
+Paraguay,PRY,2014,unemployment_total,5.034
+Paraguay,PRY,2014,unemployment_youth,11.215
+Paraguay,PRY,2014,vulnerable_employment,37.2446361233513
+Paraguay,PRY,2014,wage_salaried_workers,56.298176621745
+Paraguay,PRY,2015,employment_agriculture,19.7020453457583
+Paraguay,PRY,2015,lfp_female,54.827
+Paraguay,PRY,2015,lfp_total,67.926
+Paraguay,PRY,2015,unemployment_total,4.556
+Paraguay,PRY,2015,unemployment_youth,11.05
+Paraguay,PRY,2015,vulnerable_employment,38.7850907937032
+Paraguay,PRY,2015,wage_salaried_workers,56.2314652305563
+Paraguay,PRY,2016,employment_agriculture,21.3241060050382
+Paraguay,PRY,2016,lfp_female,56.466
+Paraguay,PRY,2016,lfp_total,69.966
+Paraguay,PRY,2016,unemployment_total,5.255
+Paraguay,PRY,2016,unemployment_youth,11.509
+Paraguay,PRY,2016,vulnerable_employment,39.1281703163587
+Paraguay,PRY,2016,wage_salaried_workers,55.765863888187
+Paraguay,PRY,2017,employment_agriculture,20.55290490832
+Paraguay,PRY,2017,lfp_female,57.843
+Paraguay,PRY,2017,lfp_total,71.039
+Paraguay,PRY,2017,unemployment_total,5.196
+Paraguay,PRY,2017,unemployment_youth,12.501
+Paraguay,PRY,2017,vulnerable_employment,36.7942385474886
+Paraguay,PRY,2017,wage_salaried_workers,57.6409605828987
+Paraguay,PRY,2018,employment_agriculture,20.0768931677864
+Paraguay,PRY,2018,lfp_female,59.414
+Paraguay,PRY,2018,lfp_total,71.868
+Paraguay,PRY,2018,unemployment_total,5.419
+Paraguay,PRY,2018,unemployment_youth,13.319
+Paraguay,PRY,2018,vulnerable_employment,37.6361397115738
+Paraguay,PRY,2018,wage_salaried_workers,56.9882460907852
+Paraguay,PRY,2019,employment_agriculture,18.7222459631732
+Paraguay,PRY,2019,lfp_female,60.256
+Paraguay,PRY,2019,lfp_total,72.392
+Paraguay,PRY,2019,unemployment_total,5.768
+Paraguay,PRY,2019,unemployment_youth,14.088
+Paraguay,PRY,2019,vulnerable_employment,36.8985214007282
+Paraguay,PRY,2019,wage_salaried_workers,57.0745483342039
+Paraguay,PRY,2020,employment_agriculture,21.2745183356803
+Paraguay,PRY,2020,lfp_female,57.105
+Paraguay,PRY,2020,lfp_total,70.117
+Paraguay,PRY,2020,unemployment_total,6.987
+Paraguay,PRY,2020,unemployment_youth,15.97
+Paraguay,PRY,2020,vulnerable_employment,40.7229513773516
+Paraguay,PRY,2020,wage_salaried_workers,54.4787661587633
+Peru,PER,1990,lfp_female,43.739
+Peru,PER,1990,lfp_total,59.115
+Peru,PER,1990,unemployment_total,8.6
+Peru,PER,1991,employment_agriculture,33.1542712818651
+Peru,PER,1991,lfp_female,43.703
+Peru,PER,1991,lfp_total,59.122
+Peru,PER,1991,unemployment_total,5.798
+Peru,PER,1991,vulnerable_employment,58.5965109133307
+Peru,PER,1991,wage_salaried_workers,36.7594989379392
+Peru,PER,1992,employment_agriculture,33.5741721018989
+Peru,PER,1992,lfp_female,43.393
+Peru,PER,1992,lfp_total,58.9
+Peru,PER,1992,unemployment_total,9.49
+Peru,PER,1992,vulnerable_employment,58.9357735593413
+Peru,PER,1992,wage_salaried_workers,36.4193915727114
+Peru,PER,1993,employment_agriculture,33.2159700431366
+Peru,PER,1993,lfp_female,44.734
+Peru,PER,1993,lfp_total,59.844
+Peru,PER,1993,unemployment_total,9.87
+Peru,PER,1993,vulnerable_employment,59.074956925951
+Peru,PER,1993,wage_salaried_workers,36.2851486852132
+Peru,PER,1994,employment_agriculture,32.0160249455466
+Peru,PER,1994,lfp_female,46.074
+Peru,PER,1994,lfp_total,60.78
+Peru,PER,1994,unemployment_total,8.929
+Peru,PER,1994,vulnerable_employment,59.0370311288759
+Peru,PER,1994,wage_salaried_workers,36.3248739945951
+Peru,PER,1995,employment_agriculture,31.390513530026
+Peru,PER,1995,lfp_female,49.1
+Peru,PER,1995,lfp_total,62.92
+Peru,PER,1995,unemployment_total,7.072
+Peru,PER,1995,vulnerable_employment,58.8220648296993
+Peru,PER,1995,wage_salaried_workers,36.5525494908566
+Peru,PER,1996,employment_agriculture,31.3467100540128
+Peru,PER,1996,lfp_female,51.655
+Peru,PER,1996,lfp_total,64.317
+Peru,PER,1996,unemployment_total,7.07
+Peru,PER,1996,unemployment_youth,13.305
+Peru,PER,1996,vulnerable_employment,58.5670269955266
+Peru,PER,1996,wage_salaried_workers,36.8179082879398
+Peru,PER,1997,employment_agriculture,30.8604750467465
+Peru,PER,1997,lfp_female,54.186
+Peru,PER,1997,lfp_total,65.69
+Peru,PER,1997,unemployment_total,4.828
+Peru,PER,1997,unemployment_youth,7.708
+Peru,PER,1997,vulnerable_employment,58.1021728907656
+Peru,PER,1997,wage_salaried_workers,37.2966645405621
+Peru,PER,1998,employment_agriculture,31.1853420770965
+Peru,PER,1998,lfp_female,54.985
+Peru,PER,1998,lfp_total,66.85
+Peru,PER,1998,unemployment_total,4.971
+Peru,PER,1998,unemployment_youth,8.662
+Peru,PER,1998,vulnerable_employment,60.0765488143544
+Peru,PER,1998,wage_salaried_workers,35.2451096013809
+Peru,PER,1999,employment_agriculture,31.2786102328997
+Peru,PER,1999,lfp_female,57.65
+Peru,PER,1999,lfp_total,68.16
+Peru,PER,1999,unemployment_total,4.367
+Peru,PER,1999,unemployment_youth,8.294
+Peru,PER,1999,vulnerable_employment,58.9305254146712
+Peru,PER,1999,wage_salaried_workers,36.3496832560049
+Peru,PER,2000,employment_agriculture,31.2065957348809
+Peru,PER,2000,lfp_female,53.528
+Peru,PER,2000,lfp_total,65.78
+Peru,PER,2000,unemployment_total,4.069
+Peru,PER,2000,unemployment_youth,6.328
+Peru,PER,2000,vulnerable_employment,59.7778858847694
+Peru,PER,2000,wage_salaried_workers,35.5318008814149
+Peru,PER,2001,employment_agriculture,31.3644515647689
+Peru,PER,2001,lfp_female,58.578
+Peru,PER,2001,lfp_total,68.79
+Peru,PER,2001,unemployment_total,4.848
+Peru,PER,2001,unemployment_youth,7.293
+Peru,PER,2001,vulnerable_employment,57.0522115460457
+Peru,PER,2001,wage_salaried_workers,38.8530933111621
+Peru,PER,2002,employment_agriculture,30.8408810163067
+Peru,PER,2002,lfp_female,60.045
+Peru,PER,2002,lfp_total,69.906
+Peru,PER,2002,unemployment_total,4.84
+Peru,PER,2002,unemployment_youth,5.872
+Peru,PER,2002,vulnerable_employment,57.3732762606471
+Peru,PER,2002,wage_salaried_workers,38.4539111052237
+Peru,PER,2003,employment_agriculture,30.446501864857
+Peru,PER,2003,lfp_female,61.491
+Peru,PER,2003,lfp_total,70.999
+Peru,PER,2003,unemployment_total,4.151
+Peru,PER,2003,unemployment_youth,6.322
+Peru,PER,2003,vulnerable_employment,57.6414554267057
+Peru,PER,2003,wage_salaried_workers,38.1049243573885
+Peru,PER,2004,employment_agriculture,29.9512162047055
+Peru,PER,2004,lfp_female,62.915
+Peru,PER,2004,lfp_total,72.069
+Peru,PER,2004,unemployment_total,4.707
+Peru,PER,2004,unemployment_youth,7.67
+Peru,PER,2004,vulnerable_employment,57.9215993478505
+Peru,PER,2004,wage_salaried_workers,37.7434613996348
+Peru,PER,2005,employment_agriculture,29.2205717972344
+Peru,PER,2005,lfp_female,64.315
+Peru,PER,2005,lfp_total,73.114
+Peru,PER,2005,unemployment_total,4.866
+Peru,PER,2005,unemployment_youth,8.42
+Peru,PER,2005,vulnerable_employment,56.9553006909315
+Peru,PER,2005,wage_salaried_workers,38.6100993215549
+Peru,PER,2006,employment_agriculture,28.296974360835
+Peru,PER,2006,lfp_female,67.54
+Peru,PER,2006,lfp_total,76.14
+Peru,PER,2006,unemployment_total,4.172
+Peru,PER,2006,unemployment_youth,7.145
+Peru,PER,2006,vulnerable_employment,55.5520413210228
+Peru,PER,2006,wage_salaried_workers,40.0682247460645
+Peru,PER,2007,employment_agriculture,27.1892250748006
+Peru,PER,2007,lfp_female,70.087
+Peru,PER,2007,lfp_total,78.228
+Peru,PER,2007,unemployment_total,4.078
+Peru,PER,2007,unemployment_youth,7.526
+Peru,PER,2007,vulnerable_employment,54.1375491900549
+Peru,PER,2007,wage_salaried_workers,41.1159405957669
+Peru,PER,2008,employment_agriculture,26.4836663452744
+Peru,PER,2008,lfp_female,70.266
+Peru,PER,2008,lfp_total,78.223
+Peru,PER,2008,unemployment_total,4.025
+Peru,PER,2008,unemployment_youth,7.375
+Peru,PER,2008,vulnerable_employment,53.6930190397192
+Peru,PER,2008,wage_salaried_workers,41.8011861692797
+Peru,PER,2009,employment_agriculture,25.822894185937
+Peru,PER,2009,lfp_female,70.561
+Peru,PER,2009,lfp_total,78.577
+Peru,PER,2009,unemployment_total,3.964
+Peru,PER,2009,unemployment_youth,7.049
+Peru,PER,2009,vulnerable_employment,53.3004061698151
+Peru,PER,2009,wage_salaried_workers,42.1862784205529
+Peru,PER,2010,employment_agriculture,24.9035127549243
+Peru,PER,2010,lfp_female,72.014
+Peru,PER,2010,lfp_total,79.241
+Peru,PER,2010,unemployment_total,3.595
+Peru,PER,2010,unemployment_youth,6.747
+Peru,PER,2010,vulnerable_employment,53.2760827851505
+Peru,PER,2010,wage_salaried_workers,42.0006610776711
+Peru,PER,2011,employment_agriculture,25.1527407557337
+Peru,PER,2011,lfp_female,71.205
+Peru,PER,2011,lfp_total,78.652
+Peru,PER,2011,unemployment_total,3.477
+Peru,PER,2011,unemployment_youth,6.89
+Peru,PER,2011,vulnerable_employment,53.320510988175
+Peru,PER,2011,wage_salaried_workers,42.437906370247
+Peru,PER,2012,employment_agriculture,24.2714991370663
+Peru,PER,2012,lfp_female,70.91
+Peru,PER,2012,lfp_total,78.459
+Peru,PER,2012,unemployment_total,3.238
+Peru,PER,2012,unemployment_youth,6.703
+Peru,PER,2012,vulnerable_employment,51.8022036170935
+Peru,PER,2012,wage_salaried_workers,43.8816675059723
+Peru,PER,2013,employment_agriculture,24.1472677156318
+Peru,PER,2013,lfp_female,70.2
+Peru,PER,2013,lfp_total,77.863
+Peru,PER,2013,unemployment_total,3.575
+Peru,PER,2013,unemployment_youth,6.878
+Peru,PER,2013,vulnerable_employment,51.375430231108
+Peru,PER,2013,wage_salaried_workers,44.7980996590495
+Peru,PER,2014,employment_agriculture,24.4819804021114
+Peru,PER,2014,lfp_female,69.302
+Peru,PER,2014,lfp_total,77.065
+Peru,PER,2014,unemployment_total,3.208
+Peru,PER,2014,unemployment_youth,7.353
+Peru,PER,2014,vulnerable_employment,51.9023329766588
+Peru,PER,2014,wage_salaried_workers,44.6850488913808
+Peru,PER,2015,employment_agriculture,25.0777987453624
+Peru,PER,2015,lfp_female,67.657
+Peru,PER,2015,lfp_total,75.903
+Peru,PER,2015,unemployment_total,3.272
+Peru,PER,2015,unemployment_youth,6.728
+Peru,PER,2015,vulnerable_employment,51.4989695717702
+Peru,PER,2015,wage_salaried_workers,45.3460780559254
+Peru,PER,2016,employment_agriculture,25.1193667934659
+Peru,PER,2016,lfp_female,67.721
+Peru,PER,2016,lfp_total,75.377
+Peru,PER,2016,unemployment_total,3.741
+Peru,PER,2016,unemployment_youth,8.066
+Peru,PER,2016,vulnerable_employment,52.0266397920302
+Peru,PER,2016,wage_salaried_workers,44.683623338961
+Peru,PER,2017,employment_agriculture,24.3067724746293
+Peru,PER,2017,lfp_female,69.388
+Peru,PER,2017,lfp_total,76.996
+Peru,PER,2017,unemployment_total,3.691
+Peru,PER,2017,unemployment_youth,8.173
+Peru,PER,2017,vulnerable_employment,52.552111160275
+Peru,PER,2017,wage_salaried_workers,44.4787983604355
+Peru,PER,2018,employment_agriculture,24.2432878754832
+Peru,PER,2018,lfp_female,69.85
+Peru,PER,2018,lfp_total,77.179
+Peru,PER,2018,unemployment_total,3.492
+Peru,PER,2018,unemployment_youth,8.205
+Peru,PER,2018,vulnerable_employment,52.9335908481099
+Peru,PER,2018,wage_salaried_workers,44.0513034655984
+Peru,PER,2019,employment_agriculture,23.7015105661506
+Peru,PER,2019,lfp_female,70.044
+Peru,PER,2019,lfp_total,77.362
+Peru,PER,2019,unemployment_total,3.379
+Peru,PER,2019,unemployment_youth,7.335
+Peru,PER,2019,vulnerable_employment,52.6369706122722
+Peru,PER,2019,wage_salaried_workers,44.3971632626386
+Peru,PER,2020,employment_agriculture,31.5878381724225
+Peru,PER,2020,lfp_female,59.864
+Peru,PER,2020,lfp_total,68.924
+Peru,PER,2020,unemployment_total,7.179
+Peru,PER,2020,unemployment_youth,12.583
+Peru,PER,2020,vulnerable_employment,53.1628698946316
+Peru,PER,2020,wage_salaried_workers,44.0839445783504
+Uruguay,URY,1990,lfp_female,42.569
+Uruguay,URY,1990,lfp_total,57.199
+Uruguay,URY,1990,unemployment_total,8.511
+Uruguay,URY,1990,unemployment_youth,23.427
+Uruguay,URY,1991,employment_agriculture,12.8117745798448
+Uruguay,URY,1991,lfp_female,43.438
+Uruguay,URY,1991,lfp_total,57.52
+Uruguay,URY,1991,unemployment_total,8.957
+Uruguay,URY,1991,unemployment_youth,24.351
+Uruguay,URY,1991,vulnerable_employment,23.6060674295306
+Uruguay,URY,1991,wage_salaried_workers,72.1401813678328
+Uruguay,URY,1992,employment_agriculture,12.2452288289544
+Uruguay,URY,1992,lfp_female,44.441
+Uruguay,URY,1992,lfp_total,57.6
+Uruguay,URY,1992,unemployment_total,8.957
+Uruguay,URY,1992,unemployment_youth,23.879
+Uruguay,URY,1992,vulnerable_employment,23.3921337995002
+Uruguay,URY,1992,wage_salaried_workers,72.3441095908178
+Uruguay,URY,1993,employment_agriculture,10.8727081713834
+Uruguay,URY,1993,lfp_female,43.425
+Uruguay,URY,1993,lfp_total,56.59
+Uruguay,URY,1993,unemployment_total,8.35
+Uruguay,URY,1993,unemployment_youth,22.873
+Uruguay,URY,1993,vulnerable_employment,23.2523231344181
+Uruguay,URY,1993,wage_salaried_workers,72.4774842169972
+Uruguay,URY,1994,employment_agriculture,11.7295487117651
+Uruguay,URY,1994,lfp_female,45.002
+Uruguay,URY,1994,lfp_total,58.11
+Uruguay,URY,1994,unemployment_total,9.185
+Uruguay,URY,1994,unemployment_youth,24.11
+Uruguay,URY,1994,vulnerable_employment,23.0440386902239
+Uruguay,URY,1994,wage_salaried_workers,72.674415380386
+Uruguay,URY,1995,employment_agriculture,12.8718960152408
+Uruguay,URY,1995,lfp_female,46.26
+Uruguay,URY,1995,lfp_total,59.19
+Uruguay,URY,1995,unemployment_total,10.235
+Uruguay,URY,1995,unemployment_youth,24.635
+Uruguay,URY,1995,vulnerable_employment,22.8865397749205
+Uruguay,URY,1995,wage_salaried_workers,72.8323875579616
+Uruguay,URY,1996,employment_agriculture,12.382844875398
+Uruguay,URY,1996,lfp_female,47.069
+Uruguay,URY,1996,lfp_total,60.31
+Uruguay,URY,1996,unemployment_total,11.927
+Uruguay,URY,1996,vulnerable_employment,22.7262246761097
+Uruguay,URY,1996,wage_salaried_workers,72.9862405045148
+Uruguay,URY,1997,employment_agriculture,11.8406162186167
+Uruguay,URY,1997,lfp_female,48.165
+Uruguay,URY,1997,lfp_total,60.66
+Uruguay,URY,1997,unemployment_total,11.444
+Uruguay,URY,1997,vulnerable_employment,22.5431268806995
+Uruguay,URY,1997,wage_salaried_workers,73.1421177155196
+Uruguay,URY,1998,employment_agriculture,11.4567399723661
+Uruguay,URY,1998,lfp_female,49.256
+Uruguay,URY,1998,lfp_total,61.008
+Uruguay,URY,1998,unemployment_total,9.362
+Uruguay,URY,1998,unemployment_youth,23.036
+Uruguay,URY,1998,vulnerable_employment,22.3833622788773
+Uruguay,URY,1998,wage_salaried_workers,73.2674094872349
+Uruguay,URY,1999,employment_agriculture,11.2409674257448
+Uruguay,URY,1999,lfp_female,48.431
+Uruguay,URY,1999,lfp_total,59.794
+Uruguay,URY,1999,unemployment_total,10.466
+Uruguay,URY,1999,unemployment_youth,24.529
+Uruguay,URY,1999,vulnerable_employment,23.2104498921411
+Uruguay,URY,1999,wage_salaried_workers,72.9783575506185
+Uruguay,URY,2000,employment_agriculture,10.9219910583793
+Uruguay,URY,2000,lfp_female,48.986
+Uruguay,URY,2000,lfp_total,60.164
+Uruguay,URY,2000,unemployment_total,12.627
+Uruguay,URY,2000,unemployment_youth,29.072
+Uruguay,URY,2000,vulnerable_employment,23.0614809578592
+Uruguay,URY,2000,wage_salaried_workers,73.3441599943326
+Uruguay,URY,2001,employment_agriculture,11.1931748087836
+Uruguay,URY,2001,lfp_female,51.226
+Uruguay,URY,2001,lfp_total,61.555
+Uruguay,URY,2001,unemployment_total,15.052
+Uruguay,URY,2001,unemployment_youth,34.275
+Uruguay,URY,2001,vulnerable_employment,24.6314458425858
+Uruguay,URY,2001,wage_salaried_workers,71.5429157414261
+Uruguay,URY,2002,employment_agriculture,11.2632631699117
+Uruguay,URY,2002,lfp_female,49.597
+Uruguay,URY,2002,lfp_total,59.971
+Uruguay,URY,2002,unemployment_total,16.648
+Uruguay,URY,2002,unemployment_youth,37.955
+Uruguay,URY,2002,vulnerable_employment,25.9841557476818
+Uruguay,URY,2002,wage_salaried_workers,70.4257238366437
+Uruguay,URY,2003,employment_agriculture,11.9762894714582
+Uruguay,URY,2003,lfp_female,49.312
+Uruguay,URY,2003,lfp_total,59.113
+Uruguay,URY,2003,unemployment_total,16.661
+Uruguay,URY,2003,unemployment_youth,38.184
+Uruguay,URY,2003,vulnerable_employment,26.1216791270569
+Uruguay,URY,2003,wage_salaried_workers,70.5713560678522
+Uruguay,URY,2004,employment_agriculture,12.8751652956961
+Uruguay,URY,2004,lfp_female,49.088
+Uruguay,URY,2004,lfp_total,59.485
+Uruguay,URY,2004,unemployment_total,12.98
+Uruguay,URY,2004,unemployment_youth,33.016
+Uruguay,URY,2004,vulnerable_employment,25.7577370729894
+Uruguay,URY,2004,wage_salaried_workers,70.8297265310972
+Uruguay,URY,2005,employment_agriculture,12.1517223140898
+Uruguay,URY,2005,lfp_female,49.866
+Uruguay,URY,2005,lfp_total,59.514
+Uruguay,URY,2005,unemployment_total,12.009
+Uruguay,URY,2005,unemployment_youth,29.193
+Uruguay,URY,2005,vulnerable_employment,24.4916802441516
+Uruguay,URY,2005,wage_salaried_workers,71.6783291182335
+Uruguay,URY,2006,employment_agriculture,11.6898796606826
+Uruguay,URY,2006,lfp_female,51.624
+Uruguay,URY,2006,lfp_total,61.981
+Uruguay,URY,2006,unemployment_total,10.844
+Uruguay,URY,2006,unemployment_youth,28.114
+Uruguay,URY,2006,vulnerable_employment,24.8383220645995
+Uruguay,URY,2006,wage_salaried_workers,70.5236464068581
+Uruguay,URY,2007,employment_agriculture,11.6247392259455
+Uruguay,URY,2007,lfp_female,53.467
+Uruguay,URY,2007,lfp_total,63.817
+Uruguay,URY,2007,unemployment_total,9.403
+Uruguay,URY,2007,unemployment_youth,25.04
+Uruguay,URY,2007,vulnerable_employment,24.8699115364326
+Uruguay,URY,2007,wage_salaried_workers,70.4284098873374
+Uruguay,URY,2008,employment_agriculture,11.5242716245928
+Uruguay,URY,2008,lfp_female,54.437
+Uruguay,URY,2008,lfp_total,64.006
+Uruguay,URY,2008,unemployment_total,8.025
+Uruguay,URY,2008,unemployment_youth,22.442
+Uruguay,URY,2008,vulnerable_employment,24.4136262968489
+Uruguay,URY,2008,wage_salaried_workers,70.8105830603301
+Uruguay,URY,2009,employment_agriculture,11.9174856373928
+Uruguay,URY,2009,lfp_female,55.16
+Uruguay,URY,2009,lfp_total,64.743
+Uruguay,URY,2009,unemployment_total,7.74
+Uruguay,URY,2009,unemployment_youth,21.073
+Uruguay,URY,2009,vulnerable_employment,24.2101790794214
+Uruguay,URY,2009,wage_salaried_workers,71.0603997034395
+Uruguay,URY,2010,employment_agriculture,12.5775907212088
+Uruguay,URY,2010,lfp_female,54.909
+Uruguay,URY,2010,lfp_total,64.285
+Uruguay,URY,2010,unemployment_total,7.158
+Uruguay,URY,2010,unemployment_youth,20.713
+Uruguay,URY,2010,vulnerable_employment,23.4553647884633
+Uruguay,URY,2010,wage_salaried_workers,71.8128518951172
+Uruguay,URY,2011,employment_agriculture,10.6787477497518
+Uruguay,URY,2011,lfp_female,56.842
+Uruguay,URY,2011,lfp_total,66.016
+Uruguay,URY,2011,unemployment_total,6.307
+Uruguay,URY,2011,unemployment_youth,18.13
+Uruguay,URY,2011,vulnerable_employment,22.7099811007196
+Uruguay,URY,2011,wage_salaried_workers,72.2198024330409
+Uruguay,URY,2012,employment_agriculture,9.408157357515
+Uruguay,URY,2012,lfp_female,56.492
+Uruguay,URY,2012,lfp_total,65.223
+Uruguay,URY,2012,unemployment_total,6.451
+Uruguay,URY,2012,unemployment_youth,18.51
+Uruguay,URY,2012,vulnerable_employment,22.1969091385186
+Uruguay,URY,2012,wage_salaried_workers,73.2084940606003
+Uruguay,URY,2013,employment_agriculture,10.1472461744312
+Uruguay,URY,2013,lfp_female,55.333
+Uruguay,URY,2013,lfp_total,64.844
+Uruguay,URY,2013,unemployment_total,6.444
+Uruguay,URY,2013,unemployment_youth,19.262
+Uruguay,URY,2013,vulnerable_employment,22.2516841544129
+Uruguay,URY,2013,wage_salaried_workers,72.9992798116836
+Uruguay,URY,2014,employment_agriculture,9.98193915414218
+Uruguay,URY,2014,lfp_female,56.899
+Uruguay,URY,2014,lfp_total,65.873
+Uruguay,URY,2014,unemployment_total,6.547
+Uruguay,URY,2014,unemployment_youth,19.429
+Uruguay,URY,2014,vulnerable_employment,22.1586155648075
+Uruguay,URY,2014,wage_salaried_workers,73.5263432446531
+Uruguay,URY,2015,employment_agriculture,9.63788663994003
+Uruguay,URY,2015,lfp_female,56.3
+Uruguay,URY,2015,lfp_total,64.934
+Uruguay,URY,2015,unemployment_total,7.488
+Uruguay,URY,2015,unemployment_youth,22.536
+Uruguay,URY,2015,vulnerable_employment,22.9432755029576
+Uruguay,URY,2015,wage_salaried_workers,72.9921343250933
+Uruguay,URY,2016,employment_agriculture,8.9884142591025
+Uruguay,URY,2016,lfp_female,56.341
+Uruguay,URY,2016,lfp_total,64.612
+Uruguay,URY,2016,unemployment_total,7.841
+Uruguay,URY,2016,unemployment_youth,23.781
+Uruguay,URY,2016,vulnerable_employment,23.5246135675554
+Uruguay,URY,2016,wage_salaried_workers,72.4671678643169
+Uruguay,URY,2017,employment_agriculture,9.54741034047347
+Uruguay,URY,2017,lfp_female,56.059
+Uruguay,URY,2017,lfp_total,64.114
+Uruguay,URY,2017,unemployment_total,7.89
+Uruguay,URY,2017,unemployment_youth,24.778
+Uruguay,URY,2017,vulnerable_employment,23.7814238806987
+Uruguay,URY,2017,wage_salaried_workers,72.2680192595639
+Uruguay,URY,2018,employment_agriculture,9.12915143205363
+Uruguay,URY,2018,lfp_female,55.954
+Uruguay,URY,2018,lfp_total,63.679
+Uruguay,URY,2018,unemployment_total,8.336
+Uruguay,URY,2018,unemployment_youth,25.92
+Uruguay,URY,2018,vulnerable_employment,24.234206784481
+Uruguay,URY,2018,wage_salaried_workers,72.13246496039
+Uruguay,URY,2019,employment_agriculture,8.93794885483685
+Uruguay,URY,2019,lfp_female,56.002
+Uruguay,URY,2019,lfp_total,63.494
+Uruguay,URY,2019,unemployment_total,8.836
+Uruguay,URY,2019,unemployment_youth,27.782
+Uruguay,URY,2019,vulnerable_employment,24.1972772950566
+Uruguay,URY,2019,wage_salaried_workers,72.1706656541519
+Uruguay,URY,2020,employment_agriculture,9.09730045996532
+Uruguay,URY,2020,lfp_female,54.231
+Uruguay,URY,2020,lfp_total,61.103
+Uruguay,URY,2020,unemployment_total,10.413
+Uruguay,URY,2020,unemployment_youth,33.355
+Uruguay,URY,2020,vulnerable_employment,24.9050144463828
+Uruguay,URY,2020,wage_salaried_workers,71.5691432500776
